@@ -1,51 +1,41 @@
-# Ý tưởng radar ngày 2026-11-28
+# Ý tưởng radar ngày 2026-11-29
 
-## 1. Minoxidil dạng uống hay bôi: Cái nào hiệu quả hơn?
-- **Ưu tiên:** Cao · **Chủ đề:** Rụng tóc · **Format:** Myth hay fact
-- **Vì sao:** Google Trends VN ghi nhận từ khóa 'oral minoxidil' tăng 450% và 'topical minoxidil' tăng 110%. Người xem đang rất bối rối về cách sử dụng thuốc điều trị rụng tóc.
-- **Nguồn:** Google Trends VN · [link 1](https://www.youtube.com/watch?v=RIWSjGZrpmA) · [link 2](https://www.youtube.com/watch?v=iWDFUX3thls)
+## 1. Minoxidil cho nam và nữ: Có gì khác biệt?
+- **Ưu tiên:** Cao · **Chủ đề:** Rụng tóc · **Format:** Factcheck
+- **Vì sao:** Nhiều người dùng băn khoăn về sự khác biệt giới tính khi dùng thuốc. Câu hỏi tiêu biểu: "What is the difference between womens minoxidil and mens minoxidil?" (2 lượt thích). Ngoài ra, từ khóa "topical minoxidil" tăng +200% trên Google Trends.
+- **Nguồn:** YouTube nước ngoài, Google Trends VN, Bình luận · [link 1](https://www.youtube.com/watch?v=TAZJeoZtJcU)
 
-## 2. Rụng tóc nhiều: Khi nào cần gặp bác sĩ ngay?
-- **Ưu tiên:** Cao · **Chủ đề:** Rụng tóc · **Format:** Trả lời bình luận
-- **Vì sao:** Dựa trên câu hỏi 'Sir what about topical solution?' (10 likes) từ video về tác dụng phụ của thuốc, người xem rất lo lắng về việc dùng thuốc điều trị rụng tóc mà không có chỉ định.
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=nxhHfVWsMGU)
+## 2. Nặn mụn tại nhà: Tại sao bác sĩ khuyên 'đừng'?
+- **Ưu tiên:** Cao · **Chủ đề:** Mụn, sẹo · **Format:** Reaction
+- **Vì sao:** Nhu cầu tự xử lý mụn rất cao nhưng tiềm ẩn rủi ro nhiễm trùng. Câu hỏi tiêu biểu: "I mean, the Dr is using cuticle nippers. Can't we do that at home ourselves?" (2 lượt thích). Video về nặn mụn luôn có tương tác cao, ví dụ video này đạt 173.631 view.
+- **Nguồn:** YouTube nước ngoài, Bình luận · [link 1](https://www.youtube.com/watch?v=AQN4y7f_LOA) · [link 2](https://www.youtube.com/watch?v=mxrzbA5T9L4)
 
-## 3. Kem trị nám: Đừng bôi mù quáng nếu chưa biết điều này
-- **Ưu tiên:** Cao · **Chủ đề:** Nám, sạm · **Format:** Trả lời bình luận
-- **Vì sao:** Video về kem trị nám có 222.010 view chỉ sau 2 ngày. Nhiều bình luận như 'Como se llama la Crema?' (Tên kem là gì?) cho thấy người xem dễ tin vào các sản phẩm không rõ nguồn gốc.
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=_45Xb3GPO7U)
-
-## 4. Tiêm filler mũi: An toàn hay rủi ro tiềm ẩn?
-- **Ưu tiên:** Cao · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Explainer
-- **Vì sao:** Google Trends VN ghi nhận từ khóa 'tiêm filler mũi' tăng 160% và 'tiêm filler có an toàn không' tăng 100%. Đây là chủ đề nóng cần bác sĩ đính chính.
-- **Nguồn:** Google Trends VN · [link 1](https://www.youtube.com/watch?v=CmSiVQDHYDw)
-
-## 5. Da chảy xệ: Tại sao bôi kem không thể thay thế thủ thuật?
+## 3. Tiêm filler mũi: Đẹp tức thì hay rủi ro tiềm ẩn?
 - **Ưu tiên:** Cao · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Myth hay fact
-- **Vì sao:** Video 'Fastest Way to Fix Sagging Jowls' có 69.730 view/13 ngày. Người xem quan tâm đến các lớp cấu trúc da và lý do tại sao kem bôi không hiệu quả với da chùng nhão.
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=rioxZkKjEbs)
+- **Vì sao:** Mối quan tâm về an toàn thẩm mỹ đang tăng vọt. Từ khóa "tiêm filler có an toàn không" tăng +300% và "tiêm filler mũi" tăng +100% trên Google Trends VN.
+- **Nguồn:** Google Trends VN · [link 1](https://www.youtube.com/watch?v=dO5VBOdLkDk)
 
-## 6. Trị mụn cấp tốc sau 1 đêm: Có thật hay chỉ là quảng cáo?
-- **Ưu tiên:** Cao · **Chủ đề:** Mụn, sẹo · **Format:** FACTCHECK
-- **Vì sao:** Google Trends VN ghi nhận từ khóa 'trị mụn cấp tốc sau 1 đêm' tăng 250%. Cần đính chính thông tin khoa học để tránh làm tổn thương da.
-- **Nguồn:** Google Trends VN · [link 1](https://www.youtube.com/watch?v=6rd4EgEFD5Y)
+## 4. Rụng tóc nhiều: Thiếu chất gì hay do bệnh lý?
+- **Ưu tiên:** Cao · **Chủ đề:** Rụng tóc · **Format:** Explainer
+- **Vì sao:** Người dùng rất lo lắng về nguyên nhân gốc rễ. Từ khóa "rụng tóc nhiều ở nữ la thiếu chất gì" tăng +9850%. Câu hỏi tiêu biểu: "What is ferretin? N how to maintain it. Is it related to hair fall" (1 lượt trả lời).
+- **Nguồn:** Google Trends VN, Bình luận · [link 1](https://www.youtube.com/watch?v=3ZPX6N9vMD0)
 
-## 7. Skinbooster: Tiêm xong da đẹp ngay hay cần thời gian?
-- **Ưu tiên:** Vừa · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Trả lời bình luận
-- **Vì sao:** Video về Skinbooster có câu hỏi 'How do you guys look now? Could you tell a difference?' (5 likes). Người xem muốn biết sự thay đổi thực tế sau khi tiêm thay vì tin vào quảng cáo.
-- **Nguồn:** YouTube VN · [link 1](https://www.youtube.com/watch?v=Gus_j-pxsZ0)
+## 5. Kem trị nám Nhật Bản: Có thực sự hiệu quả?
+- **Ưu tiên:** Vừa · **Chủ đề:** Nám, sạm · **Format:** Chấm điểm /10
+- **Vì sao:** Nhu cầu tìm kiếm các sản phẩm trị nám phổ thông rất lớn. Từ khóa "kem trị nám của nhật" tăng +80% trên Google Trends VN.
+- **Nguồn:** Google Trends VN · [link 1](https://www.youtube.com/watch?v=ifzi9z6MXMo)
 
-## 8. Mụn sưng to ở nách: Có phải chỉ là mụn thông thường?
-- **Ưu tiên:** Vừa · **Chủ đề:** Mụn, sẹo · **Format:** Trả lời bình luận
-- **Vì sao:** Video về áp xe nách có 64.422 view/11 ngày. Câu hỏi 'What causes under arm abscesses like this?' (3 likes) cho thấy nhu cầu hiểu về bệnh lý da liễu thay vì chỉ xem giải trí.
-- **Nguồn:** YouTube VN · [link 1](https://www.youtube.com/watch?v=Lfgh817AyBA)
+## 6. Retinol cho da nhạy cảm: Dùng sao để không kích ứng?
+- **Ưu tiên:** Vừa · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Playbook
+- **Vì sao:** Khách hàng gặp khó khăn khi xây dựng routine chống lão hóa. Câu hỏi tiêu biểu: "PLEASE! CAN SOMEONE HELP me put together a (new) skin routine? Specifically an anti-aging routine for dry, *sensitive* skin??" (0 lượt trả lời).
+- **Nguồn:** Bình luận · [link 1](https://www.youtube.com/watch?v=Yqt_Z91WSBU)
 
-## 9. Rụng tóc từng mảng: Đừng tự chữa tại nhà
-- **Ưu tiên:** Vừa · **Chủ đề:** Rụng tóc · **Format:** Playbook
-- **Vì sao:** Google Trends VN cho thấy từ khóa 'rụng tóc từng mảng' tăng 110%. Cần cảnh báo về việc tự ý dùng thuốc không rõ nguồn gốc tại nhà.
-- **Nguồn:** Google Trends VN · [link 1](https://www.youtube.com/watch?v=dc53gWIKYWA)
+## 7. Căng chỉ trẻ hóa: Giữ được bao lâu?
+- **Ưu tiên:** Vừa · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Hỏi – chỉ đáp án
+- **Vì sao:** Đây là câu hỏi then chốt trước khi khách hàng quyết định làm thủ thuật. Câu hỏi tiêu biểu: "Giữ được bao lâu" xuất hiện dưới video về căng chỉ. Chủ đề này đang có sự quan tâm ổn định.
+- **Nguồn:** YouTube VN, Bình luận · [link 1](https://www.youtube.com/watch?v=oi5x-ErsOEw)
 
-## 10. Laser Toning: Công nghệ này thực sự làm gì cho da?
-- **Ưu tiên:** Vừa · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Explainer
-- **Vì sao:** Google Trends VN ghi nhận từ khóa 'laser toning là gì' tăng 60%. Người dùng đang tìm hiểu về công nghệ này nhưng thiếu thông tin từ bác sĩ.
-- **Nguồn:** Google Trends VN · [link 1](https://www.youtube.com/watch?v=w-AByqKSr7o)
+## 8. Minoxidil uống: Tác dụng phụ có đáng sợ?
+- **Ưu tiên:** Vừa · **Chủ đề:** Rụng tóc · **Format:** Factcheck
+- **Vì sao:** Người dùng lo ngại về tác dụng phụ khi dùng thuốc. Câu hỏi tiêu biểu: "Any side effects?" (2 lượt trả lời). Từ khóa "minoxidil 2 dạng xịt" tăng +250%.
+- **Nguồn:** Google Trends VN, Bình luận · [link 1](https://www.youtube.com/watch?v=dO5VBOdLkDk)

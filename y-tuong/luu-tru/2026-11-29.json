@@ -1,0 +1,96 @@
+{
+ "date": "2026-11-29",
+ "status": "da-loc",
+ "model": "gemini-3.1-flash-lite",
+ "ideas": [
+  {
+   "idea": "Minoxidil cho nam và nữ: Có gì khác biệt?",
+   "why": "Nhiều người dùng băn khoăn về sự khác biệt giới tính khi dùng thuốc. Câu hỏi tiêu biểu: \"What is the difference between womens minoxidil and mens minoxidil?\" (2 lượt thích). Ngoài ra, từ khóa \"topical minoxidil\" tăng +200% trên Google Trends.",
+   "format": "Factcheck",
+   "topic": "Rụng tóc",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=TAZJeoZtJcU"
+   ],
+   "source": "YouTube nước ngoài, Google Trends VN, Bình luận"
+  },
+  {
+   "idea": "Nặn mụn tại nhà: Tại sao bác sĩ khuyên 'đừng'?",
+   "why": "Nhu cầu tự xử lý mụn rất cao nhưng tiềm ẩn rủi ro nhiễm trùng. Câu hỏi tiêu biểu: \"I mean, the Dr is using cuticle nippers. Can't we do that at home ourselves?\" (2 lượt thích). Video về nặn mụn luôn có tương tác cao, ví dụ video này đạt 173.631 view.",
+   "format": "Reaction",
+   "topic": "Mụn, sẹo",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=AQN4y7f_LOA",
+    "https://www.youtube.com/watch?v=mxrzbA5T9L4"
+   ],
+   "source": "YouTube nước ngoài, Bình luận"
+  },
+  {
+   "idea": "Tiêm filler mũi: Đẹp tức thì hay rủi ro tiềm ẩn?",
+   "why": "Mối quan tâm về an toàn thẩm mỹ đang tăng vọt. Từ khóa \"tiêm filler có an toàn không\" tăng +300% và \"tiêm filler mũi\" tăng +100% trên Google Trends VN.",
+   "format": "Myth hay fact",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=dO5VBOdLkDk"
+   ],
+   "source": "Google Trends VN"
+  },
+  {
+   "idea": "Rụng tóc nhiều: Thiếu chất gì hay do bệnh lý?",
+   "why": "Người dùng rất lo lắng về nguyên nhân gốc rễ. Từ khóa \"rụng tóc nhiều ở nữ la thiếu chất gì\" tăng +9850%. Câu hỏi tiêu biểu: \"What is ferretin? N how to maintain it. Is it related to hair fall\" (1 lượt trả lời).",
+   "format": "Explainer",
+   "topic": "Rụng tóc",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=3ZPX6N9vMD0"
+   ],
+   "source": "Google Trends VN, Bình luận"
+  },
+  {
+   "idea": "Kem trị nám Nhật Bản: Có thực sự hiệu quả?",
+   "why": "Nhu cầu tìm kiếm các sản phẩm trị nám phổ thông rất lớn. Từ khóa \"kem trị nám của nhật\" tăng +80% trên Google Trends VN.",
+   "format": "Chấm điểm /10",
+   "topic": "Nám, sạm",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=ifzi9z6MXMo"
+   ],
+   "source": "Google Trends VN"
+  },
+  {
+   "idea": "Retinol cho da nhạy cảm: Dùng sao để không kích ứng?",
+   "why": "Khách hàng gặp khó khăn khi xây dựng routine chống lão hóa. Câu hỏi tiêu biểu: \"PLEASE! CAN SOMEONE HELP me put together a (new) skin routine? Specifically an anti-aging routine for dry, *sensitive* skin??\" (0 lượt trả lời).",
+   "format": "Playbook",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=Yqt_Z91WSBU"
+   ],
+   "source": "Bình luận"
+  },
+  {
+   "idea": "Căng chỉ trẻ hóa: Giữ được bao lâu?",
+   "why": "Đây là câu hỏi then chốt trước khi khách hàng quyết định làm thủ thuật. Câu hỏi tiêu biểu: \"Giữ được bao lâu\" xuất hiện dưới video về căng chỉ. Chủ đề này đang có sự quan tâm ổn định.",
+   "format": "Hỏi – chỉ đáp án",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=oi5x-ErsOEw"
+   ],
+   "source": "YouTube VN, Bình luận"
+  },
+  {
+   "idea": "Minoxidil uống: Tác dụng phụ có đáng sợ?",
+   "why": "Người dùng lo ngại về tác dụng phụ khi dùng thuốc. Câu hỏi tiêu biểu: \"Any side effects?\" (2 lượt trả lời). Từ khóa \"minoxidil 2 dạng xịt\" tăng +250%.",
+   "format": "Factcheck",
+   "topic": "Rụng tóc",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=dO5VBOdLkDk"
+   ],
+   "source": "Google Trends VN, Bình luận"
+  }
+ ]
+}

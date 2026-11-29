@@ -1,41 +1,46 @@
-# Ý tưởng radar ngày 2026-11-29
+# Ý tưởng radar ngày 2026-11-30
 
-## 1. Minoxidil cho nam và nữ: Có gì khác biệt?
-- **Ưu tiên:** Cao · **Chủ đề:** Rụng tóc · **Format:** Factcheck
-- **Vì sao:** Nhiều người dùng băn khoăn về sự khác biệt giới tính khi dùng thuốc. Câu hỏi tiêu biểu: "What is the difference between womens minoxidil and mens minoxidil?" (2 lượt thích). Ngoài ra, từ khóa "topical minoxidil" tăng +200% trên Google Trends.
-- **Nguồn:** YouTube nước ngoài, Google Trends VN, Bình luận · [link 1](https://www.youtube.com/watch?v=TAZJeoZtJcU)
+## 1. Dùng Minoxidil bị rụng tóc nhiều hơn? Đừng hoảng!
+- **Ưu tiên:** Cao · **Chủ đề:** Rụng tóc · **Format:** Giải thích · **Nhóm:** Tóc & da đầu › Thuốc mọc tóc
+- **Vì sao:** Từ khóa 'minoxidil 2 dạng xịt' tăng +104600%.
+- **Nguồn:** Google Trends VN, YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=NiOTtzeBqok)
 
-## 2. Nặn mụn tại nhà: Tại sao bác sĩ khuyên 'đừng'?
-- **Ưu tiên:** Cao · **Chủ đề:** Mụn, sẹo · **Format:** Reaction
-- **Vì sao:** Nhu cầu tự xử lý mụn rất cao nhưng tiềm ẩn rủi ro nhiễm trùng. Câu hỏi tiêu biểu: "I mean, the Dr is using cuticle nippers. Can't we do that at home ourselves?" (2 lượt thích). Video về nặn mụn luôn có tương tác cao, ví dụ video này đạt 173.631 view.
-- **Nguồn:** YouTube nước ngoài, Bình luận · [link 1](https://www.youtube.com/watch?v=AQN4y7f_LOA) · [link 2](https://www.youtube.com/watch?v=mxrzbA5T9L4)
+## 2. Đừng tự nặn mụn bọc, mụn nang tại nhà!
+- **Ưu tiên:** Cao · **Chủ đề:** Mụn, sẹo · **Format:** Trả lời bình luận · **Nhóm:** Mụn & sẹo › Nặn mụn · **Dịch vụ:** Peel
+- **Vì sao:** Video về nặn mụn đạt 503.650 view. Một bình luận tiêu biểu: 'Holy moly. I was cringing throughout this whole video. The pain that guy must have felt.'
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=HzpBy9JWQNk)
 
-## 3. Tiêm filler mũi: Đẹp tức thì hay rủi ro tiềm ẩn?
-- **Ưu tiên:** Cao · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Myth hay fact
-- **Vì sao:** Mối quan tâm về an toàn thẩm mỹ đang tăng vọt. Từ khóa "tiêm filler có an toàn không" tăng +300% và "tiêm filler mũi" tăng +100% trên Google Trends VN.
-- **Nguồn:** Google Trends VN · [link 1](https://www.youtube.com/watch?v=dO5VBOdLkDk)
+## 3. Rụng tóc sau sinh: Khi nào cần gặp bác sĩ?
+- **Ưu tiên:** Cao · **Chủ đề:** Rụng tóc · **Format:** Top 3 · **Nhóm:** Tóc & da đầu › Rụng tóc sau sinh, do stress
+- **Vì sao:** Chủ đề này cực hot trên TikTok với các video đạt hơn 350.000 view. Các mẹ bỉm rất lo lắng về tình trạng tóc rụng từng mảng.
+- **Nguồn:** TikTok · [link 1](https://www.tiktok.com/@lenkangoo/video/7506536541603319048)
 
-## 4. Rụng tóc nhiều: Thiếu chất gì hay do bệnh lý?
-- **Ưu tiên:** Cao · **Chủ đề:** Rụng tóc · **Format:** Explainer
-- **Vì sao:** Người dùng rất lo lắng về nguyên nhân gốc rễ. Từ khóa "rụng tóc nhiều ở nữ la thiếu chất gì" tăng +9850%. Câu hỏi tiêu biểu: "What is ferretin? N how to maintain it. Is it related to hair fall" (1 lượt trả lời).
-- **Nguồn:** Google Trends VN, Bình luận · [link 1](https://www.youtube.com/watch?v=3ZPX6N9vMD0)
+## 4. Tiêm filler mũi: Đẹp tức thì hay rủi ro?
+- **Ưu tiên:** Vừa · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Bóc trend · **Nhóm:** Thủ thuật & sau thủ thuật › Tiêm · **Dịch vụ:** Tiêm
+- **Vì sao:** Từ khóa 'tiêm filler mũi' tăng +130% trên Google Trends VN, cho thấy nhu cầu tìm hiểu về thủ thuật này đang rất cao.
+- **Nguồn:** Google Trends VN
 
-## 5. Kem trị nám Nhật Bản: Có thực sự hiệu quả?
-- **Ưu tiên:** Vừa · **Chủ đề:** Nám, sạm · **Format:** Chấm điểm /10
-- **Vì sao:** Nhu cầu tìm kiếm các sản phẩm trị nám phổ thông rất lớn. Từ khóa "kem trị nám của nhật" tăng +80% trên Google Trends VN.
-- **Nguồn:** Google Trends VN · [link 1](https://www.youtube.com/watch?v=ifzi9z6MXMo)
+## 5. Trị nám bằng laser: Tại sao phải cẩn thận?
+- **Ưu tiên:** Vừa · **Chủ đề:** Nám, sạm · **Format:** Giải thích · **Nhóm:** Nám & sắc tố › Laser, peel · **Dịch vụ:** Laser
+- **Vì sao:** Video về laser nám đạt 98.603 view. Bình luận hỏi về 'eye protectors' cho thấy người xem rất quan tâm đến an toàn thủ thuật.
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=Uv6edN67anM)
 
-## 6. Retinol cho da nhạy cảm: Dùng sao để không kích ứng?
-- **Ưu tiên:** Vừa · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Playbook
-- **Vì sao:** Khách hàng gặp khó khăn khi xây dựng routine chống lão hóa. Câu hỏi tiêu biểu: "PLEASE! CAN SOMEONE HELP me put together a (new) skin routine? Specifically an anti-aging routine for dry, *sensitive* skin??" (0 lượt trả lời).
-- **Nguồn:** Bình luận · [link 1](https://www.youtube.com/watch?v=Yqt_Z91WSBU)
+## 6. Mụn nội tiết (PCOS) trị mãi không hết?
+- **Ưu tiên:** Vừa · **Chủ đề:** Mụn, sẹo · **Format:** Trả lời bình luận · **Nhóm:** Mụn & sẹo › Mụn nội tiết
+- **Vì sao:** Câu hỏi từ người xem: 'What do you suggest for women with PCOS Acne which can be different?' cho thấy nhu cầu về lời khuyên chuyên môn.
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=5dWNLiPbYGE)
 
-## 7. Căng chỉ trẻ hóa: Giữ được bao lâu?
-- **Ưu tiên:** Vừa · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Hỏi – chỉ đáp án
-- **Vì sao:** Đây là câu hỏi then chốt trước khi khách hàng quyết định làm thủ thuật. Câu hỏi tiêu biểu: "Giữ được bao lâu" xuất hiện dưới video về căng chỉ. Chủ đề này đang có sự quan tâm ổn định.
-- **Nguồn:** YouTube VN, Bình luận · [link 1](https://www.youtube.com/watch?v=oi5x-ErsOEw)
+## 7. Nối tóc có làm bạn bị hói?
+- **Ưu tiên:** Vừa · **Chủ đề:** Rụng tóc · **Format:** Bóc trend · **Nhóm:** Tóc & da đầu › Rụng tóc nội tiết, hói
+- **Vì sao:** Video về tác hại nối tóc đạt 110.306 view. Bình luận: 'What about Jennifer Lopez ??! She us literally bald from extensions' nhận được nhiều sự quan tâm.
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=YaJ1vQw9xmA)
 
-## 8. Minoxidil uống: Tác dụng phụ có đáng sợ?
-- **Ưu tiên:** Vừa · **Chủ đề:** Rụng tóc · **Format:** Factcheck
-- **Vì sao:** Người dùng lo ngại về tác dụng phụ khi dùng thuốc. Câu hỏi tiêu biểu: "Any side effects?" (2 lượt trả lời). Từ khóa "minoxidil 2 dạng xịt" tăng +250%.
-- **Nguồn:** Google Trends VN, Bình luận · [link 1](https://www.youtube.com/watch?v=dO5VBOdLkDk)
+## 8. Da chảy xệ: Bôi kem hay làm thủ thuật?
+- **Ưu tiên:** Vừa · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** A hay B · **Nhóm:** Nếp nhăn & chảy xệ › Chảy xệ, đường viền hàm · **Dịch vụ:** Máy nâng cơ, Căng chỉ
+- **Vì sao:** Video về mặt nạ làm săn da đạt 104.593 view, nhiều người hỏi 'Face pe lagasaktey???' (Có dùng cho mặt được không).
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=pE-80E3Hq58)
+
+## 9. Đi spa hay phòng khám da liễu?
+- **Ưu tiên:** Thấp · **Chủ đề:** Khác trong da liễu · **Format:** Xếp hạng · **Nhóm:** Trend, hiểu lầm & đời sống › Spa, thẩm mỹ chui · **Dịch vụ:** Tiêm, Laser, Peel
+- **Vì sao:** Nhiều bình luận như 'Kinda drives me crazy that so many of these dermatologists say that these cysts shouldn't be taken care of at home' cho thấy sự hoang mang.
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=HzpBy9JWQNk)

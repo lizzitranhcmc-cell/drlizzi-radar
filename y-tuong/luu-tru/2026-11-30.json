@@ -1,0 +1,153 @@
+{
+ "date": "2026-11-30",
+ "status": "da-loc",
+ "model": "gemini-3.1-flash-lite",
+ "ideas": [
+  {
+   "idea": "Dùng Minoxidil bị rụng tóc nhiều hơn? Đừng hoảng!",
+   "why": "Từ khóa 'minoxidil 2 dạng xịt' tăng +104600%.",
+   "format": "Giải thích",
+   "topic": "Rụng tóc",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=NiOTtzeBqok"
+   ],
+   "source": "Google Trends VN, YouTube nước ngoài",
+   "fmt": "giai-thich",
+   "group": "toc",
+   "sub": "thuoc-moc-toc",
+   "services": []
+  },
+  {
+   "idea": "Đừng tự nặn mụn bọc, mụn nang tại nhà!",
+   "why": "Video về nặn mụn đạt 503.650 view. Một bình luận tiêu biểu: 'Holy moly. I was cringing throughout this whole video. The pain that guy must have felt.'",
+   "format": "Trả lời bình luận",
+   "topic": "Mụn, sẹo",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=HzpBy9JWQNk"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmt": "tra-loi-bl",
+   "group": "mun-seo",
+   "sub": "nan-mun",
+   "services": [
+    "peel"
+   ]
+  },
+  {
+   "idea": "Rụng tóc sau sinh: Khi nào cần gặp bác sĩ?",
+   "why": "Chủ đề này cực hot trên TikTok với các video đạt hơn 350.000 view. Các mẹ bỉm rất lo lắng về tình trạng tóc rụng từng mảng.",
+   "format": "Top 3",
+   "topic": "Rụng tóc",
+   "priority": 0,
+   "links": [
+    "https://www.tiktok.com/@lenkangoo/video/7506536541603319048"
+   ],
+   "source": "TikTok",
+   "fmt": "top-3",
+   "group": "toc",
+   "sub": "rung-toc-sau-sinh",
+   "services": []
+  },
+  {
+   "idea": "Tiêm filler mũi: Đẹp tức thì hay rủi ro?",
+   "why": "Từ khóa 'tiêm filler mũi' tăng +130% trên Google Trends VN, cho thấy nhu cầu tìm hiểu về thủ thuật này đang rất cao.",
+   "format": "Bóc trend",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 1,
+   "links": [],
+   "source": "Google Trends VN",
+   "fmt": "boc-trend",
+   "group": "thu-thuat",
+   "sub": "tiem",
+   "services": [
+    "tiem"
+   ]
+  },
+  {
+   "idea": "Trị nám bằng laser: Tại sao phải cẩn thận?",
+   "why": "Video về laser nám đạt 98.603 view. Bình luận hỏi về 'eye protectors' cho thấy người xem rất quan tâm đến an toàn thủ thuật.",
+   "format": "Giải thích",
+   "topic": "Nám, sạm",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=Uv6edN67anM"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmt": "giai-thich",
+   "group": "nam-sac-to",
+   "sub": "laser-peel-sac-to",
+   "services": [
+    "laser"
+   ]
+  },
+  {
+   "idea": "Mụn nội tiết (PCOS) trị mãi không hết?",
+   "why": "Câu hỏi từ người xem: 'What do you suggest for women with PCOS Acne which can be different?' cho thấy nhu cầu về lời khuyên chuyên môn.",
+   "format": "Trả lời bình luận",
+   "topic": "Mụn, sẹo",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=5dWNLiPbYGE"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmt": "tra-loi-bl",
+   "group": "mun-seo",
+   "sub": "mun-noi-tiet",
+   "services": []
+  },
+  {
+   "idea": "Nối tóc có làm bạn bị hói?",
+   "why": "Video về tác hại nối tóc đạt 110.306 view. Bình luận: 'What about Jennifer Lopez ??! She us literally bald from extensions' nhận được nhiều sự quan tâm.",
+   "format": "Bóc trend",
+   "topic": "Rụng tóc",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=YaJ1vQw9xmA"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmt": "boc-trend",
+   "group": "toc",
+   "sub": "rung-toc-noi-tiet",
+   "services": []
+  },
+  {
+   "idea": "Da chảy xệ: Bôi kem hay làm thủ thuật?",
+   "why": "Video về mặt nạ làm săn da đạt 104.593 view, nhiều người hỏi 'Face pe lagasaktey???' (Có dùng cho mặt được không).",
+   "format": "A hay B",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=pE-80E3Hq58"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmt": "a-hay-b",
+   "group": "nep-nhan",
+   "sub": "chay-xe",
+   "services": [
+    "may",
+    "chi"
+   ]
+  },
+  {
+   "idea": "Đi spa hay phòng khám da liễu?",
+   "why": "Nhiều bình luận như 'Kinda drives me crazy that so many of these dermatologists say that these cysts shouldn't be taken care of at home' cho thấy sự hoang mang.",
+   "format": "Xếp hạng",
+   "topic": "Khác trong da liễu",
+   "priority": 2,
+   "links": [
+    "https://www.youtube.com/watch?v=HzpBy9JWQNk"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmt": "xep-hang",
+   "group": "trend",
+   "sub": "spa-tham-my-chui",
+   "services": [
+    "tiem",
+    "laser",
+    "peel"
+   ]
+  }
+ ]
+}

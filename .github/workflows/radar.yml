@@ -38,7 +38,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           FORM_SEARCH: "1"   # "0" = tắt bước Gemini có tìm kiếm Google điền mẫu nhập (tối đa 5 ý/ngày)
-          FORM_MODEL: ${{ vars.FORM_MODEL }}   # trống = gemini-2.5-flash; phải là model hỗ trợ google_search
+          FORM_MODEL: ${{ vars.FORM_MODEL }}   # trống = dùng GEMINI_MODEL; phải là model hỗ trợ google_search
         run: python radar/loc_gemini.py
       - name: Lưu kết quả
         run: |

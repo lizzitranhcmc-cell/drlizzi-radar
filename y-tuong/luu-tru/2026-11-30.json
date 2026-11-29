@@ -4,27 +4,31 @@
  "model": "gemini-3.1-flash-lite",
  "ideas": [
   {
-   "idea": "Bôi Minoxidil lên cơ thể để mọc tóc: Có nên không?",
-   "why": "Từ khóa 'minoxidil 2 dạng xịt' tăng 200%. Có bình luận hỏi: 'Has anybody else ever rubbed minoxidil cream on Amanda's posterior areas of her body?' - đây là ví dụ về việc sử dụng sai mục đích cần cảnh báo.",
+   "idea": "Mụn thịt quanh mắt: Có nên tự nặn tại nhà?",
+   "why": "Tìm kiếm 'cách trị mụn thịt ở mắt' tăng +80% trên Google Trends. Nhiều người hỏi 'I have them all over my face what should I do' (1 lượt thích) trên video về mụn thịt.",
    "format": "Trả lời bình luận",
-   "topic": "Rụng tóc",
+   "topic": "Mụn, sẹo",
    "priority": 0,
    "links": [
-    "https://www.youtube.com/watch?v=leH0BPedZaA"
+    "https://www.youtube.com/watch?v=JWtj89S6Tco"
    ],
-   "source": "YouTube nước ngoài, Google Trends VN",
+   "source": "Google Trends VN, YouTube nước ngoài, Bình luận",
    "fmt": "tra-loi-bl",
-   "group": "toc",
-   "sub": "thuoc-moc-toc",
-   "services": []
+   "group": "mun-seo",
+   "sub": "nan-mun",
+   "services": [
+    "laser"
+   ]
   },
   {
-   "idea": "Rụng tóc nhiều ở nữ: Do thiếu chất hay bệnh lý?",
-   "why": "Từ khóa 'rụng tóc nhiều ở nữ la thiếu chất gì' tăng vọt 5050% trên Google Trends. Nhiều người tự ý bổ sung vitamin mà không hiểu nguyên nhân gốc rễ.",
+   "idea": "Rụng tóc nhiều: Thiếu chất hay do bệnh lý?",
+   "why": "Từ khóa 'rụng tóc nhiều ở nữ la thiếu chất gì' tăng vọt +4050% trên Google Trends. Đây là nỗi lo lớn của tệp khách hàng nữ sau sinh.",
    "format": "Giải thích",
    "topic": "Rụng tóc",
    "priority": 0,
-   "links": [],
+   "links": [
+    "https://www.youtube.com/watch?v=4obiesqfy9A"
+   ],
    "source": "Google Trends VN",
    "fmt": "giai-thich",
    "group": "toc",
@@ -32,92 +36,77 @@
    "services": []
   },
   {
-   "idea": "Kem Dongsung trị nám: Bôi bao lâu thì thấy hiệu quả?",
-   "why": "Từ khóa 'kem dongsung trị nám' tăng 70% trên Google Trends. Khách hàng cần hiểu rõ giới hạn của kem bôi so với các thủ thuật chuyên sâu.",
-   "format": "Giải thích",
-   "topic": "Nám, sạm",
+   "idea": "Áp xe nách: Khi nào cần đến bác sĩ?",
+   "why": "Video về áp xe đạt 36.654 view/ngày. Có bình luận hỏi 'Why are these so common in your culture?' cho thấy sự tò mò về bệnh lý này.",
+   "format": "Trả lời bình luận",
+   "topic": "Khác trong da liễu",
    "priority": 1,
-   "links": [],
-   "source": "Google Trends VN",
-   "fmt": "giai-thich",
-   "group": "nam-sac-to",
-   "sub": "kem-tri-nam",
+   "links": [
+    "https://www.youtube.com/watch?v=EzZWUmVTpYE"
+   ],
+   "source": "YouTube VN, Bình luận",
+   "fmt": "tra-loi-bl",
+   "group": "co-the",
+   "sub": "",
    "services": []
   },
   {
-   "idea": "Tiêm filler thái dương: An toàn hay rủi ro?",
-   "why": "Từ khóa 'tiêm filler thái dương' tăng 60%, 'tiêm filler có an toàn không' tăng 130%. Cần làm rõ rủi ro khi tiêm vùng thái dương.",
-   "format": "Gật / Lắc",
-   "topic": "Trẻ hóa, thủ thuật",
-   "priority": 0,
-   "links": [],
-   "source": "Google Trends VN",
-   "fmt": "gat-lac",
-   "group": "thu-thuat",
-   "sub": "tiem",
-   "services": [
-    "tiem"
-   ]
-  },
-  {
-   "idea": "Trị mụn ẩn tại nhà: Tại sao bạn mãi không khỏi?",
-   "why": "Từ khóa 'cách trị mụn ẩn tại nhà' tăng 60%. Video này cần giải thích tại sao tự nặn mụn ẩn thường dẫn đến sẹo rỗ.",
+   "idea": "Minoxidil 5%: Dùng sao cho đúng phác đồ?",
+   "why": "Từ khóa 'minoxidil 5% kirkland' tăng +750% trên Google Trends, cho thấy nhu cầu tự điều trị rụng tóc tại nhà rất cao.",
    "format": "Cách xử lý",
-   "topic": "Mụn, sẹo",
-   "priority": 1,
+   "topic": "Rụng tóc",
+   "priority": 0,
    "links": [],
    "source": "Google Trends VN",
    "fmt": "cach-xu-ly",
-   "group": "mun-seo",
-   "sub": "mun-noi-tiet",
-   "services": [
-    "peel"
-   ]
+   "group": "toc",
+   "sub": "thuoc-moc-toc",
+   "services": []
   },
   {
-   "idea": "Dysport và Botox: Hai loại này khác nhau thế nào?",
-   "why": "Từ khóa 'dysport botox' tăng 80%. Khách hàng thường nhầm lẫn giữa các loại độc tố botulinum khi đi làm thẩm mỹ.",
-   "format": "A hay B",
-   "topic": "Trẻ hóa, thủ thuật",
+   "idea": "Mụn thịt ở mắt: Có phải là mụn thông thường?",
+   "why": "Người xem hỏi 'Can you mak3 a video about a (i dont know if they are millia but) millia things in a clearred bump thing?' (1 lượt thích). Cần giải thích rõ để tránh tự xử lý sai.",
+   "format": "Trả lời bình luận",
+   "topic": "Mụn, sẹo",
    "priority": 1,
-   "links": [],
-   "source": "Google Trends VN",
-   "fmt": "a-hay-b",
-   "group": "thu-thuat",
-   "sub": "tiem",
-   "services": [
-    "tiem"
-   ]
-  },
-  {
-   "idea": "Laser trị nám: Đừng để quảng cáo làm bạn hiểu lầm",
-   "why": "Từ khóa 'bk laser' tăng 15200%. Cần cảnh báo về việc lạm dụng laser giá rẻ mà không có phác đồ cá nhân hóa.",
-   "format": "Bóc trend",
-   "topic": "Nám, sạm",
-   "priority": 0,
-   "links": [],
-   "source": "Google Trends VN",
-   "fmt": "boc-trend",
-   "group": "nam-sac-to",
-   "sub": "laser-peel-sac-to",
+   "links": [
+    "https://www.youtube.com/watch?v=JWtj89S6Tco"
+   ],
+   "source": "YouTube nước ngoài, Bình luận",
+   "fmt": "tra-loi-bl",
+   "group": "mun-seo",
+   "sub": "nan-mun",
    "services": [
     "laser"
    ]
   },
   {
-   "idea": "Tiêm filler cằm: 3 điều cần hỏi bác sĩ trước khi làm",
-   "why": "Từ khóa 'tiêm filler cằm giá bao nhiêu' tăng 110%. Giá cả quan trọng nhưng an toàn và kỹ thuật của bác sĩ là ưu tiên hàng đầu.",
-   "format": "Top 3",
-   "topic": "Trẻ hóa, thủ thuật",
+   "idea": "Kem trị nám Dongsung: Bôi bao lâu thì hiệu quả?",
+   "why": "Từ khóa 'kem dongsung trị nám' tăng +50% trên Google Trends. Khách hàng cần góc nhìn chuyên môn về sản phẩm bôi thoa này.",
+   "format": "Hỏi nhanh",
+   "topic": "Nám, sạm",
    "priority": 1,
    "links": [],
    "source": "Google Trends VN",
-   "fmt": "top-3",
-   "group": "thu-thuat",
-   "sub": "tiem",
-   "services": [
-    "tiem"
-   ]
+   "fmt": "hoi-nhanh",
+   "group": "nam-sac-to",
+   "sub": "kem-tri-nam",
+   "services": []
+  },
+  {
+   "idea": "Mụn sưng to ở nách: Có phải chỉ là mụn?",
+   "why": "Video về áp xe đạt 36.654 view/ngày. Người xem quan tâm đến các nốt sưng đau vùng cơ thể, cần phân biệt mụn và áp xe.",
+   "format": "Trả lời bình luận",
+   "topic": "Khác trong da liễu",
+   "priority": 2,
+   "links": [
+    "https://www.youtube.com/watch?v=EzZWUmVTpYE"
+   ],
+   "source": "YouTube VN, Bình luận",
+   "fmt": "tra-loi-bl",
+   "group": "co-the",
+   "sub": "",
+   "services": []
   }
  ]
 }

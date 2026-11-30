@@ -116,6 +116,26 @@ class TestSpecs(Base):
         e = lg.clean_idea({"idea": "f", "links": link, "format": "Factcheck"})
         self.assertEqual(e["fmt"], "boc-trend")
 
+    def test_boc_trend_needs_short_clip(self):
+        vids = [{"src": "youtube", "url": "https://y/short", "dur": 50}, {"src": "youtube", "url": "https://y/long", "dur": 900},
+                {"src": "youtube", "url": "https://y/nodur"}, {"src": "tiktok", "url": "https://t/1"}]
+        clips = lg.short_clips(vids)
+        self.assertEqual(clips, {"https://y/short", "https://t/1"})
+        sug = [{"id": "boc-trend", "pct": 80}]
+        # link video dài (ví dụ "Minoxidil cho nam và nữ…" dẫn tới video giải thích): không phải Bóc trend
+        self.assertEqual(lg.clean_idea({"idea": "a", "links": ["https://y/long"], "fmtSug": list(sug)}, clips)["fmt"], "")
+        self.assertEqual(lg.clean_idea({"idea": "b", "links": ["https://y/nodur"], "fmtSug": list(sug)}, clips)["fmt"], "")
+        self.assertEqual(lg.clean_idea({"idea": "c", "links": ["https://y/long", "https://y/short"], "fmtSug": list(sug)}, clips)["fmt"], "boc-trend")
+        self.assertEqual(lg.clean_idea({"idea": "d", "links": ["https://t/1"], "fmtSug": list(sug)}, clips)["fmt"], "boc-trend")
+        # kiểu cũ: fmt hợp lệ khác không bị xóa vì chữ format cũ
+        k = lg.clean_idea({"idea": "e", "fmt": "giai-thich", "format": "Factcheck"}, clips)
+        self.assertEqual(k["fmt"], "giai-thich")
+
+    def test_iso_dur(self):
+        import quet
+        self.assertEqual([quet.iso_dur(x) for x in ["PT45S", "PT1M5S", "PT1H2M3S", "P1DT1S", "P0D", "", "abc"]],
+                         [45, 65, 3723, 86401, 0, 0, 0])
+
     def test_prompt_boc_trend_rule(self):
         p = lg.build_prompt({"videos": [], "trends": [], "questions": []}, [])
         self.assertIn("Chỉ chấm boc-trend khi", p)
@@ -233,7 +253,7 @@ def make_root():
     d = Path(tempfile.mkdtemp(prefix="radar-test-"))
     (d / "out").mkdir()
     vids = [{"id": f"v{k}", "src": "youtube", "title": f"Video thử {k}", "url": f"https://youtu.be/v{k}", "views": 1000,
-             "views_per_day": 100 + k} for k in range(4)]
+             "views_per_day": 100 + k, "dur": 40 if k == 0 else 600} for k in range(4)]
     (d / "out" / "ung-vien.json").write_text(json.dumps({"date": "2026-11-30", "videos": vids, "trends": [], "questions": []}),
                                              encoding="utf-8")
     (d / "out" / "state-moi.json").write_text("{}", encoding="utf-8")

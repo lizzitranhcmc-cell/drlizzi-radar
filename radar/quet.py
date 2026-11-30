@@ -51,14 +51,23 @@ def yt(path, **params):
     return get(f"{YT}/{path}?{urllib.parse.urlencode(params)}")
 
 
+def iso_dur(s):
+    """"PT1M5S" → 65 giây; không đọc được thì 0."""
+    m = re.fullmatch(r"P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", s or "")
+    if not m or not s or s in ("P", "PT"):
+        return 0
+    d, h, mi, se = (int(x or 0) for x in m.groups())
+    return d * 86400 + h * 3600 + mi * 60 + se
+
+
 def youtube(state, seen):
     if DRY:
         return [{"src": "youtube", "lang": "vi", "kw": "trị nám", "id": "dry1", "title": "Trị nám bằng laser có hết không?",
-                 "channel": "Kênh A", "url": "https://www.youtube.com/watch?v=dry1", "views": 250000, "age_days": 5,
+                 "channel": "Kênh A", "url": "https://www.youtube.com/watch?v=dry1", "dur": 45, "views": 250000, "age_days": 5,
                  "views_per_day": 50000, "questions": ["Laser xong có bị tái không bác sĩ?", "Bao lâu thì đỡ?"]},
                 {"src": "youtube", "lang": "en", "kw": "hair loss after pregnancy", "id": "dry2",
                  "title": "Postpartum hair loss: when does it stop?", "channel": "Derm B",
-                 "url": "https://www.youtube.com/watch?v=dry2", "views": 900000, "age_days": 9,
+                 "url": "https://www.youtube.com/watch?v=dry2", "dur": 610, "views": 900000, "age_days": 9,
                  "views_per_day": 100000, "questions": ["Is minoxidil safe while breastfeeding?"]}]
     if not os.environ.get("YOUTUBE_API_KEY"):
         log("Bỏ qua YouTube: chưa có YOUTUBE_API_KEY"); return []
@@ -92,12 +101,13 @@ def youtube(state, seen):
     ids = list(found)
     for i in range(0, len(ids), 50):
         try:
-            res = yt("videos", part="statistics", id=",".join(ids[i:i + 50]))
+            res = yt("videos", part="statistics,contentDetails", id=",".join(ids[i:i + 50]))  # cùng 1 đơn vị
         except urllib.error.HTTPError as e:
             log("YouTube lỗi khi lấy thống kê:", e.code); break
         for it in res.get("items", []):
             v = found[it["id"]]
             v["views"] = int(it["statistics"].get("viewCount", 0))
+            v["dur"] = iso_dur(it.get("contentDetails", {}).get("duration", ""))
             pub = datetime.strptime(v["published"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
             v["age_days"] = max(1, (NOW - pub).days)
             v["views_per_day"] = v["views"] // v["age_days"]

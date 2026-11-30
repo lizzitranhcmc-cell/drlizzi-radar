@@ -56,10 +56,18 @@ def norm_fmt(s):
 
 
 SUG_AUTO = 70  # giống trang Thư viện
+SHORT_MAX = 180  # giây: clip YouTube ngắn hơn mức này mới tính là clip gốc cho Bóc trend
 
 
-def clean_idea(i):
-    """Chuẩn hóa trường phân loại mới; giữ nguyên các trường cũ (topic, format…)."""
+def short_clips(videos):
+    """Link clip ngắn có thể làm clip gốc cho Bóc trend: TikTok, hoặc YouTube có độ dài (dur) tới SHORT_MAX giây."""
+    return {v["url"] for v in videos or [] if v.get("url") and (v.get("src") == "tiktok" or
+            (v.get("src") == "youtube" and 0 < (v.get("dur") or 0) <= SHORT_MAX))}
+
+
+def clean_idea(i, clips=None):
+    """Chuẩn hóa trường phân loại mới; giữ nguyên các trường cũ (topic, format…).
+    clips: tập link clip ngắn (short_clips). Không truyền thì có link bất kỳ là đủ cho Bóc trend."""
     sug = []
     for x in i.get("fmtSug") if isinstance(i.get("fmtSug"), list) else []:
         if isinstance(x, dict) and x.get("id") in SPEC_BY_ID and all(y["id"] != x["id"] for y in sug):
@@ -70,8 +78,9 @@ def clean_idea(i):
             if 0 < pct <= 100:
                 sug.append({"id": x["id"], "pct": pct})
     sug = sorted(sug, key=lambda x: -x["pct"])[:2]
-    # Bóc trend cần clip gốc để lồng vào: ý không có link thì bỏ boc-trend, giữ format còn lại (dưới 70% thì bác sĩ chọn)
-    no_clip = not i.get("links")
+    # Bóc trend cần clip gốc để lồng vào: ý không có link clip ngắn thì bỏ boc-trend, giữ format còn lại (dưới 70% thì bác sĩ chọn)
+    links = i.get("links") or []
+    no_clip = not (any(l in clips for l in links) if clips is not None else links)
     if no_clip:
         sug = [x for x in sug if x["id"] != "boc-trend"]
     if sug:  # từ SUG_AUTO% trở lên mới tự gán; thấp hơn để bác sĩ chọn trên trang
@@ -82,8 +91,10 @@ def clean_idea(i):
         i.pop("fmtSug", None)
         f = i.get("fmt") if i.get("fmt") in SPEC_BY_ID else ""
         i["fmt"] = f or norm_fmt(i.get("fmt")) or norm_fmt(i.get("format"))
-        if no_clip and (i["fmt"] == "boc-trend" or norm_fmt(i.get("format")) == "boc-trend"):
-            i["fmt"], i["format"] = "", ""  # trang đọc lại format cũ khi thiếu fmt, nên xóa luôn chữ "Bóc trend"
+        if no_clip and i["fmt"] == "boc-trend":
+            i["fmt"] = ""
+            if norm_fmt(i.get("format")) == "boc-trend":
+                i["format"] = ""  # trang đọc lại format cũ khi thiếu fmt, nên xóa luôn chữ "Bóc trend"
         if not i.get("format") and i["fmt"]:
             i["format"] = SPEC_BY_ID[i["fmt"]]["name"]
     i["group"] = i.get("group") if i.get("group") in GROUP_BY_ID else ""
@@ -137,7 +148,7 @@ def gemini(prompt):
 
 
 def build_prompt(c, recent):
-    vids = [{k: v.get(k) for k in ("src", "lang", "kw", "title", "channel", "url", "views", "views_per_day",
+    vids = [{k: v.get(k) for k in ("src", "lang", "kw", "title", "channel", "url", "dur", "views", "views_per_day",
                                    "age_days", "questions", "hashtags") if v.get(k) not in (None, [], "")}
             for v in c["videos"]]
     formats = "\n".join(f"- {f['id']}: {f['name']}, {f['line']}" for f in SPECS["formats"])
@@ -170,7 +181,7 @@ NHIỆM VỤ:
    - idea: tiêu đề dạng hook, xưng "mình – bạn" nếu cần, dưới 15 chữ, không hứa kết quả, không "dứt điểm/vĩnh viễn/tốt nhất".
    - why: 1–2 câu vì sao đáng làm. BẮT BUỘC có ít nhất một con số cụ thể chép đúng từ dữ liệu (ví dụ "52.000 view/ngày", "+250% tìm kiếm"), và nếu có thì trích một câu hỏi thật trong bình luận. Không viết chung chung kiểu "hàng trăm nghìn", không bịa số.
    - fmtSug: chấm độ hợp của ý với 11 format dưới đây. Một format hợp rõ (từ 70% trở lên) thì chỉ đưa 1 mục {{id, pct}}; phân vân thì đưa đúng 2 mục có tổng 100 (ví dụ 60 và 40).
-   - Chỉ chấm boc-trend khi ý bóc một clip cụ thể đang lan truyền và link clip đó có trong links. Ý không có link clip thì không chấm boc-trend, chọn format khác hợp hơn (ví dụ giải thích, gật/lắc, trả lời bình luận).
+   - Chỉ chấm boc-trend khi ý bóc một câu khẳng định trong MỘT clip ngắn cụ thể (TikTok, hoặc YouTube có dur tới 180 giây) và link clip đó có trong links. Video giải thích, video dài, kiến thức chung không phải Bóc trend dù có link: chọn format khác hợp hơn (ví dụ giải thích, gật/lắc, trả lời bình luận).
    - format: tên của format có % cao nhất (ví dụ "Xếp hạng", "Trả lời bình luận").
    - topic: một trong các nhóm cho sẵn.
    - group: id nhóm trong DANH SÁCH NHÓM bên dưới.
@@ -455,10 +466,11 @@ def main(root=None, dry=None):
             ideas, status = fallback(c, "Gemini lỗi"), "chua-loc"
     # chỉ giữ link có thật trong dữ liệu
     real = {v["url"] for v in c["videos"]} | {x.get("url") for x in c.get("questions", []) if x.get("url")}
+    clips = short_clips(c["videos"])
     for i in ideas:
         i["links"] = [l for l in i.get("links", []) if l in real][:3]
         i["priority"] = min(2, max(0, int(i.get("priority", 1))))
-        clean_idea(i)
+        clean_idea(i, clips)
     # bỏ câu trích dẫn không có thật trong dữ liệu (Gemini đôi khi tự "bịa" câu hỏi của người xem)
     corpus = " ".join([v.get("title", "") + " " + " ".join(v.get("questions", [])) for v in c["videos"]] +
                       [" ".join(q for q, _ in t.get("rising", [])) for t in c.get("trends", [])] +

@@ -45,7 +45,7 @@ def grounded(text, chunks=(), supports=()):
                             "groundingMetadata": {"groundingChunks": list(chunks), "groundingSupports": list(supports)}}]}
 
 
-IDEA = {"idea": "Xếp hạng hoạt chất trị mụn", "why": "x", "fmt": "xep-hang", "group": "mun-seo", "sub": "thuoc-tri-mun",
+IDEA = {"idea": "Xếp hạng hoạt chất trị mụn", "why": "x", "fmt": "xep-hang", "group": "mun-seo",
         "services": [], "topic": "Mụn, sẹo", "priority": 0, "links": [], "source": "YouTube VN", "format": "Tier list"}
 
 
@@ -63,9 +63,9 @@ class Base(unittest.TestCase):
 class TestSpecs(Base):
     def test_specs_loaded(self):
         self.assertEqual(len(lg.FMT_IDS), 11)
-        self.assertEqual(len(lg.GROUP_IDS), 8)
+        self.assertEqual(len(lg.GROUP_IDS), 6)
         self.assertIn("xep-hang", lg.FMT_IDS)
-        self.assertEqual(lg.SCHEMA["properties"]["ideas"]["items"]["properties"]["fmt"]["enum"], lg.FMT_IDS)
+        self.assertEqual(lg.SCHEMA["properties"]["ideas"]["items"]["properties"]["fmtSug"]["items"]["properties"]["id"]["enum"], lg.FMT_IDS)
         self.assertEqual(lg.SCHEMA["properties"]["ideas"]["items"]["properties"]["group"]["enum"], lg.GROUP_IDS)
         self.assertEqual(lg.SCHEMA["properties"]["ideas"]["items"]["properties"]["services"]["items"]["enum"],
                          [s["id"] for s in lg.SPECS["services"]])
@@ -84,13 +84,15 @@ class TestSpecs(Base):
             self.assertIn(f["id"], p); self.assertIn(f["line"], p)
         for g in lg.SPECS["groups"]:
             self.assertIn(g["id"], p)
-            for s in g["subs"]:
-                self.assertIn(s["id"], p)
 
     def test_clean_idea(self):
         i = lg.clean_idea({"idea": "x", "format": "Tier list", "fmt": "khong-co", "group": "mun-seo", "sub": "nam",
                            "services": ["laser", "spa", "laser"]})
-        self.assertEqual((i["fmt"], i["group"], i["sub"], i["services"]), ("xep-hang", "mun-seo", "", ["laser"]))
+        self.assertEqual((i["fmt"], i["group"], "sub" in i, i["services"]), ("xep-hang", "mun-seo", False, ["laser"]))
+        a = lg.clean_idea({"idea": "z", "fmtSug": [{"id": "gat-lac", "pct": 45}, {"id": "la", "pct": 90}, {"id": "xep-hang", "pct": 55}]})
+        self.assertEqual((a["fmt"], [x["id"] for x in a["fmtSug"]]), ("", ["xep-hang", "gat-lac"]))
+        b = lg.clean_idea({"idea": "t", "fmtSug": [{"id": "top-3", "pct": 80}]})
+        self.assertEqual((b["fmt"], b["format"]), ("top-3", "Top 3"))
         j = lg.clean_idea({"idea": "y", "fmt": "top-3", "format": ""})
         self.assertEqual((j["format"], j["group"], j["services"]), ("Top 3", "", []))
 

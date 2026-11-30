@@ -668,236 +668,34 @@
  ],
  "groups": [
   {
-   "id": "toc",
-   "name": "Tóc & da đầu",
-   "topic": "toc",
-   "subs": [
-    {
-     "id": "rung-toc-noi-tiet",
-     "name": "Rụng tóc nội tiết, hói"
-    },
-    {
-     "id": "rung-toc-sau-sinh",
-     "name": "Rụng tóc sau sinh, do stress"
-    },
-    {
-     "id": "gau-viem-da-dau",
-     "name": "Gàu, viêm da đầu"
-    },
-    {
-     "id": "dieu-tri-toc",
-     "name": "Điều trị tóc tại phòng khám"
-    },
-    {
-     "id": "thuoc-moc-toc",
-     "name": "Thuốc mọc tóc"
-    }
-   ]
+   "id": "tiem",
+   "name": "Tiêm botox & filler",
+   "topic": "tre-hoa"
   },
   {
    "id": "nam-sac-to",
    "name": "Nám & sắc tố",
-   "topic": "nam",
-   "subs": [
-    {
-     "id": "nam",
-     "name": "Nám"
-    },
-    {
-     "id": "tan-nhang",
-     "name": "Tàn nhang, đốm nâu"
-    },
-    {
-     "id": "tham-sau-mun",
-     "name": "Thâm sau mụn"
-    },
-    {
-     "id": "tham-nach-mong",
-     "name": "Thâm vùng nách, mông"
-    },
-    {
-     "id": "laser-peel-sac-to",
-     "name": "Laser, peel"
-    },
-    {
-     "id": "kem-tri-nam",
-     "name": "Kem trị nám, kem trộn"
-    }
-   ]
+   "topic": "nam"
+  },
+  {
+   "id": "nang-co",
+   "name": "Nâng cơ & lão hóa",
+   "topic": "tre-hoa"
+  },
+  {
+   "id": "toc",
+   "name": "Tóc & da đầu",
+   "topic": "toc"
   },
   {
    "id": "mun-seo",
    "name": "Mụn & sẹo",
-   "topic": "mun",
-   "subs": [
-    {
-     "id": "mun-day-thi",
-     "name": "Mụn tuổi dậy thì"
-    },
-    {
-     "id": "mun-noi-tiet",
-     "name": "Mụn nội tiết"
-    },
-    {
-     "id": "mun-lung-nguc",
-     "name": "Mụn lưng, ngực"
-    },
-    {
-     "id": "nan-mun",
-     "name": "Nặn mụn"
-    },
-    {
-     "id": "seo-ro",
-     "name": "Sẹo rỗ"
-    },
-    {
-     "id": "thuoc-tri-mun",
-     "name": "Thuốc trị mụn"
-    }
-   ]
-  },
-  {
-   "id": "nep-nhan",
-   "name": "Nếp nhăn & chảy xệ",
-   "topic": "tre-hoa",
-   "subs": [
-    {
-     "id": "nep-nhan-dong",
-     "name": "Nếp nhăn động"
-    },
-    {
-     "id": "chay-xe",
-     "name": "Chảy xệ, đường viền hàm"
-    },
-    {
-     "id": "hom-the-tich",
-     "name": "Hõm, mất thể tích"
-    },
-    {
-     "id": "da-mong-lo-chan-long",
-     "name": "Da mỏng, lỗ chân lông"
-    },
-    {
-     "id": "vung-mat-co",
-     "name": "Vùng mắt, cổ"
-    }
-   ]
+   "topic": "mun"
   },
   {
    "id": "cham-da",
-   "name": "Chăm da & hoạt chất",
-   "topic": "khac",
-   "subs": [
-    {
-     "id": "chong-nang",
-     "name": "Chống nắng"
-    },
-    {
-     "id": "retinol",
-     "name": "Retinol"
-    },
-    {
-     "id": "hoat-chat-khac",
-     "name": "Hoạt chất khác"
-    },
-    {
-     "id": "routine",
-     "name": "Routine"
-    },
-    {
-     "id": "da-nhay-cam",
-     "name": "Da nhạy cảm"
-    },
-    {
-     "id": "gian-mach",
-     "name": "Giãn mạch"
-    }
-   ]
-  },
-  {
-   "id": "thu-thuat",
-   "name": "Thủ thuật & sau thủ thuật",
-   "topic": "tre-hoa",
-   "subs": [
-    {
-     "id": "tiem",
-     "name": "Tiêm"
-    },
-    {
-     "id": "may-nang-co",
-     "name": "Máy nâng cơ"
-    },
-    {
-     "id": "laser",
-     "name": "Laser"
-    },
-    {
-     "id": "cang-chi-peel",
-     "name": "Căng chỉ, peel"
-    },
-    {
-     "id": "cham-soc-sau",
-     "name": "Chăm sóc sau"
-    },
-    {
-     "id": "bien-chung",
-     "name": "Biến chứng"
-    }
-   ]
-  },
-  {
-   "id": "co-the",
-   "name": "Da cơ thể & nam giới",
-   "topic": "khac",
-   "subs": [
-    {
-     "id": "ran-da",
-     "name": "Rạn da"
-    },
-    {
-     "id": "viem-nang-long",
-     "name": "Viêm nang lông"
-    },
-    {
-     "id": "mo-hoi",
-     "name": "Mồ hôi"
-    },
-    {
-     "id": "triet-long",
-     "name": "Triệt lông"
-    },
-    {
-     "id": "da-nam",
-     "name": "Da nam"
-    }
-   ]
-  },
-  {
-   "id": "trend",
-   "name": "Trend, hiểu lầm & đời sống",
-   "topic": "khac",
-   "subs": [
-    {
-     "id": "meo-truyen-mieng",
-     "name": "Mẹo truyền miệng"
-    },
-    {
-     "id": "trend-mang",
-     "name": "Trend mạng"
-    },
-    {
-     "id": "spa-tham-my-chui",
-     "name": "Spa, thẩm mỹ chui"
-    },
-    {
-     "id": "an-ngu-noi-tiet",
-     "name": "Ăn ngủ, nội tiết"
-    },
-    {
-     "id": "hau-truong",
-     "name": "Hậu trường"
-    }
-   ]
+   "name": "Chăm da & khác",
+   "topic": "khac"
   }
  ],
  "services": [

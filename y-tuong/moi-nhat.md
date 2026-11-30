@@ -1,36 +1,41 @@
-# Ý tưởng radar ngày 2026-11-30
+# Ý tưởng radar ngày 2026-12-01
 
-## 1. Mụn thịt quanh mắt: Có nên tự nặn tại nhà?
-- **Ưu tiên:** Cao · **Chủ đề:** Mụn, sẹo · **Format:** Trả lời bình luận · **Nhóm:** Mụn & sẹo › Nặn mụn · **Dịch vụ:** Laser
-- **Vì sao:** Tìm kiếm 'cách trị mụn thịt ở mắt' tăng +80% trên Google Trends. Nhiều người hỏi 'I have them all over my face what should I do' (1 lượt thích) trên video về mụn thịt.
-- **Nguồn:** Google Trends VN, YouTube nước ngoài, Bình luận · [link 1](https://www.youtube.com/watch?v=JWtj89S6Tco)
+## 1. Dùng Minoxidil bị tác dụng phụ: Dừng hay tiếp tục?
+- **Ưu tiên:** Cao · **Chủ đề:** Rụng tóc · **Format:** Giải thích 100% · **Nhóm:** Tóc & da đầu
+- **Vì sao:** Minoxidil là từ khóa đang tăng mạnh (+300% cho 5% Kirkland). Người dùng lo lắng về tác dụng phụ, điển hình là câu hỏi: 'Sir mera bp 130 140 rehta h kia mujhe oral minoxidil lena cahye?'
+- **Nguồn:** Google Trends VN, YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=4BV_aK1m6kE) · [link 2](https://www.youtube.com/watch?v=XVyVQmbDP0k)
 
-## 2. Rụng tóc nhiều: Thiếu chất hay do bệnh lý?
-- **Ưu tiên:** Cao · **Chủ đề:** Rụng tóc · **Format:** Giải thích · **Nhóm:** Tóc & da đầu › Rụng tóc sau sinh, do stress
-- **Vì sao:** Từ khóa 'rụng tóc nhiều ở nữ la thiếu chất gì' tăng vọt +4050% trên Google Trends. Đây là nỗi lo lớn của tệp khách hàng nữ sau sinh.
-- **Nguồn:** Google Trends VN · [link 1](https://www.youtube.com/watch?v=4obiesqfy9A)
+## 2. Tiêm filler có hại về sau không? Bác sĩ giải mã
+- **Ưu tiên:** Cao · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Giải thích 100% · **Nhóm:** Tiêm botox & filler · **Dịch vụ:** Tiêm
+- **Vì sao:** Từ khóa 'tiêm filler có hại về sau không' tăng vọt +250% trên Google Trends, cho thấy nỗi sợ lớn của khách hàng về an toàn.
+- **Nguồn:** Google Trends VN · [link 1](https://www.youtube.com/watch?v=6lw-n2qKuP0)
 
-## 3. Minoxidil 5%: Dùng sao cho đúng phác đồ?
-- **Ưu tiên:** Cao · **Chủ đề:** Rụng tóc · **Format:** Cách xử lý · **Nhóm:** Tóc & da đầu › Thuốc mọc tóc
-- **Vì sao:** Từ khóa 'minoxidil 5% kirkland' tăng +750% trên Google Trends, cho thấy nhu cầu tự điều trị rụng tóc tại nhà rất cao.
+## 3. Nặn mụn kiểu này: Đẹp đâu chưa thấy, chỉ thấy sẹo
+- **Ưu tiên:** Cao · **Chủ đề:** Mụn, sẹo · **Format:**  · **Nhóm:** Mụn & sẹo · **Dịch vụ:** Peel
+- **Vì sao:** Nhiều bình luận bức xúc về kỹ thuật nặn mụn sai cách trong các video viral (17 likes, 11 likes): 'What is going on with loan? Her students are doing a horrible job.'
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=KJ9eP4EUnAA) · [link 2](https://www.youtube.com/watch?v=-b3BPH_bX6M)
+
+## 4. Trị nám bằng Laser: Tại sao không phải cứ bắn là hết?
+- **Ưu tiên:** Cao · **Chủ đề:** Nám, sạm · **Format:** Giải thích 100% · **Nhóm:** Nám & sắc tố · **Dịch vụ:** Laser
+- **Vì sao:** Nám là dịch vụ chủ lực. Người xem thường lầm tưởng về hiệu quả nhanh chóng, cần giải thích dựa trên bằng chứng khoa học.
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=A_Pb_DyL7Us)
+
+## 5. Mụn hết nhưng thâm đỏ còn mãi: PIE hay PIH?
+- **Ưu tiên:** Vừa · **Chủ đề:** Mụn, sẹo · **Format:** Giải thích 100% · **Nhóm:** Mụn & sẹo · **Dịch vụ:** Laser, Peel
+- **Vì sao:** Khán giả nhầm lẫn giữa thâm đỏ và thâm đen sau mụn, với câu hỏi: 'Wait, PIE isn't actually scarring right, it's just the blood vessels healing slow?' (3 likes).
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=4K9cgr67DwI)
+
+## 6. Tiêm filler xong bao lâu thì tiêm được skinbooster?
+- **Ưu tiên:** Vừa · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Giải thích 100% · **Nhóm:** Tiêm botox & filler · **Dịch vụ:** Tiêm
+- **Vì sao:** Khách hàng quan tâm đến lộ trình kết hợp thủ thuật, với câu hỏi: '필러 받은 얼굴에 6개월 지난후에 다른 스킨부스터 맞아도 되나요?' (5 likes).
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=2o6kVVbIrcc)
+
+## 7. Botox thon gọn hàm: 3 điều cần biết trước khi tiêm
+- **Ưu tiên:** Vừa · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Danh sách 70% / Giải thích 30% · **Nhóm:** Tiêm botox & filler · **Dịch vụ:** Tiêm
+- **Vì sao:** Từ khóa 'botox thon gọn hàm' tăng +60% trên Google Trends. Khách hàng cần thông tin trung thực về thủ thuật này.
 - **Nguồn:** Google Trends VN
 
-## 4. Áp xe nách: Khi nào cần đến bác sĩ?
-- **Ưu tiên:** Vừa · **Chủ đề:** Khác trong da liễu · **Format:** Trả lời bình luận · **Nhóm:** Da cơ thể & nam giới
-- **Vì sao:** Video về áp xe đạt 36.654 view/ngày. Có bình luận hỏi 'Why are these so common in your culture?' cho thấy sự tò mò về bệnh lý này.
-- **Nguồn:** YouTube VN, Bình luận · [link 1](https://www.youtube.com/watch?v=EzZWUmVTpYE)
-
-## 5. Mụn thịt ở mắt: Có phải là mụn thông thường?
-- **Ưu tiên:** Vừa · **Chủ đề:** Mụn, sẹo · **Format:** Trả lời bình luận · **Nhóm:** Mụn & sẹo › Nặn mụn · **Dịch vụ:** Laser
-- **Vì sao:** Người xem hỏi 'Can you mak3 a video about a (i dont know if they are millia but) millia things in a clearred bump thing?' (1 lượt thích). Cần giải thích rõ để tránh tự xử lý sai.
-- **Nguồn:** YouTube nước ngoài, Bình luận · [link 1](https://www.youtube.com/watch?v=JWtj89S6Tco)
-
-## 6. Kem trị nám Dongsung: Bôi bao lâu thì hiệu quả?
-- **Ưu tiên:** Vừa · **Chủ đề:** Nám, sạm · **Format:** Hỏi nhanh · **Nhóm:** Nám & sắc tố › Kem trị nám, kem trộn
-- **Vì sao:** Từ khóa 'kem dongsung trị nám' tăng +50% trên Google Trends. Khách hàng cần góc nhìn chuyên môn về sản phẩm bôi thoa này.
-- **Nguồn:** Google Trends VN
-
-## 7. Mụn sưng to ở nách: Có phải chỉ là mụn?
-- **Ưu tiên:** Thấp · **Chủ đề:** Khác trong da liễu · **Format:** Trả lời bình luận · **Nhóm:** Da cơ thể & nam giới
-- **Vì sao:** Video về áp xe đạt 36.654 view/ngày. Người xem quan tâm đến các nốt sưng đau vùng cơ thể, cần phân biệt mụn và áp xe.
-- **Nguồn:** YouTube VN, Bình luận · [link 1](https://www.youtube.com/watch?v=EzZWUmVTpYE)
+## 8. Dầu dưỡng tự chế trị rụng tóc: Có thực sự hiệu quả?
+- **Ưu tiên:** Vừa · **Chủ đề:** Rụng tóc · **Format:** Đúng hay sai 100% · **Nhóm:** Tóc & da đầu
+- **Vì sao:** 
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=ATYffr59kuA) · [link 2](https://www.youtube.com/watch?v=fD-KVjDGyYM)

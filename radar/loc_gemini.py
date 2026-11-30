@@ -70,6 +70,10 @@ def clean_idea(i):
             if 0 < pct <= 100:
                 sug.append({"id": x["id"], "pct": pct})
     sug = sorted(sug, key=lambda x: -x["pct"])[:2]
+    # Bóc trend cần clip gốc để lồng vào: ý không có link thì bỏ boc-trend, giữ format còn lại (dưới 70% thì bác sĩ chọn)
+    no_clip = not i.get("links")
+    if no_clip:
+        sug = [x for x in sug if x["id"] != "boc-trend"]
     if sug:  # từ SUG_AUTO% trở lên mới tự gán; thấp hơn để bác sĩ chọn trên trang
         i["fmtSug"] = sug
         i["fmt"] = sug[0]["id"] if sug[0]["pct"] >= SUG_AUTO else ""
@@ -78,6 +82,8 @@ def clean_idea(i):
         i.pop("fmtSug", None)
         f = i.get("fmt") if i.get("fmt") in SPEC_BY_ID else ""
         i["fmt"] = f or norm_fmt(i.get("fmt")) or norm_fmt(i.get("format"))
+        if no_clip and (i["fmt"] == "boc-trend" or norm_fmt(i.get("format")) == "boc-trend"):
+            i["fmt"], i["format"] = "", ""  # trang đọc lại format cũ khi thiếu fmt, nên xóa luôn chữ "Bóc trend"
         if not i.get("format") and i["fmt"]:
             i["format"] = SPEC_BY_ID[i["fmt"]]["name"]
     i["group"] = i.get("group") if i.get("group") in GROUP_BY_ID else ""
@@ -164,6 +170,7 @@ NHIỆM VỤ:
    - idea: tiêu đề dạng hook, xưng "mình – bạn" nếu cần, dưới 15 chữ, không hứa kết quả, không "dứt điểm/vĩnh viễn/tốt nhất".
    - why: 1–2 câu vì sao đáng làm. BẮT BUỘC có ít nhất một con số cụ thể chép đúng từ dữ liệu (ví dụ "52.000 view/ngày", "+250% tìm kiếm"), và nếu có thì trích một câu hỏi thật trong bình luận. Không viết chung chung kiểu "hàng trăm nghìn", không bịa số.
    - fmtSug: chấm độ hợp của ý với 11 format dưới đây. Một format hợp rõ (từ 70% trở lên) thì chỉ đưa 1 mục {{id, pct}}; phân vân thì đưa đúng 2 mục có tổng 100 (ví dụ 60 và 40).
+   - Chỉ chấm boc-trend khi ý bóc một clip cụ thể đang lan truyền và link clip đó có trong links. Ý không có link clip thì không chấm boc-trend, chọn format khác hợp hơn (ví dụ giải thích, gật/lắc, trả lời bình luận).
    - format: tên của format có % cao nhất (ví dụ "Xếp hạng", "Trả lời bình luận").
    - topic: một trong các nhóm cho sẵn.
    - group: id nhóm trong DANH SÁCH NHÓM bên dưới.

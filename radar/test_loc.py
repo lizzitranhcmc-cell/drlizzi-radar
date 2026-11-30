@@ -96,6 +96,30 @@ class TestSpecs(Base):
         j = lg.clean_idea({"idea": "y", "fmt": "top-3", "format": ""})
         self.assertEqual((j["format"], j["group"], j["services"]), ("Top 3", "", []))
 
+    def test_boc_trend_needs_clip_link(self):
+        link = ["https://www.tiktok.com/@a/video/1"]
+        # có link clip: giữ Bóc trend
+        k = lg.clean_idea({"idea": "a", "links": link, "fmtSug": [{"id": "boc-trend", "pct": 85}]})
+        self.assertEqual(k["fmt"], "boc-trend")
+        # không link, Bóc trend đứng đầu: bỏ, giữ format còn lại (dưới 70% nên để bác sĩ chọn)
+        a = lg.clean_idea({"idea": "b", "links": [], "fmtSug": [{"id": "boc-trend", "pct": 60}, {"id": "giai-thich", "pct": 40}]})
+        self.assertEqual((a["fmt"], a["fmtSug"], a["format"]), ("", [{"id": "giai-thich", "pct": 40}], "Giải thích"))
+        # không link, Bóc trend đứng thứ hai: chỉ bỏ mục đó
+        b = lg.clean_idea({"idea": "c", "links": [], "fmtSug": [{"id": "gat-lac", "pct": 75}, {"id": "boc-trend", "pct": 25}]})
+        self.assertEqual((b["fmt"], [x["id"] for x in b["fmtSug"]]), ("gat-lac", ["gat-lac"]))
+        # không link, chỉ có Bóc trend: không gán format, không để lại chữ "Bóc trend"
+        c = lg.clean_idea({"idea": "d", "links": [], "fmtSug": [{"id": "boc-trend", "pct": 90}], "format": "Bóc trend"})
+        self.assertEqual((c["fmt"], c["format"], "fmtSug" in c), ("", "", False))
+        # không link, kiểu cũ chỉ có tên format (Factcheck = Bóc trend)
+        d = lg.clean_idea({"idea": "e", "format": "Factcheck"})
+        self.assertEqual((d["fmt"], d["format"]), ("", ""))
+        e = lg.clean_idea({"idea": "f", "links": link, "format": "Factcheck"})
+        self.assertEqual(e["fmt"], "boc-trend")
+
+    def test_prompt_boc_trend_rule(self):
+        p = lg.build_prompt({"videos": [], "trends": [], "questions": []}, [])
+        self.assertIn("Chỉ chấm boc-trend khi", p)
+
 
 class TestFormResearch(Base):
     def test_429_returns_none(self):

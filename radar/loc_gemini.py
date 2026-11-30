@@ -176,13 +176,13 @@ CÂU HỎI THẬT TRONG BÌNH LUẬN (q = câu hỏi, likes = lượt thích, re
 NHIỆM VỤ:
 1. Bỏ mọi thứ không thuộc chủ đề kênh (DIY, mẹo trang điểm, giải trí, sản phẩm không liên quan da/tóc).
 2. Gom theo VẤN ĐỀ người xem đang quan tâm (một ý tưởng có thể dựa trên nhiều video, cả VN lẫn nước ngoài).
-   Đọc kỹ phần CÂU HỎI THẬT: gom các câu hỏi cùng ý (nhiều người hỏi, nhiều lượt thích là tín hiệu mạnh). Ít nhất 4 ý tưởng phải xuất phát từ câu hỏi thật; với các ý này, format thường hợp là "Trả lời bình luận", why phải trích nguyên văn một câu hỏi tiêu biểu trong ngoặc kép và ghi số câu tương tự hoặc số lượt thích, source ghi thêm "Bình luận".
+   Đọc kỹ phần CÂU HỎI THẬT: gom các câu hỏi cùng ý (nhiều người hỏi, nhiều lượt thích là tín hiệu mạnh). Ít nhất 4 ý tưởng phải xuất phát từ câu hỏi thật; với các ý này, format thường hợp là "Giải thích" (trả lời thẳng câu hỏi), why phải trích nguyên văn một câu hỏi tiêu biểu trong ngoặc kép và ghi số câu tương tự hoặc số lượt thích, source ghi thêm "Bình luận".
 3. Viết 8 đến 12 ý tưởng bằng tiếng Việt, ưu tiên chủ đề gắn với thủ thuật và 4 dịch vụ chủ lực.
    - idea: tiêu đề dạng hook, xưng "mình – bạn" nếu cần, dưới 15 chữ, không hứa kết quả, không "dứt điểm/vĩnh viễn/tốt nhất".
    - why: 1–2 câu vì sao đáng làm. BẮT BUỘC có ít nhất một con số cụ thể chép đúng từ dữ liệu (ví dụ "52.000 view/ngày", "+250% tìm kiếm"), và nếu có thì trích một câu hỏi thật trong bình luận. Không viết chung chung kiểu "hàng trăm nghìn", không bịa số.
    - fmtSug: chấm độ hợp của ý với 11 format dưới đây. Một format hợp rõ (từ 70% trở lên) thì chỉ đưa 1 mục {{id, pct}}; phân vân thì đưa đúng 2 mục có tổng 100 (ví dụ 60 và 40).
    - Chỉ chấm boc-trend khi ý bóc một câu khẳng định trong MỘT clip ngắn cụ thể (TikTok, hoặc YouTube có dur tới 180 giây) và link clip đó có trong links. Video giải thích, video dài, kiến thức chung không phải Bóc trend dù có link: chọn format khác hợp hơn (ví dụ giải thích, gật/lắc, trả lời bình luận).
-   - format: tên của format có % cao nhất (ví dụ "Xếp hạng", "Trả lời bình luận").
+   - format: tên của format có % cao nhất (ví dụ "Danh sách", "Giải thích").
    - topic: một trong các nhóm cho sẵn.
    - group: id nhóm trong DANH SÁCH NHÓM bên dưới.
    - services: id các dịch vụ của phòng khám mà video có thể dẫn tới (để [] nếu không có): {services}.
@@ -225,8 +225,6 @@ def form_prompt(idea):
     head = " | ".join(f"{h['label']}: <{_field_hint(h)}>" for h in spec["head"])
     cols = " | ".join(f"<{c['label']}>" for c in spec["cols"]) + " | <nguồn>"
     extra = ""
-    if spec["id"] == "xep-hang":
-        extra = "- Kiểu \"Điểm /10\" thì cột đầu là điểm (ví dụ 7.5) thay cho hạng.\n"
     law = ("- Luật: được nêu hoạt chất, nêu tên hãng khi làm ví dụ; không \"tốt nhất\", \"số 1\"; không so với cơ sở hay "
            "bác sĩ cụ thể; không hứa kết quả, không \"dứt điểm/vĩnh viễn\"." + (f" {spec['law']}." if spec.get("law") else ""))
     return f"""Bạn giúp Dr Lizzi, bác sĩ da liễu thẩm mỹ ở Việt Nam, chuẩn bị nháp cho một video ngắn dạng "{spec['name']}" ({spec['line']}).
@@ -408,12 +406,12 @@ form_research.stopped = False
 
 
 def add_form_blocks(ideas):
-    """Gọi form_research cho tối đa FORM_MAX ý có fmt (Xếp hạng trước, rồi theo ưu tiên). Dừng ở 429 đầu tiên."""
+    """Gọi form_research cho tối đa FORM_MAX ý có fmt (Danh sách trước, rồi theo ưu tiên). Dừng ở 429 đầu tiên."""
     if os.environ.get("FORM_SEARCH", "1") == "0":
         return 0
     form_research.stopped = False
     pick = sorted((i for i in ideas if i.get("fmt") in SPEC_BY_ID),
-                  key=lambda i: (i["fmt"] != "xep-hang", i.get("priority", 1)))[:FORM_MAX]
+                  key=lambda i: (i["fmt"] != "danh-sach", i.get("priority", 1)))[:FORM_MAX]
     t0, n = time.monotonic(), 0
     for i in pick:
         if form_research.stopped or time.monotonic() - t0 > FORM_BUDGET:

@@ -2,11 +2,212 @@
  "_note": "Sinh tự động từ thu-vien/thu-vien-kich-ban.html bằng thu-vien/kiem-thu/xuat-format-specs.mjs. Không sửa tay.",
  "formats": [
   {
+   "id": "giai-thich",
+   "icon": "💬",
+   "name": "Giải thích",
+   "line": "Bác sĩ trả lời một câu hỏi, cần thì chia từng bước",
+   "block": "GIẢI THÍCH",
+   "key": "point",
+   "min": 2,
+   "max": 5,
+   "order": "Trả lời thẳng trước → từng ý (nếu là cách xử lý thì theo bước: bỏ thói quen sai → tại nhà → thủ thuật) → ⭐ ý quan trọng nhất hoặc khi nào phải đi khám cuối",
+   "research": "Con số và khẳng định cần nguồn",
+   "law": "Đọc bình luận thì che tên và ảnh người bình luận",
+   "talk": "co",
+   "head": [
+    {
+     "k": "question",
+     "label": "Câu hỏi",
+     "type": "text",
+     "alias": [
+      "Bình luận",
+      "Vấn đề"
+     ],
+     "hint": "câu người xem hay hỏi; nếu là bình luận thì chép nguyên văn"
+    },
+    {
+     "k": "answer",
+     "label": "Trả lời ngắn",
+     "type": "text",
+     "alias": [
+      "Trả lời thẳng",
+      "Trả lời"
+     ],
+     "hint": "1 câu, nói ngay đầu video"
+    }
+   ],
+   "cols": [
+    {
+     "k": "point",
+     "label": "Ý",
+     "type": "text",
+     "hint": "lý do, bước làm hoặc điều cần biết"
+    },
+    {
+     "k": "detail",
+     "label": "Ví dụ, con số",
+     "type": "text"
+    }
+   ]
+  },
+  {
+   "id": "danh-sach",
+   "icon": "🔢",
+   "name": "Danh sách",
+   "line": "Kể 3–5 điều, hoặc xếp từ tốt đến kém",
+   "block": "DANH SÁCH",
+   "key": "item",
+   "min": 3,
+   "max": 7,
+   "order": "Mục quen trước → mục gây tranh cãi → ⭐ mục bất ngờ hoặc quan trọng nhất cuối",
+   "research": "Mỗi mục: đúng không, có bằng chứng không, nguồn",
+   "law": "Được nêu mỹ phẩm theo hoạt chất, nêu hãng khi làm ví dụ. Không nhận tiền hãng, không gắn link bán. Không \"tốt nhất\", \"số 1\". Không so với cơ sở hay bác sĩ cụ thể",
+   "talk": "co",
+   "head": [
+    {
+     "k": "title",
+     "label": "Tên video",
+     "type": "text",
+     "alias": [
+      "Tên",
+      "Tiêu đề",
+      "Tên danh sách"
+     ]
+    },
+    {
+     "k": "criteria",
+     "label": "Xếp theo",
+     "type": "text",
+     "alias": [
+      "Tiêu chí"
+     ],
+     "hint": "không bắt buộc, ví dụ \"hiệu quả và an toàn\""
+    }
+   ],
+   "cols": [
+    {
+     "k": "item",
+     "label": "Mục",
+     "type": "text"
+    },
+    {
+     "k": "why",
+     "label": "Lời ngắn",
+     "type": "text",
+     "hint": "lý do hoặc câu đáp, 1 câu; xếp hạng thì nói hạng ở đây"
+    }
+   ]
+  },
+  {
+   "id": "so-sanh",
+   "icon": "⚖️",
+   "name": "So sánh",
+   "line": "Đặt 2 lựa chọn cạnh nhau, nói ai hợp cái nào",
+   "block": "SO SÁNH",
+   "key": "option",
+   "min": 2,
+   "max": 4,
+   "order": "Lựa chọn quen thuộc trước → ⭐ lựa chọn bác sĩ khuyên (hoặc trái số đông) cuối",
+   "research": "Cơ sở cho từng lựa chọn",
+   "law": "Không so với cơ sở hay bác sĩ cụ thể",
+   "talk": "co",
+   "head": [
+    {
+     "k": "title",
+     "label": "Tên video",
+     "type": "text",
+     "alias": [
+      "Tên",
+      "Chủ đề"
+     ],
+     "hint": "ví dụ \"Botox hay filler\""
+    }
+   ],
+   "cols": [
+    {
+     "k": "option",
+     "label": "Lựa chọn",
+     "type": "text"
+    },
+    {
+     "k": "fit",
+     "label": "Hợp với ai",
+     "type": "text"
+    },
+    {
+     "k": "why",
+     "label": "Vì sao",
+     "type": "text",
+     "hint": "1 câu"
+    }
+   ]
+  },
+  {
+   "id": "dung-sai",
+   "icon": "✅",
+   "name": "Đúng hay sai",
+   "line": "Đọc từng lời đồn, bác sĩ phán đúng hay sai",
+   "block": "ĐÚNG HAY SAI",
+   "key": "q",
+   "min": 4,
+   "max": 7,
+   "order": "Câu dễ → câu gây tranh cãi → ⭐ câu bất ngờ nhất cuối",
+   "research": "Đúng sai của từng câu",
+   "law": "",
+   "talk": "it",
+   "head": [
+    {
+     "k": "title",
+     "label": "Tên video",
+     "type": "text",
+     "alias": [
+      "Tên",
+      "Tiêu đề"
+     ]
+    }
+   ],
+   "cols": [
+    {
+     "k": "q",
+     "label": "Lời đồn",
+     "type": "text",
+     "alias": [
+      "Câu"
+     ]
+    },
+    {
+     "k": "ans",
+     "label": "Đáp",
+     "type": "choice",
+     "choices": [
+      {
+       "v": "Đúng",
+       "label": "Đúng"
+      },
+      {
+       "v": "Sai",
+       "label": "Sai"
+      },
+      {
+       "v": "Đúng một phần",
+       "label": "Đúng một phần"
+      }
+     ]
+    },
+    {
+     "k": "why",
+     "label": "Vì sao",
+     "type": "text",
+     "hint": "≤ 12 chữ"
+    }
+   ]
+  },
+  {
    "id": "boc-trend",
-   "icon": "🔍",
-   "name": "Bóc trend",
-   "line": "Lồng clip trend, phán đúng hay sai. Có kiểu Duet bên trong",
-   "block": "BÓC TREND",
+   "icon": "🎬",
+   "name": "Bóc clip",
+   "line": "Phải có link clip đang lan truyền. Lồng clip vào rồi phán đúng hay sai",
+   "block": "BÓC CLIP",
    "key": "point",
    "min": 2,
    "max": 3,
@@ -18,7 +219,8 @@
     {
      "k": "link",
      "label": "Link clip",
-     "type": "text"
+     "type": "text",
+     "hint": "bắt buộc: link TikTok, Reels hoặc Shorts"
     },
     {
      "k": "quote",
@@ -44,41 +246,6 @@
        "label": "Đúng một phần"
       }
      ]
-    },
-    {
-     "k": "danger",
-     "label": "Mức nguy hiểm",
-     "type": "choice",
-     "choices": [
-      {
-       "v": "thấp",
-       "label": "thấp"
-      },
-      {
-       "v": "vừa",
-       "label": "vừa"
-      },
-      {
-       "v": "cao",
-       "label": "cao"
-      }
-     ]
-    },
-    {
-     "k": "kind",
-     "label": "Kiểu",
-     "type": "choice",
-     "choices": [
-      {
-       "v": "boc",
-       "label": "Bóc"
-      },
-      {
-       "v": "duet",
-       "label": "Duet"
-      }
-     ],
-     "def": "boc"
     }
    ],
    "cols": [
@@ -96,341 +263,10 @@
    ]
   },
   {
-   "id": "xep-hang",
-   "icon": "🏆",
-   "name": "Xếp hạng",
-   "line": "Xếp các cách làm theo hạng S-A-B-C hoặc điểm /10",
-   "block": "XẾP HẠNG",
-   "key": "name",
-   "min": 4,
-   "max": 8,
-   "order": "Món quen và dễ đoán trước → món gây tranh cãi ở giữa → ⭐ món bất ngờ cuối. Không xếp theo hạng, để người xem không đoán trước được",
-   "research": "Mỗi món: hiệu quả có bằng chứng không, rủi ro, nguồn",
-   "law": "Được xếp mỹ phẩm theo hoạt chất, nêu hãng thoải mái khi làm ví dụ. Không nhận tiền hãng, không gắn link bán. Không \"tốt nhất\", \"số 1\". Không so với cơ sở hay bác sĩ cụ thể",
-   "talk": "it",
-   "head": [
-    {
-     "k": "title",
-     "label": "Tên video",
-     "type": "text",
-     "alias": [
-      "Tên",
-      "Tiêu đề"
-     ]
-    },
-    {
-     "k": "kind",
-     "label": "Kiểu",
-     "type": "choice",
-     "choices": [
-      {
-       "v": "tier",
-       "label": "Hạng S-A-B-C",
-       "alias": [
-        "hang",
-        "tier"
-       ]
-      },
-      {
-       "v": "score",
-       "label": "Điểm /10",
-       "alias": [
-        "diem",
-        "score",
-        "cham diem"
-       ]
-      }
-     ],
-     "def": "tier"
-    },
-    {
-     "k": "criteria",
-     "label": "Tiêu chí",
-     "type": "text",
-     "alias": [
-      "Xếp theo",
-      "Chấm theo"
-     ],
-     "hint": "ví dụ \"hiệu quả và an toàn\", \"đáng tiền không\"; thêm nhóm đối tượng nếu có (\"da dầu mụn\")"
-    },
-    {
-     "k": "series",
-     "label": "Tên series",
-     "type": "text",
-     "alias": [
-      "Series"
-     ],
-     "hint": "tùy chọn, ví dụ \"Bác sĩ xếp hạng\", hiện ở chữ mở đầu"
-    }
-   ],
-   "cols": [
-    {
-     "k": "tier",
-     "label": "Hạng",
-     "type": "choice",
-     "choices": [
-      {
-       "v": "S",
-       "label": "S"
-      },
-      {
-       "v": "A",
-       "label": "A"
-      },
-      {
-       "v": "B",
-       "label": "B"
-      },
-      {
-       "v": "C",
-       "label": "C"
-      },
-      {
-       "v": "D",
-       "label": "D"
-      }
-     ]
-    },
-    {
-     "k": "name",
-     "label": "Tên món",
-     "type": "text"
-    },
-    {
-     "k": "why",
-     "label": "Lý do",
-     "type": "text",
-     "hint": "1 câu, ≤ 15 chữ"
-    }
-   ]
-  },
-  {
-   "id": "hoi-nhanh",
-   "icon": "⚡",
-   "name": "Hỏi nhanh",
-   "line": "5–7 câu hỏi, mỗi câu đáp một dòng",
-   "block": "HỎI NHANH",
-   "key": "q",
-   "min": 5,
-   "max": 7,
-   "order": "Câu dễ → câu gây tranh cãi → ⭐ câu mạnh nhất cuối",
-   "research": "Đúng sai của từng câu đáp",
-   "law": "",
-   "talk": "it",
-   "head": [
-    {
-     "k": "series",
-     "label": "Tên series",
-     "type": "text",
-     "alias": [
-      "Series"
-     ],
-     "hint": "ví dụ \"Hỏi nhanh đáp gọn\""
-    },
-    {
-     "k": "topic",
-     "label": "Chủ đề",
-     "type": "text"
-    }
-   ],
-   "cols": [
-    {
-     "k": "q",
-     "label": "Câu hỏi",
-     "type": "text",
-     "hint": "hoặc lời đồn"
-    },
-    {
-     "k": "a",
-     "label": "Đáp",
-     "type": "text",
-     "hint": "1 dòng, ≤ 12 chữ"
-    }
-   ]
-  },
-  {
-   "id": "giai-thich",
-   "icon": "💡",
-   "name": "Giải thích",
-   "line": "Một câu hỏi, giải bằng ví dụ, con số",
-   "block": "GIẢI THÍCH",
-   "key": "show",
-   "min": 2,
-   "max": 4,
-   "order": "Từ ít tới nhiều, tăng dần → ⭐ \"khoảng cách với thực tế\" cuối",
-   "research": "Con số có nguồn",
-   "law": "",
-   "talk": "co",
-   "head": [
-    {
-     "k": "question",
-     "label": "Câu hỏi",
-     "type": "text"
-    },
-    {
-     "k": "prop",
-     "label": "Đạo cụ",
-     "type": "text",
-     "hint": "dùng để demo"
-    }
-   ],
-   "cols": [
-    {
-     "k": "show",
-     "label": "Cho thấy gì",
-     "type": "text"
-    },
-    {
-     "k": "num",
-     "label": "Con số",
-     "type": "text"
-    },
-    {
-     "k": "mean",
-     "label": "Nghĩa là gì",
-     "type": "text"
-    }
-   ]
-  },
-  {
-   "id": "cach-xu-ly",
-   "icon": "🪜",
-   "name": "Cách xử lý",
-   "line": "Từng bước xử lý một vấn đề",
-   "block": "CÁCH XỬ LÝ",
-   "key": "step",
-   "min": 3,
-   "max": 4,
-   "order": "Leo thang: bỏ thói quen sai → tại nhà → thủ thuật → ⭐ khi nào phải đi khám cuối",
-   "research": "Hoạt chất, tần suất, bằng chứng",
-   "law": "",
-   "talk": "co",
-   "head": [
-    {
-     "k": "problem",
-     "label": "Vấn đề",
-     "type": "text"
-    },
-    {
-     "k": "cause",
-     "label": "Nguyên nhân",
-     "type": "text",
-     "hint": "1 câu"
-    },
-    {
-     "k": "normal",
-     "label": "Câu bình thường hóa",
-     "type": "text",
-     "hint": "ví dụ \"Rụng tóc sau sinh là bình thường\""
-    }
-   ],
-   "cols": [
-    {
-     "k": "step",
-     "label": "Bước",
-     "type": "text"
-    },
-    {
-     "k": "todo",
-     "label": "Làm gì",
-     "type": "text"
-    },
-    {
-     "k": "note",
-     "label": "Lưu ý hoặc tần suất",
-     "type": "text"
-    }
-   ]
-  },
-  {
-   "id": "kieu-nao",
-   "icon": "🔀",
-   "name": "Bạn thuộc kiểu nào",
-   "line": "Chia nhóm, mỗi nhóm một cách làm",
-   "block": "KIỂU NÀO",
-   "key": "group",
-   "min": 3,
-   "max": 4,
-   "order": "Nhóm phổ biến trước → ⭐ nhóm cần đi khám (hoặc nhóm \"yên tâm, bình thường\") cuối",
-   "research": "Dấu hiệu phân biệt, cách xử lý",
-   "law": "",
-   "talk": "co",
-   "head": [
-    {
-     "k": "opener",
-     "label": "Câu mở",
-     "type": "text",
-     "hint": "\"Không phải ai bị X cũng giống nhau\""
-    },
-    {
-     "k": "criteria",
-     "label": "Tiêu chí chia nhóm",
-     "type": "text"
-    }
-   ],
-   "cols": [
-    {
-     "k": "group",
-     "label": "Nhóm",
-     "type": "text"
-    },
-    {
-     "k": "sign",
-     "label": "Dấu hiệu nhận biết",
-     "type": "text"
-    },
-    {
-     "k": "todo",
-     "label": "Nên làm gì",
-     "type": "text"
-    }
-   ]
-  },
-  {
-   "id": "tra-loi-bl",
-   "icon": "💬",
-   "name": "Trả lời bình luận",
-   "line": "Đọc bình luận, trả lời thẳng",
-   "block": "TRẢ LỜI BÌNH LUẬN",
-   "key": "reason",
-   "min": 2,
-   "max": 3,
-   "order": "Trả lời thẳng → lý do → ⭐ việc nên làm cuối",
-   "research": "Cái gì cần nguồn trong câu trả lời",
-   "law": "Che tên và ảnh người bình luận",
-   "talk": "co",
-   "head": [
-    {
-     "k": "comment",
-     "label": "Bình luận",
-     "type": "text"
-    },
-    {
-     "k": "shot",
-     "label": "Ảnh chụp bình luận",
-     "type": "text",
-     "hint": "nếu có"
-    },
-    {
-     "k": "answer",
-     "label": "Trả lời thẳng",
-     "type": "text",
-     "hint": "1 câu"
-    }
-   ],
-   "cols": [
-    {
-     "k": "reason",
-     "label": "Lý do hoặc ví dụ",
-     "type": "text"
-    }
-   ]
-  },
-  {
    "id": "hau-truong",
-   "icon": "🎬",
+   "icon": "🏥",
    "name": "Hậu trường",
-   "line": "Quay một buổi tiêm, laser tại phòng khám",
+   "line": "Quay buổi làm thật ở phòng khám",
    "block": "HẬU TRƯỜNG",
    "key": "scene",
    "min": 4,
@@ -472,196 +308,6 @@
      "k": "feel",
      "label": "Cảm giác hoặc thời gian",
      "type": "text"
-    }
-   ]
-  },
-  {
-   "id": "a-hay-b",
-   "icon": "⚖️",
-   "name": "A hay B",
-   "line": "Đặt hai lựa chọn cạnh nhau, chọn một",
-   "block": "A HAY B",
-   "key": "a",
-   "min": 3,
-   "max": 5,
-   "order": "Cặp dễ → cặp khó → ⭐ cặp trái kỳ vọng cuối",
-   "research": "Cơ sở cho từng lựa chọn",
-   "law": "",
-   "talk": "khong",
-   "head": [
-    {
-     "k": "talk",
-     "label": "Lời",
-     "type": "choice",
-     "choices": [
-      {
-       "v": "khong",
-       "label": "Không lời"
-      },
-      {
-       "v": "co",
-       "label": "Có lời"
-      }
-     ],
-     "def": "khong"
-    },
-    {
-     "k": "topic",
-     "label": "Chủ đề",
-     "type": "text"
-    }
-   ],
-   "cols": [
-    {
-     "k": "a",
-     "label": "A",
-     "type": "text"
-    },
-    {
-     "k": "b",
-     "label": "B",
-     "type": "text"
-    },
-    {
-     "k": "pick",
-     "label": "Chọn",
-     "type": "choice",
-     "choices": [
-      {
-       "v": "A",
-       "label": "A"
-      },
-      {
-       "v": "B",
-       "label": "B"
-      }
-     ]
-    },
-    {
-     "k": "why",
-     "label": "Vì sao",
-     "type": "text",
-     "hint": "≤ 10 chữ"
-    }
-   ]
-  },
-  {
-   "id": "top-3",
-   "icon": "🔢",
-   "name": "Top 3",
-   "line": "Đếm ngược 3 hoặc 5 điều",
-   "block": "TOP",
-   "key": "item",
-   "min": 3,
-   "max": 5,
-   "order": "Đếm ngược, ⭐ hạng 1 cuối (điều ít người biết nhất)",
-   "research": "Lý do của từng mục",
-   "law": "",
-   "talk": "co",
-   "head": [
-    {
-     "k": "title",
-     "label": "Tên danh sách",
-     "type": "text",
-     "alias": [
-      "Tên"
-     ]
-    },
-    {
-     "k": "count",
-     "label": "Số mục",
-     "type": "choice",
-     "choices": [
-      {
-       "v": "3",
-       "label": "3"
-      },
-      {
-       "v": "5",
-       "label": "5"
-      }
-     ],
-     "def": "3"
-    }
-   ],
-   "cols": [
-    {
-     "k": "rank",
-     "label": "Hạng",
-     "type": "text",
-     "hint": "số"
-    },
-    {
-     "k": "item",
-     "label": "Mục",
-     "type": "text"
-    },
-    {
-     "k": "why",
-     "label": "Lý do",
-     "type": "text",
-     "hint": "1 câu"
-    }
-   ]
-  },
-  {
-   "id": "gat-lac",
-   "icon": "👍",
-   "name": "Gật / Lắc",
-   "line": "Không lời, gật đầu hoặc lắc đầu với từng câu",
-   "block": "GẬT LẮC",
-   "key": "q",
-   "min": 4,
-   "max": 6,
-   "order": "Câu dễ → câu gây tranh cãi → ⭐ câu bất ngờ nhất cuối",
-   "research": "Đúng sai của từng câu",
-   "law": "",
-   "talk": "khong",
-   "head": [
-    {
-     "k": "title",
-     "label": "Tiêu đề",
-     "type": "text",
-     "alias": [
-      "Tên"
-     ],
-     "hint": "\"Bác sĩ trả lời không cần nói\""
-    },
-    {
-     "k": "music",
-     "label": "Nhạc gợi ý",
-     "type": "text",
-     "alias": [
-      "Nhạc"
-     ]
-    }
-   ],
-   "cols": [
-    {
-     "k": "q",
-     "label": "Câu",
-     "type": "text"
-    },
-    {
-     "k": "ans",
-     "label": "Đáp",
-     "type": "choice",
-     "choices": [
-      {
-       "v": "Đúng",
-       "label": "Đúng"
-      },
-      {
-       "v": "Sai",
-       "label": "Sai"
-      }
-     ]
-    },
-    {
-     "k": "move",
-     "label": "Động tác",
-     "type": "text",
-     "hint": "gật, lắc, nhún vai, cười"
     }
    ]
   }
@@ -722,10 +368,13 @@
  ],
  "aliases": [
   [
-   "gat-lac",
+   "dung-sai",
    [
     "myth hay fact",
-    "dung sai"
+    "dung sai",
+    "dung hay sai",
+    "gat",
+    "gat lac"
    ]
   ],
   [
@@ -735,28 +384,21 @@
     "duet",
     "reaction",
     "kiem chung",
-    "boc"
+    "boc",
+    "boc clip",
+    "boc trend"
    ]
   ],
   [
-   "hoi-nhanh",
+   "danh-sach",
    [
+    "danh sach",
     "rapidfire",
     "hoi nhanh",
-    "hoi chi dap an"
-   ]
-  ],
-  [
-   "xep-hang",
-   [
+    "hoi chi dap an",
     "cham diem",
     "tier",
-    "xep hang"
-   ]
-  ],
-  [
-   "top-3",
-   [
+    "xep hang",
     "top",
     "se dung"
    ]
@@ -765,50 +407,28 @@
    "giai-thich",
    [
     "explainer",
-    "giai thich"
-   ]
-  ],
-  [
-   "cach-xu-ly",
-   [
+    "giai thich",
     "playbook",
     "cach xu ly",
-    "huong dan"
-   ]
-  ],
-  [
-   "kieu-nao",
-   [
-    "sorter",
-    "kieu nao"
-   ]
-  ],
-  [
-   "tra-loi-bl",
-   [
+    "huong dan",
     "tra loi binh luan",
     "tra loi bl"
+   ]
+  ],
+  [
+   "so-sanh",
+   [
+    "so sanh",
+    "sorter",
+    "kieu nao",
+    "chon 1 trong 2",
+    "a hay b"
    ]
   ],
   [
    "hau-truong",
    [
     "hau truong"
-   ]
-  ],
-  [
-   "a-hay-b",
-   [
-    "chon 1 trong 2",
-    "a hay b",
-    "so sanh"
-   ]
-  ],
-  [
-   "gat-lac",
-   [
-    "gat",
-    "gat lac"
    ]
   ]
  ]

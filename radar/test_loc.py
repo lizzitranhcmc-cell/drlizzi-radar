@@ -32,11 +32,11 @@ class FakeResp:
         return False
 
 
-XH_BLOCK = """XẾP HẠNG
-Tên video: Hoạt chất trị mụn | Kiểu: Hạng S-A-B-C | Tiêu chí: hiệu quả và an toàn
-A | Benzoyl peroxide | Diệt khuẩn mụn, rẻ | AAD 2024
-B | Tràm trà | Bằng chứng yếu
-S* | Adapalene | Thông lỗ chân lông, dùng lâu dài | AAD 2024
+XH_BLOCK = """DANH SÁCH
+Tên video: Hoạt chất trị mụn | Xếp theo: hiệu quả và an toàn
+Benzoyl peroxide | Diệt khuẩn mụn, rẻ | AAD 2024
+Tràm trà | Bằng chứng yếu
+Adapalene* | Thông lỗ chân lông, dùng lâu dài | AAD 2024
 Chốt: Bạn xếp tràm trà ở hạng nào?"""
 
 
@@ -45,7 +45,7 @@ def grounded(text, chunks=(), supports=()):
                             "groundingMetadata": {"groundingChunks": list(chunks), "groundingSupports": list(supports)}}]}
 
 
-IDEA = {"idea": "Xếp hạng hoạt chất trị mụn", "why": "x", "fmt": "xep-hang", "group": "mun-seo",
+IDEA = {"idea": "Xếp hạng hoạt chất trị mụn", "why": "x", "fmt": "danh-sach", "group": "mun-seo",
         "services": [], "topic": "Mụn, sẹo", "priority": 0, "links": [], "source": "YouTube VN", "format": "Tier list"}
 
 
@@ -62,20 +62,21 @@ class Base(unittest.TestCase):
 
 class TestSpecs(Base):
     def test_specs_loaded(self):
-        self.assertEqual(len(lg.FMT_IDS), 11)
+        self.assertEqual(lg.FMT_IDS, ["giai-thich", "danh-sach", "so-sanh", "dung-sai", "boc-trend", "hau-truong"])
         self.assertEqual(len(lg.GROUP_IDS), 6)
-        self.assertIn("xep-hang", lg.FMT_IDS)
         self.assertEqual(lg.SCHEMA["properties"]["ideas"]["items"]["properties"]["fmtSug"]["items"]["properties"]["id"]["enum"], lg.FMT_IDS)
         self.assertEqual(lg.SCHEMA["properties"]["ideas"]["items"]["properties"]["group"]["enum"], lg.GROUP_IDS)
         self.assertEqual(lg.SCHEMA["properties"]["ideas"]["items"]["properties"]["services"]["items"]["enum"],
                          [s["id"] for s in lg.SPECS["services"]])
 
     def test_norm_fmt_same_as_page(self):
-        for a, b in [["FACTCHECK", "boc-trend"], ["Factcheck", "boc-trend"], ["Duet / Reaction", "boc-trend"], ["Myth hay fact", "gat-lac"],
-                     ["Đúng/Sai cử chỉ", "gat-lac"], ["Playbook", "cach-xu-ly"], ["SORTER", "kieu-nao"], ["Chấm điểm /10", "xep-hang"],
-                     ["Tier list S/A/B/C", "xep-hang"], ["Top 3 / Top 5", "top-3"], ["Sẽ dùng / Không bao giờ", "top-3"],
-                     ["Hỏi – chỉ đáp án", "hoi-nhanh"], ["Hậu trường liệu trình", "hau-truong"], ["Chọn 1 trong 2", "a-hay-b"],
-                     ["Trả lời bình luận", "tra-loi-bl"], ["EXPLAINER", "giai-thich"], ["Kể case", ""], ["", ""]]:
+        for a, b in [["FACTCHECK", "boc-trend"], ["Factcheck", "boc-trend"], ["Duet / Reaction", "boc-trend"], ["Myth hay fact", "dung-sai"],
+                     ["Đúng/Sai cử chỉ", "dung-sai"], ["Playbook", "giai-thich"], ["SORTER", "so-sanh"], ["Chấm điểm /10", "danh-sach"],
+                     ["Tier list S/A/B/C", "danh-sach"], ["Top 3 / Top 5", "danh-sach"], ["Sẽ dùng / Không bao giờ", "danh-sach"],
+                     ["xep-hang", "danh-sach"], ["gat-lac", "dung-sai"], ["a-hay-b", "so-sanh"], ["kieu-nao", "so-sanh"],
+                     ["tra-loi-bl", "giai-thich"], ["cach-xu-ly", "giai-thich"], ["hoi-nhanh", "danh-sach"], ["top-3", "danh-sach"],
+                     ["Hỏi – chỉ đáp án", "danh-sach"], ["Hậu trường liệu trình", "hau-truong"], ["Chọn 1 trong 2", "so-sanh"],
+                     ["Trả lời bình luận", "giai-thich"], ["EXPLAINER", "giai-thich"], ["Kể case", ""], ["", ""]]:
             self.assertEqual(lg.norm_fmt(a), b, a)
 
     def test_prompt_lists_formats_and_groups(self):
@@ -88,13 +89,13 @@ class TestSpecs(Base):
     def test_clean_idea(self):
         i = lg.clean_idea({"idea": "x", "format": "Tier list", "fmt": "khong-co", "group": "mun-seo", "sub": "nam",
                            "services": ["laser", "spa", "laser"]})
-        self.assertEqual((i["fmt"], i["group"], "sub" in i, i["services"]), ("xep-hang", "mun-seo", False, ["laser"]))
-        a = lg.clean_idea({"idea": "z", "fmtSug": [{"id": "gat-lac", "pct": 45}, {"id": "la", "pct": 90}, {"id": "xep-hang", "pct": 55}]})
-        self.assertEqual((a["fmt"], [x["id"] for x in a["fmtSug"]]), ("", ["xep-hang", "gat-lac"]))
-        b = lg.clean_idea({"idea": "t", "fmtSug": [{"id": "top-3", "pct": 80}]})
-        self.assertEqual((b["fmt"], b["format"]), ("top-3", "Top 3"))
-        j = lg.clean_idea({"idea": "y", "fmt": "top-3", "format": ""})
-        self.assertEqual((j["format"], j["group"], j["services"]), ("Top 3", "", []))
+        self.assertEqual((i["fmt"], i["group"], "sub" in i, i["services"]), ("danh-sach", "mun-seo", False, ["laser"]))
+        a = lg.clean_idea({"idea": "z", "fmtSug": [{"id": "dung-sai", "pct": 45}, {"id": "la", "pct": 90}, {"id": "danh-sach", "pct": 55}]})
+        self.assertEqual((a["fmt"], [x["id"] for x in a["fmtSug"]]), ("", ["danh-sach", "dung-sai"]))
+        b = lg.clean_idea({"idea": "t", "fmtSug": [{"id": "danh-sach", "pct": 80}]})
+        self.assertEqual((b["fmt"], b["format"]), ("danh-sach", "Danh sách"))
+        j = lg.clean_idea({"idea": "y", "fmt": "danh-sach", "format": ""})
+        self.assertEqual((j["format"], j["group"], j["services"]), ("Danh sách", "", []))
 
     def test_boc_trend_needs_clip_link(self):
         link = ["https://www.tiktok.com/@a/video/1"]
@@ -105,8 +106,8 @@ class TestSpecs(Base):
         a = lg.clean_idea({"idea": "b", "links": [], "fmtSug": [{"id": "boc-trend", "pct": 60}, {"id": "giai-thich", "pct": 40}]})
         self.assertEqual((a["fmt"], a["fmtSug"], a["format"]), ("", [{"id": "giai-thich", "pct": 40}], "Giải thích"))
         # không link, Bóc trend đứng thứ hai: chỉ bỏ mục đó
-        b = lg.clean_idea({"idea": "c", "links": [], "fmtSug": [{"id": "gat-lac", "pct": 75}, {"id": "boc-trend", "pct": 25}]})
-        self.assertEqual((b["fmt"], [x["id"] for x in b["fmtSug"]]), ("gat-lac", ["gat-lac"]))
+        b = lg.clean_idea({"idea": "c", "links": [], "fmtSug": [{"id": "dung-sai", "pct": 75}, {"id": "boc-trend", "pct": 25}]})
+        self.assertEqual((b["fmt"], [x["id"] for x in b["fmtSug"]]), ("dung-sai", ["dung-sai"]))
         # không link, chỉ có Bóc trend: không gán format, không để lại chữ "Bóc trend"
         c = lg.clean_idea({"idea": "d", "links": [], "fmtSug": [{"id": "boc-trend", "pct": 90}], "format": "Bóc trend"})
         self.assertEqual((c["fmt"], c["format"], "fmtSug" in c), ("", "", False))
@@ -176,11 +177,11 @@ class TestFormResearch(Base):
         self.assertNotIn("responseMimeType", body.get("generationConfig", {}))
         self.assertNotIn("khoa-gia", m.call_args[0][0].full_url)
         prompt = body["contents"][0]["parts"][0]["text"]
-        for s in ("XẾP HẠNG", "Tên video", "Tiêu chí", "Hạng", "Tên món", "Lý do", "Chốt:"):
+        for s in ("DANH SÁCH", "Tên video", "Xếp theo", "Mục", "Lời ngắn", "Chốt:"):
             self.assertIn(s, prompt)
 
     def test_extracts_block_from_chatter(self):
-        txt = "Đây là kết quả:\n```\n**XẾP HẠNG**\n" + XH_BLOCK.split("\n", 1)[1] + "\n```\nCần gì thêm cứ hỏi."
+        txt = "Đây là kết quả:\n```\n**DANH SÁCH**\n" + XH_BLOCK.split("\n", 1)[1] + "\n```\nCần gì thêm cứ hỏi."
         with mock.patch.object(lg.urllib.request, "urlopen", return_value=FakeResp(grounded(txt))):
             self.assertEqual(lg.form_research(IDEA), XH_BLOCK)
 
@@ -192,8 +193,8 @@ class TestFormResearch(Base):
                     {"segment": {"text": "Thông lỗ chân lông, dùng lâu dài"}, "groundingChunkIndices": [0, 1]}]
         out = lg.form_research_raw(IDEA, grounded(XH_BLOCK, chunks, supports))
         lines = out.split("\n")
-        self.assertEqual(lines[3], "B | Tràm trà | Bằng chứng yếu | example.com https://example.com/b/c")
-        self.assertTrue(lines[4].startswith("S* | Adapalene | Thông lỗ chân lông, dùng lâu dài | AAD 2024 | aad.org https://vertexaisearch"))
+        self.assertEqual(lines[3], "Tràm trà | Bằng chứng yếu | example.com https://example.com/b/c")
+        self.assertTrue(lines[4].startswith("Adapalene* | Thông lỗ chân lông, dùng lâu dài | AAD 2024 | aad.org https://vertexaisearch"))
         self.assertEqual(lines[5], "Chốt: Bạn xếp tràm trà ở hạng nào?")
         self.assertEqual(lines[6], "Nguồn: pubmed.ncbi.nlm.nih.gov https://pubmed.ncbi.nlm.nih.gov/1/")
         self.parseable(out, 3, True)
@@ -201,29 +202,29 @@ class TestFormResearch(Base):
     def parseable(self, block, n_units, has_links):
         if not GEN.exists() or not shutil.which("node"):
             self.skipTest("không có node hoặc trang (chạy trong repo radar riêng)")
-        r = subprocess.run(["node", str(GEN), "--parse", "xep-hang"], input=block, capture_output=True, text=True,
+        r = subprocess.run(["node", str(GEN), "--parse", "danh-sach"], input=block, capture_output=True, text=True,
                            encoding="utf-8", timeout=60)
         self.assertEqual(r.returncode, 0, r.stderr)
         p = json.loads(r.stdout)
-        self.assertEqual(p["fmt"], "xep-hang"); self.assertEqual(len(p["units"]), n_units); self.assertTrue(p["end"])
-        self.assertEqual(p["head"]["kind"], "tier")
+        self.assertEqual(p["fmt"], "danh-sach"); self.assertEqual(len(p["units"]), n_units); self.assertTrue(p["end"])
+        self.assertEqual(p["head"]["criteria"], "hiệu quả và an toàn")
         if has_links:
             self.assertIn("https://vertexaisearch", p["units"][2]["src"])
             self.assertIn("https://example.com/b/c", p["units"][1]["src"])
             self.assertTrue(p["units"][2].get("star"))
 
-    def test_single_column_format_padding(self):
-        idea = {**IDEA, "fmt": "tra-loi-bl"}
-        blk = "TRẢ LỜI BÌNH LUẬN\nBình luận: Da dầu có cần kem dưỡng không? | Trả lời thẳng: Có\nDa dầu vẫn thiếu nước\nChốt: Bạn dùng kem gì?"
+    def test_missing_column_padding(self):
+        idea = {**IDEA, "fmt": "giai-thich"}
+        blk = "GIẢI THÍCH\nCâu hỏi: Da dầu có cần kem dưỡng không? | Trả lời ngắn: Có\nDa dầu vẫn thiếu nước |\nChốt: Bạn dùng kem gì?"
         chunks = [{"web": {"uri": "https://a.vn/x", "title": "a.vn"}}]
         supports = [{"segment": {"text": "Da dầu vẫn thiếu nước"}, "groundingChunkIndices": [0]}]
         out = lg.form_research_raw(idea, grounded(blk, chunks, supports))
-        self.assertEqual(out.split("\n")[2], "Da dầu vẫn thiếu nước | a.vn https://a.vn/x")
+        self.assertEqual(out.split("\n")[2], "Da dầu vẫn thiếu nước |  | a.vn https://a.vn/x")
 
 
 class TestBatch(Base):
     def ideas(self, n):
-        return [{**IDEA, "idea": f"Ý {k}", "fmt": lg.FMT_IDS[k % 11], "priority": k % 3} for k in range(n)]
+        return [{**IDEA, "idea": f"Ý {k}", "fmt": lg.FMT_IDS[k % len(lg.FMT_IDS)], "priority": k % 3} for k in range(n)]
 
     def test_max_five_calls(self):
         ideas = self.ideas(8)
@@ -231,12 +232,12 @@ class TestBatch(Base):
             lg.add_form_blocks(ideas)
         self.assertEqual(m.call_count, 5)
 
-    def test_xep_hang_first(self):
+    def test_danh_sach_first(self):
         ideas = self.ideas(12)
         order = []
         with mock.patch.object(lg, "form_research", side_effect=lambda i: order.append(i["fmt"]) or None):
             lg.add_form_blocks(ideas)
-        self.assertEqual(order[0], "xep-hang")
+        self.assertEqual(order[0], "danh-sach")
 
     def test_stop_after_first_429(self):
         with mock.patch.object(lg.urllib.request, "urlopen", side_effect=http_error(429)) as m:
@@ -306,7 +307,7 @@ class TestMain(Base):
             lg.main(root=self.root, dry=False)
         out = self.read()
         self.assertEqual(out["ideas"][0]["form_block"], XH_BLOCK)
-        self.assertIn("XẾP HẠNG", (self.root / "y-tuong" / "moi-nhat.md").read_text(encoding="utf-8"))
+        self.assertIn("DANH SÁCH", (self.root / "y-tuong" / "moi-nhat.md").read_text(encoding="utf-8"))
 
 
 if __name__ == "__main__":

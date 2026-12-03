@@ -1,51 +1,46 @@
-# Ý tưởng radar ngày 2026-12-02
+# Ý tưởng radar ngày 2026-12-03
 
-## 1. Minoxidil uống hay bôi: Đừng để mất tiền oan
+## 1. Tiêm filler có hại về sau không? Sự thật bác sĩ cần nói
+- **Ưu tiên:** Cao · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Giải thích 100% · **Nhóm:** Tiêm botox & filler · **Dịch vụ:** Tiêm
+- **Vì sao:** Từ khóa 'tiêm filler có hại về sau không' đang tăng +90% trên Google Trends. Khách hàng rất lo lắng về biến chứng lâu dài, cần bác sĩ giải đáp trung thực.
+- **Nguồn:** Google Trends VN
+
+## 2. Da mặt chảy xệ: Tập luyện hay cần can thiệp máy?
+- **Ưu tiên:** Cao · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Giải thích 70% / So sánh 30% · **Nhóm:** Nâng cơ & lão hóa · **Dịch vụ:** Máy nâng cơ, Căng chỉ
+- **Vì sao:** Có câu hỏi thực tế: 'Bác sĩ oi da mặt chị bị chay sệ tập tập Thế nào cho đúng. ❤'. Video gốc có 3.196 view/ngày, chứng tỏ nhu cầu tìm giải pháp cho da chảy xệ rất cao.
+- **Nguồn:** Bình luận · [link 1](https://www.youtube.com/watch?v=UzhQDxH4GMk)
+
+## 3. Dừng thuốc rụng tóc: Tóc có rụng lại không?
 - **Ưu tiên:** Cao · **Chủ đề:** Rụng tóc · **Format:** Giải thích 100% · **Nhóm:** Tóc & da đầu
-- **Vì sao:** Nhiều người hỏi về sự khác biệt giữa dùng thuốc uống và bôi, ví dụ câu hỏi: "Why you avoid minoxidil oral consumption? Is there any consequence if we consume?" (0 lượt thích). Cần làm rõ để tránh tự ý dùng thuốc.
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=x8U4h5QRQsI)
+- **Vì sao:** Câu hỏi 'the problem with minox is it doesnt fucking work' (12 likes) và câu hỏi về việc dùng thuốc lâu dài cho thấy nỗi lo về sự phụ thuộc thuốc của khách hàng.
+- **Nguồn:** Bình luận · [link 1](https://www.youtube.com/watch?v=HWi3BFFD1tI)
 
-## 2. Nặn mụn tại nhà: Tại sao bạn đang tự làm hỏng da mình?
-- **Ưu tiên:** Cao · **Chủ đề:** Mụn, sẹo · **Format:** Giải thích 100% · **Nhóm:** Mụn & sẹo · **Dịch vụ:** Peel
-- **Vì sao:** Video cảnh báo nặn mụn có 50.496 views. Người xem thắc mắc: "I somehow keep squeezing after seeing some blood and after that voila some more oatmeal..." (3 lượt thích).
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=hTT7LyGw7H8)
+## 4. Trẻ hóa da U70: Kết quả thực tế trông như thế nào?
+- **Ưu tiên:** Cao · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Hậu trường 100% · **Nhóm:** Nâng cơ & lão hóa · **Dịch vụ:** Tiêm, Máy nâng cơ
+- **Vì sao:** Video 'KẾT QUẢ TRẺ HÓA LÀN DA CÔ KHÁCH U70' có 6.570 views/ngày. Khách hàng lớn tuổi rất quan tâm đến kết quả tự nhiên, không phẫu thuật.
+- **Nguồn:** YouTube VN · [link 1](https://www.youtube.com/watch?v=l956HtD8-5g)
 
-## 3. Dừng thuốc rụng tóc: Tóc có rụng lại như cũ?
-- **Ưu tiên:** Cao · **Chủ đề:** Rụng tóc · **Format:** Giải thích 100% · **Nhóm:** Tóc & da đầu
-- **Vì sao:** Video này có 50.338 views. Câu hỏi thực tế: "Don't you become tolerant to minoxidil longterm and it becomes useless then your hair falls out again?" (0 lượt thích).
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=pQEbShP_x4c)
-
-## 4. Thermage FLX: Tại sao giá lại cao như vậy?
-- **Ưu tiên:** Cao · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Giải thích 100% · **Nhóm:** Nâng cơ & lão hóa · **Dịch vụ:** Máy nâng cơ
-- **Vì sao:** Video công nghệ Thermage có 134.670 views. Người xem quan tâm đến giá trị thực sự của công nghệ.
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=nm3KqDGM2hs)
-
-## 5. Bôi kem trị nám mãi không hết? Đây là lý do
-- **Ưu tiên:** Vừa · **Chủ đề:** Nám, sạm · **Format:** Giải thích 100% · **Nhóm:** Nám & sắc tố · **Dịch vụ:** Laser
-- **Vì sao:** Video về nám có 50.087 views. Người xem hoài nghi về hiệu quả của kem bôi. Cần giải thích cơ chế để khách hàng hiểu tại sao cần can thiệp chuyên sâu.
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=O-SaGUgiVyk)
-
-## 6. Đắp lòng trắng trứng lên mặt: Da đẹp hay nhiễm khuẩn?
-- **Ưu tiên:** Vừa · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:**  · **Nhóm:** Nâng cơ & lão hóa · **Dịch vụ:** Máy nâng cơ
-- **Vì sao:** Video về mẹo trứng gà có 63.838 views. Cần bóc trần trend này vì người xem hỏi: "How often should you do this with egg white and for how long do we leave it on for?" (0 lượt thích).
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=3nhYtSD7k30)
-
-## 7. Tiêm Skinbooster: Đau không và bao lâu thì đẹp?
-- **Ưu tiên:** Vừa · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Giải thích 100% · **Nhóm:** Tiêm botox & filler · **Dịch vụ:** Tiêm
-- **Vì sao:** Video về Skinbooster có 6.344 views. Người xem quan tâm: "¿Cuales son los parches para las ojeras Laura? ¿Para que sirven?" (0 lượt thích).
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=IDR0bzbIy8I)
-
-## 8. Uống vitamin D, kẽm trị rụng tóc: Có cần bác sĩ?
+## 5. Minoxidil: Dùng bao lâu thì có kết quả?
 - **Ưu tiên:** Vừa · **Chủ đề:** Rụng tóc · **Format:** Giải thích 100% · **Nhóm:** Tóc & da đầu
-- **Vì sao:** 
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=x8U4h5QRQsI)
+- **Vì sao:** Câu hỏi 'How many days process bro??' nhận được 22 likes và 2 replies. Người dùng rất nóng lòng muốn biết lộ trình thực tế, không phải quảng cáo.
+- **Nguồn:** Bình luận · [link 1](https://www.youtube.com/watch?v=3qBAYWn3Tic)
 
-## 9. Miếng dán mụn: Có thực sự 'hút' được mụn không?
-- **Ưu tiên:** Vừa · **Chủ đề:** Mụn, sẹo · **Format:** Giải thích 100% · **Nhóm:** Mụn & sẹo
-- **Vì sao:** Người xem thắc mắc về cơ chế: "What is the point of the pimple patch?" (0 lượt thích). Cần giải thích đúng công dụng.
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=hTT7LyGw7H8)
+## 6. Trị nám bằng Retinol: Có thực sự hiệu quả?
+- **Ưu tiên:** Vừa · **Chủ đề:** Nám, sạm · **Format:** Đúng hay sai 100% · **Nhóm:** Nám & sắc tố · **Dịch vụ:** Laser, Peel
+- **Vì sao:** Từ khóa 'retinol trị nám' đang tăng +110% trên Google Trends. Khách hàng đang tự tìm hiểu nhưng cần bác sĩ cảnh báo về nồng độ và cách dùng.
+- **Nguồn:** Google Trends VN
 
-## 10. Dầu dưỡng 'thần thánh': Có thực sự trị được mọi vấn đề da?
-- **Ưu tiên:** Vừa · **Chủ đề:** Khác trong da liễu · **Format:** Bóc clip 100% · **Nhóm:** Chăm da & khác
-- **Vì sao:** Video bóc phốt dầu dưỡng có 73.728 views. Người xem bình luận: "everyone says oil does something to the point that i'm convinced no type of oil will do anything." (8 lượt thích).
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=xxD4OcVS3qE)
+## 7. Peel da trị mụn: Khi nào nên, khi nào không?
+- **Ưu tiên:** Vừa · **Chủ đề:** Mụn, sẹo · **Format:** Danh sách 100% · **Nhóm:** Mụn & sẹo · **Dịch vụ:** Peel
+- **Vì sao:** Từ khóa 'peel da trị mụn' tăng +100% trên Google Trends. Đây là thủ thuật phổ biến nhưng dễ gây biến chứng nếu làm sai cách.
+- **Nguồn:** Google Trends VN
+
+## 8. Tiêm filler cằm: Giá bao nhiêu là hợp lý?
+- **Ưu tiên:** Vừa · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Giải thích 100% · **Nhóm:** Tiêm botox & filler · **Dịch vụ:** Tiêm
+- **Vì sao:** Từ khóa 'tiêm filler cằm giá bao nhiêu' tăng +60% trên Google Trends. Khách hàng thường bị thu hút bởi giá rẻ mà quên mất rủi ro.
+- **Nguồn:** Google Trends VN
+
+## 9. Sẹo mụn lâu năm: Có nên tin vào quảng cáo 'hết sạch'?
+- **Ưu tiên:** Vừa · **Chủ đề:** Mụn, sẹo · **Format:** Đúng hay sai 100% · **Nhóm:** Mụn & sẹo · **Dịch vụ:** Laser, Peel
+- **Vì sao:** Video về 'Hormonal acne treatment' có 50.456 views. Khách hàng bị mụn lâu năm rất dễ tin vào các quảng cáo thổi phồng, cần bác sĩ định hướng lại kỳ vọng.
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=e7RrTjt94BM)

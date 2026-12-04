@@ -1,16 +1,62 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "status": "da-loc",
  "model": "gemini-3.1-flash-lite",
  "ideas": [
   {
-   "idea": "Tiêm filler có hại về sau không? Sự thật bác sĩ cần nói",
-   "why": "Từ khóa 'tiêm filler có hại về sau không' đang tăng +90% trên Google Trends. Khách hàng rất lo lắng về biến chứng lâu dài, cần bác sĩ giải đáp trung thực.",
+   "idea": "Thermage, Ultherapy: Giá cao liệu có đáng tiền?",
+   "why": "Video về giá trị của thủ thuật nâng cơ có 10.050 view/ngày. Câu hỏi thật: '572만원이 1회 가격이에요…?' (13 likes) cho thấy khách hàng rất quan tâm đến chi phí thực tế.",
    "format": "Giải thích",
    "topic": "Trẻ hóa, thủ thuật",
    "priority": 0,
-   "links": [],
-   "source": "Google Trends VN",
+   "links": [
+    "https://www.youtube.com/watch?v=FUw5n0W5y3o"
+   ],
+   "source": "YouTube VN",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "nang-co",
+   "services": [
+    "may"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Máy nâng cơ tại nhà vs. Thủ thuật tại phòng khám",
+   "why": "Video về thiết bị làm đẹp có 51.628 view. Câu hỏi thật: 'So, is it worth buying or no? 😅' (4 likes) là nỗi băn khoăn lớn của người tiêu dùng.",
+   "format": "So sánh",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=aurbg-9aNUo"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "so-sanh",
+     "pct": 100
+    }
+   ],
+   "group": "cham-da",
+   "services": [
+    "tiem"
+   ],
+   "fmt": "so-sanh"
+  },
+  {
+   "idea": "Tại sao nhiều người 'nghiện' thẩm mỹ dù rủi ro?",
+   "why": "Video về rủi ro thẩm mỹ có 50.911 view. Câu hỏi thật: 'What I wanna know is where is everyone getting the money for all these procedures?!?! 🤯' (108 likes) cho thấy sự tò mò về chi phí và giá trị.",
+   "format": "Giải thích",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=fgsfYWWRiKE"
+   ],
+   "source": "YouTube nước ngoài",
    "fmtSug": [
     {
      "id": "giai-thich",
@@ -24,169 +70,60 @@
    "fmt": "giai-thich"
   },
   {
-   "idea": "Da mặt chảy xệ: Tập luyện hay cần can thiệp máy?",
-   "why": "Có câu hỏi thực tế: 'Bác sĩ oi da mặt chị bị chay sệ tập tập Thế nào cho đúng. ❤'. Video gốc có 3.196 view/ngày, chứng tỏ nhu cầu tìm giải pháp cho da chảy xệ rất cao.",
+   "idea": "Tự trị mụn tại nhà: Khi nào da đang 'kêu cứu'?",
+   "why": "Nhiều bình luận như 'It doesn't I have already used it burns skin and makes are skin feel dry...' (1 like) cho thấy rủi ro khi tự dùng thuốc trị mụn.",
    "format": "Giải thích",
-   "topic": "Trẻ hóa, thủ thuật",
-   "priority": 0,
+   "topic": "Mụn, sẹo",
+   "priority": 1,
    "links": [
-    "https://www.youtube.com/watch?v=UzhQDxH4GMk"
+    "https://www.youtube.com/watch?v=-AdM52Ecspk"
    ],
-   "source": "Bình luận",
+   "source": "YouTube nước ngoài",
    "fmtSug": [
     {
      "id": "giai-thich",
-     "pct": 70
-    },
-    {
-     "id": "so-sanh",
-     "pct": 30
+     "pct": 100
     }
    ],
-   "group": "nang-co",
+   "group": "mun-seo",
    "services": [
-    "may",
-    "chi"
+    "peel"
    ],
    "fmt": "giai-thich"
   },
   {
-   "idea": "Minoxidil: Dùng bao lâu thì có kết quả?",
-   "why": "Câu hỏi 'How many days process bro??' nhận được 22 likes và 2 replies. Người dùng rất nóng lòng muốn biết lộ trình thực tế, không phải quảng cáo.",
-   "format": "Giải thích",
+   "idea": "Rụng tóc sau sinh: Mẹo dân gian hay can thiệp y tế?",
+   "why": "Video về rụng tóc sau sinh có 127.880 view. Cần giải thích khi nào cần can thiệp y tế thay vì mẹo dân gian.",
+   "format": "Danh sách",
    "topic": "Rụng tóc",
    "priority": 1,
    "links": [
-    "https://www.youtube.com/watch?v=3qBAYWn3Tic"
+    "https://www.youtube.com/watch?v=ZVgXcS6t9wc"
    ],
-   "source": "Bình luận",
-   "fmtSug": [
-    {
-     "id": "giai-thich",
-     "pct": 100
-    }
-   ],
-   "group": "toc",
-   "services": [],
-   "fmt": "giai-thich"
-  },
-  {
-   "idea": "Trị nám bằng Retinol: Có thực sự hiệu quả?",
-   "why": "Từ khóa 'retinol trị nám' đang tăng +110% trên Google Trends. Khách hàng đang tự tìm hiểu nhưng cần bác sĩ cảnh báo về nồng độ và cách dùng.",
-   "format": "Đúng hay sai",
-   "topic": "Nám, sạm",
-   "priority": 1,
-   "links": [],
-   "source": "Google Trends VN",
-   "fmtSug": [
-    {
-     "id": "dung-sai",
-     "pct": 100
-    }
-   ],
-   "group": "nam-sac-to",
-   "services": [
-    "laser",
-    "peel"
-   ],
-   "fmt": "dung-sai"
-  },
-  {
-   "idea": "Peel da trị mụn: Khi nào nên, khi nào không?",
-   "why": "Từ khóa 'peel da trị mụn' tăng +100% trên Google Trends. Đây là thủ thuật phổ biến nhưng dễ gây biến chứng nếu làm sai cách.",
-   "format": "Danh sách",
-   "topic": "Mụn, sẹo",
-   "priority": 1,
-   "links": [],
-   "source": "Google Trends VN",
+   "source": "YouTube nước ngoài",
    "fmtSug": [
     {
      "id": "danh-sach",
      "pct": 100
     }
    ],
-   "group": "mun-seo",
-   "services": [
-    "peel"
-   ],
+   "group": "toc",
+   "services": [],
    "fmt": "danh-sach"
   },
   {
-   "idea": "Tiêm filler cằm: Giá bao nhiêu là hợp lý?",
-   "why": "Từ khóa 'tiêm filler cằm giá bao nhiêu' tăng +60% trên Google Trends. Khách hàng thường bị thu hút bởi giá rẻ mà quên mất rủi ro.",
+   "idea": "Thẩm mỹ tự nhiên: Làm sao để đẹp mà không 'lố'?",
+   "why": "Bình luận 'This is why I’m happy I love myself 😩' (6 likes) phản ánh tâm lý e ngại can thiệp thẩm mỹ. Cần giải thích sự khác biệt giữa làm đẹp tự nhiên và lạm dụng.",
    "format": "Giải thích",
    "topic": "Trẻ hóa, thủ thuật",
-   "priority": 1,
-   "links": [],
-   "source": "Google Trends VN",
-   "fmtSug": [
-    {
-     "id": "giai-thich",
-     "pct": 100
-    }
-   ],
-   "group": "tiem",
-   "services": [
-    "tiem"
-   ],
-   "fmt": "giai-thich"
-  },
-  {
-   "idea": "Dừng thuốc rụng tóc: Tóc có rụng lại không?",
-   "why": "Câu hỏi 'the problem with minox is it doesnt fucking work' (12 likes) và câu hỏi về việc dùng thuốc lâu dài cho thấy nỗi lo về sự phụ thuộc thuốc của khách hàng.",
-   "format": "Giải thích",
-   "topic": "Rụng tóc",
-   "priority": 0,
+   "priority": 2,
    "links": [
-    "https://www.youtube.com/watch?v=HWi3BFFD1tI"
-   ],
-   "source": "Bình luận",
-   "fmtSug": [
-    {
-     "id": "giai-thich",
-     "pct": 100
-    }
-   ],
-   "group": "toc",
-   "services": [],
-   "fmt": "giai-thich"
-  },
-  {
-   "idea": "Sẹo mụn lâu năm: Có nên tin vào quảng cáo 'hết sạch'?",
-   "why": "Video về 'Hormonal acne treatment' có 50.456 views. Khách hàng bị mụn lâu năm rất dễ tin vào các quảng cáo thổi phồng, cần bác sĩ định hướng lại kỳ vọng.",
-   "format": "Đúng hay sai",
-   "topic": "Mụn, sẹo",
-   "priority": 1,
-   "links": [
-    "https://www.youtube.com/watch?v=e7RrTjt94BM"
+    "https://www.youtube.com/watch?v=fgsfYWWRiKE"
    ],
    "source": "YouTube nước ngoài",
    "fmtSug": [
     {
-     "id": "dung-sai",
-     "pct": 100
-    }
-   ],
-   "group": "mun-seo",
-   "services": [
-    "laser",
-    "peel"
-   ],
-   "fmt": "dung-sai"
-  },
-  {
-   "idea": "Trẻ hóa da U70: Kết quả thực tế trông như thế nào?",
-   "why": "Video 'KẾT QUẢ TRẺ HÓA LÀN DA CÔ KHÁCH U70' có 6.570 views/ngày. Khách hàng lớn tuổi rất quan tâm đến kết quả tự nhiên, không phẫu thuật.",
-   "format": "Hậu trường",
-   "topic": "Trẻ hóa, thủ thuật",
-   "priority": 0,
-   "links": [
-    "https://www.youtube.com/watch?v=l956HtD8-5g"
-   ],
-   "source": "YouTube VN",
-   "fmtSug": [
-    {
-     "id": "hau-truong",
+     "id": "giai-thich",
      "pct": 100
     }
    ],
@@ -195,7 +132,7 @@
     "may",
     "tiem"
    ],
-   "fmt": "hau-truong"
+   "fmt": "giai-thich"
   }
  ]
 }

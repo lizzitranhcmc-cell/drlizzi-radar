@@ -1,31 +1,89 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "status": "da-loc",
  "model": "gemini-3.1-flash-lite",
  "ideas": [
   {
-   "idea": "Lược điện trị hói: Công nghệ hay chỉ là 'cú lừa'?",
-   "why": "Video về lược điện trị hói đạt 826.660 view/ngày. Khán giả hoài nghi: '하아.......치료제도 아니고 빗? 장난하냐' (320 likes). Cần bóc trần các thiết bị không có cơ sở khoa học.",
-   "format": "Bóc clip",
+   "idea": "Minoxidil: Dùng rồi có phải dùng cả đời?",
+   "why": "Chủ đề rụng tóc đang rất nóng với 264.853 lượt xem/ngày từ kênh Dr. Nakul Somani. Người xem lo lắng: \"Kya minoxidil lene k bad use kbhi chhod nhi skte? To kya jivn bhr lena pdega?\"",
+   "format": "Giải thích",
    "topic": "Rụng tóc",
    "priority": 0,
    "links": [
-    "https://www.youtube.com/watch?v=vxC_UpAzoSQ"
+    "https://www.youtube.com/watch?v=Q80xKVkabQA"
    ],
    "source": "YouTube nước ngoài",
    "fmtSug": [
     {
-     "id": "boc-trend",
+     "id": "giai-thich",
      "pct": 100
     }
    ],
    "group": "toc",
    "services": [],
-   "fmt": "boc-trend"
+   "fmt": "giai-thich"
   },
   {
-   "idea": "Retinol trị nám: Bôi sao để da sáng, không 'toang'?",
-   "why": "Từ khóa 'retinol trị nám' tăng 200% trên Google Trends VN. Người xem cần hướng dẫn thực tế về nồng độ và cách dùng thay vì chỉ nghe quảng cáo.",
+   "idea": "Dùng dầu xả vào chân tóc: Đúng hay sai?",
+   "why": "Dựa trên video về routine tắm (227.464 lượt xem), khán giả rất bối rối: \"So now I'm confused because I've always heard to NOT condition to the roots?\" (129 lượt thích).",
+   "format": "Đúng hay sai",
+   "topic": "Rụng tóc",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=RuIxXa_VECc"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "dung-sai",
+     "pct": 100
+    }
+   ],
+   "group": "toc",
+   "services": [],
+   "fmt": "dung-sai"
+  },
+  {
+   "idea": "Kem trị nám: Tại sao bôi mãi không hết?",
+   "why": "Từ khóa 'kem trị nám tốt nhất việt nam' tăng đột biến +17950% trên Google Trends VN, cho thấy nhu cầu tìm kiếm giải pháp thực tế thay vì quảng cáo.",
+   "format": "Giải thích",
+   "topic": "Nám, sạm",
+   "priority": 0,
+   "links": [],
+   "source": "Google Trends VN",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "nam-sac-to",
+   "services": [],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Tắm nước nóng: Thói quen hủy hoại làn da?",
+   "why": "Nhiều người thừa nhận nghiện tắm nước nóng dù biết hại da. Một bình luận tiêu biểu: \"I'm so miserable because I'm addicted to hot showers but I know they're so bad for the skin\" (9 lượt thích).",
+   "format": "Giải thích",
+   "topic": "Khác trong da liễu",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=RuIxXa_VECc"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "cham-da",
+   "services": [],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Bắn laser trị nám: Có làm mỏng da không?",
+   "why": "Từ khóa 'bắn laser trị nám' tăng +50% trên Google Trends VN. Đây là nỗi lo lớn nhất của khách hàng khi cân nhắc dịch vụ laser.",
    "format": "Giải thích",
    "topic": "Nám, sạm",
    "priority": 0,
@@ -39,13 +97,13 @@
    ],
    "group": "nam-sac-to",
    "services": [
-    "peel"
+    "laser"
    ],
    "fmt": "giai-thich"
   },
   {
-   "idea": "Tiêm filler: Bao lâu thì tan và rủi ro thực sự là gì?",
-   "why": "Từ khóa 'tiêm filler có an toàn không' tăng 110% trên Google Trends. Khách hàng đang lo lắng về tính an toàn lâu dài.",
+   "idea": "Tiêm filler có an toàn không? Bác sĩ giải đáp",
+   "why": "Từ khóa 'tiêm filler có an toàn không' tăng +50% trên Google Trends VN. Khách hàng cần thông tin trung thực về rủi ro và độ an toàn.",
    "format": "Giải thích",
    "topic": "Trẻ hóa, thủ thuật",
    "priority": 0,
@@ -54,11 +112,7 @@
    "fmtSug": [
     {
      "id": "giai-thich",
-     "pct": 80
-    },
-    {
-     "id": "dung-sai",
-     "pct": 20
+     "pct": 100
     }
    ],
    "group": "tiem",
@@ -68,40 +122,16 @@
    "fmt": "giai-thich"
   },
   {
-   "idea": "Serum vi kim: Có thực sự thu nhỏ lỗ chân lông?",
-   "why": "Video về serum vi kim đạt 74.634 view/ngày. Cần giải thích cơ chế thực tế của sản phẩm bôi thoa so với thủ thuật chuyên sâu.",
-   "format": "Bóc clip",
-   "topic": "Mụn, sẹo",
-   "priority": 1,
-   "links": [
-    "https://www.youtube.com/watch?v=LXF4T3P-ALE"
-   ],
-   "source": "YouTube VN",
-   "fmtSug": [
-    {
-     "id": "boc-trend",
-     "pct": 100
-    }
-   ],
-   "group": "mun-seo",
-   "services": [
-    "peel"
-   ],
-   "fmt": "boc-trend"
-  },
-  {
-   "idea": "Tập Face Yoga có thực sự nâng cơ mặt?",
-   "why": "Video về bài tập nâng cơ đạt 17.190 view/ngày. Khán giả hỏi: 'large open pore k liye exercise hai????'. Cần làm rõ giới hạn của tập luyện so với máy nâng cơ.",
-   "format": "Đúng hay sai",
+   "idea": "Nâng cơ mặt: Máy tại nhà vs. Thủ thuật tại phòng khám",
+   "why": "Từ khóa 'hifu nâng cơ' tăng +50% trên Google Trends VN. Người xem cần phân biệt hiệu quả giữa thiết bị cầm tay và công nghệ chuyên sâu.",
+   "format": "So sánh",
    "topic": "Trẻ hóa, thủ thuật",
    "priority": 1,
-   "links": [
-    "https://www.youtube.com/watch?v=dw_Z43b9uOA"
-   ],
-   "source": "YouTube nước ngoài",
+   "links": [],
+   "source": "Google Trends VN",
    "fmtSug": [
     {
-     "id": "dung-sai",
+     "id": "so-sanh",
      "pct": 100
     }
    ],
@@ -109,16 +139,36 @@
    "services": [
     "may"
    ],
-   "fmt": "dung-sai"
+   "fmt": "so-sanh"
   },
   {
-   "idea": "Tóc rụng thưa thớt: Khi nào là dấu hiệu bệnh lý?",
-   "why": "Video về rụng tóc đạt 32.167 view/ngày.",
+   "idea": "Da khô, nhạy cảm: Có cần dùng kem dưỡng chứa Ceramide?",
+   "why": "Video của Dr. Dray (71.941 lượt xem) cho thấy sự quan tâm lớn về thành phần dưỡng da. Bình luận: \"CeraVe burns my skin all the time. Why?!?\" (7 lượt thích).",
+   "format": "Giải thích",
+   "topic": "Khác trong da liễu",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=msD3pr8n6WU"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "cham-da",
+   "services": [],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Rụng tóc sau sinh: Khi nào cần can thiệp y tế?",
+   "why": "Chủ đề rụng tóc sau sinh có video đạt 132.495 lượt xem/ngày. Khách hàng cần biết khi nào là sinh lý bình thường và khi nào cần gặp bác sĩ.",
    "format": "Giải thích",
    "topic": "Rụng tóc",
-   "priority": 0,
+   "priority": 1,
    "links": [
-    "https://www.youtube.com/watch?v=uES71rS2yvQ"
+    "https://www.youtube.com/watch?v=WnrwxS3oiYs"
    ],
    "source": "YouTube nước ngoài",
    "fmtSug": [
@@ -130,74 +180,6 @@
    "group": "toc",
    "services": [],
    "fmt": "giai-thich"
-  },
-  {
-   "idea": "Kem trị nám tự chế: Tại sao bác sĩ da liễu khuyên 'không'?",
-   "why": "Video về kem trị nám tự chế đạt 117.234 view/ngày. Khán giả hỏi: 'What all was added?'. Cần cảnh báo về rủi ro nhiễm khuẩn và kích ứng.",
-   "format": "Đúng hay sai",
-   "topic": "Nám, sạm",
-   "priority": 1,
-   "links": [
-    "https://www.youtube.com/watch?v=SbmMR3dzjMg"
-   ],
-   "source": "YouTube nước ngoài",
-   "fmtSug": [
-    {
-     "id": "dung-sai",
-     "pct": 100
-    }
-   ],
-   "group": "nam-sac-to",
-   "services": [
-    "peel"
-   ],
-   "fmt": "dung-sai"
-  },
-  {
-   "idea": "Tiêm filler môi: Làm sao để không bị 'biến chứng'?",
-   "why": "Video về filler môi lỗi đạt 21.963 view/ngày. Khán giả hỏi: 'Product name ?'. Cần giáo dục về chọn nơi uy tín thay vì sản phẩm.",
-   "format": "Giải thích",
-   "topic": "Trẻ hóa, thủ thuật",
-   "priority": 1,
-   "links": [
-    "https://www.youtube.com/watch?v=aYcgrobTUVU"
-   ],
-   "source": "YouTube nước ngoài",
-   "fmtSug": [
-    {
-     "id": "giai-thich",
-     "pct": 70
-    },
-    {
-     "id": "hau-truong",
-     "pct": 30
-    }
-   ],
-   "group": "tiem",
-   "services": [
-    "tiem"
-   ],
-   "fmt": "giai-thich"
-  },
-  {
-   "idea": "Kem trị mụn ẩn: Dùng sao cho đúng phác đồ?",
-   "why": "Từ khóa 'kem trị mụn ẩn tốt nhất' tăng 15.950% trên Google Trends. Người dùng đang tìm kiếm giải pháp nhưng dễ dùng sai cách.",
-   "format": "Danh sách",
-   "topic": "Mụn, sẹo",
-   "priority": 0,
-   "links": [],
-   "source": "Google Trends VN",
-   "fmtSug": [
-    {
-     "id": "danh-sach",
-     "pct": 100
-    }
-   ],
-   "group": "mun-seo",
-   "services": [
-    "peel"
-   ],
-   "fmt": "danh-sach"
   }
  ]
 }

@@ -1,46 +1,46 @@
-# Ý tưởng radar ngày 2026-12-05
+# Ý tưởng radar ngày 2026-12-06
 
-## 1. Lược điện trị hói: Công nghệ hay chỉ là 'cú lừa'?
-- **Ưu tiên:** Cao · **Chủ đề:** Rụng tóc · **Format:** Bóc clip 100% · **Nhóm:** Tóc & da đầu
-- **Vì sao:** Video về lược điện trị hói đạt 826.660 view/ngày. Khán giả hoài nghi: '하아.......치료제도 아니고 빗? 장난하냐' (320 likes). Cần bóc trần các thiết bị không có cơ sở khoa học.
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=vxC_UpAzoSQ)
-
-## 2. Retinol trị nám: Bôi sao để da sáng, không 'toang'?
-- **Ưu tiên:** Cao · **Chủ đề:** Nám, sạm · **Format:** Giải thích 100% · **Nhóm:** Nám & sắc tố · **Dịch vụ:** Peel
-- **Vì sao:** Từ khóa 'retinol trị nám' tăng 200% trên Google Trends VN. Người xem cần hướng dẫn thực tế về nồng độ và cách dùng thay vì chỉ nghe quảng cáo.
-- **Nguồn:** Google Trends VN
-
-## 3. Tiêm filler: Bao lâu thì tan và rủi ro thực sự là gì?
-- **Ưu tiên:** Cao · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Giải thích 80% / Đúng hay sai 20% · **Nhóm:** Tiêm botox & filler · **Dịch vụ:** Tiêm
-- **Vì sao:** Từ khóa 'tiêm filler có an toàn không' tăng 110% trên Google Trends. Khách hàng đang lo lắng về tính an toàn lâu dài.
-- **Nguồn:** Google Trends VN
-
-## 4. Tóc rụng thưa thớt: Khi nào là dấu hiệu bệnh lý?
+## 1. Minoxidil: Dùng rồi có phải dùng cả đời?
 - **Ưu tiên:** Cao · **Chủ đề:** Rụng tóc · **Format:** Giải thích 100% · **Nhóm:** Tóc & da đầu
-- **Vì sao:** Video về rụng tóc đạt 32.167 view/ngày.
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=uES71rS2yvQ)
+- **Vì sao:** Chủ đề rụng tóc đang rất nóng với 264.853 lượt xem/ngày từ kênh Dr. Nakul Somani. Người xem lo lắng: "Kya minoxidil lene k bad use kbhi chhod nhi skte? To kya jivn bhr lena pdega?"
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=Q80xKVkabQA)
 
-## 5. Kem trị mụn ẩn: Dùng sao cho đúng phác đồ?
-- **Ưu tiên:** Cao · **Chủ đề:** Mụn, sẹo · **Format:** Danh sách 100% · **Nhóm:** Mụn & sẹo · **Dịch vụ:** Peel
-- **Vì sao:** Từ khóa 'kem trị mụn ẩn tốt nhất' tăng 15.950% trên Google Trends. Người dùng đang tìm kiếm giải pháp nhưng dễ dùng sai cách.
+## 2. Kem trị nám: Tại sao bôi mãi không hết?
+- **Ưu tiên:** Cao · **Chủ đề:** Nám, sạm · **Format:** Giải thích 100% · **Nhóm:** Nám & sắc tố
+- **Vì sao:** Từ khóa 'kem trị nám tốt nhất việt nam' tăng đột biến +17950% trên Google Trends VN, cho thấy nhu cầu tìm kiếm giải pháp thực tế thay vì quảng cáo.
 - **Nguồn:** Google Trends VN
 
-## 6. Serum vi kim: Có thực sự thu nhỏ lỗ chân lông?
-- **Ưu tiên:** Vừa · **Chủ đề:** Mụn, sẹo · **Format:** Bóc clip 100% · **Nhóm:** Mụn & sẹo · **Dịch vụ:** Peel
-- **Vì sao:** Video về serum vi kim đạt 74.634 view/ngày. Cần giải thích cơ chế thực tế của sản phẩm bôi thoa so với thủ thuật chuyên sâu.
-- **Nguồn:** YouTube VN · [link 1](https://www.youtube.com/watch?v=LXF4T3P-ALE)
+## 3. Bắn laser trị nám: Có làm mỏng da không?
+- **Ưu tiên:** Cao · **Chủ đề:** Nám, sạm · **Format:** Giải thích 100% · **Nhóm:** Nám & sắc tố · **Dịch vụ:** Laser
+- **Vì sao:** Từ khóa 'bắn laser trị nám' tăng +50% trên Google Trends VN. Đây là nỗi lo lớn nhất của khách hàng khi cân nhắc dịch vụ laser.
+- **Nguồn:** Google Trends VN
 
-## 7. Tập Face Yoga có thực sự nâng cơ mặt?
-- **Ưu tiên:** Vừa · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Đúng hay sai 100% · **Nhóm:** Nâng cơ & lão hóa · **Dịch vụ:** Máy nâng cơ
-- **Vì sao:** Video về bài tập nâng cơ đạt 17.190 view/ngày. Khán giả hỏi: 'large open pore k liye exercise hai????'. Cần làm rõ giới hạn của tập luyện so với máy nâng cơ.
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=dw_Z43b9uOA)
+## 4. Tiêm filler có an toàn không? Bác sĩ giải đáp
+- **Ưu tiên:** Cao · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Giải thích 100% · **Nhóm:** Tiêm botox & filler · **Dịch vụ:** Tiêm
+- **Vì sao:** Từ khóa 'tiêm filler có an toàn không' tăng +50% trên Google Trends VN. Khách hàng cần thông tin trung thực về rủi ro và độ an toàn.
+- **Nguồn:** Google Trends VN
 
-## 8. Kem trị nám tự chế: Tại sao bác sĩ da liễu khuyên 'không'?
-- **Ưu tiên:** Vừa · **Chủ đề:** Nám, sạm · **Format:** Đúng hay sai 100% · **Nhóm:** Nám & sắc tố · **Dịch vụ:** Peel
-- **Vì sao:** Video về kem trị nám tự chế đạt 117.234 view/ngày. Khán giả hỏi: 'What all was added?'. Cần cảnh báo về rủi ro nhiễm khuẩn và kích ứng.
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=SbmMR3dzjMg)
+## 5. Dùng dầu xả vào chân tóc: Đúng hay sai?
+- **Ưu tiên:** Vừa · **Chủ đề:** Rụng tóc · **Format:** Đúng hay sai 100% · **Nhóm:** Tóc & da đầu
+- **Vì sao:** Dựa trên video về routine tắm (227.464 lượt xem), khán giả rất bối rối: "So now I'm confused because I've always heard to NOT condition to the roots?" (129 lượt thích).
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=RuIxXa_VECc)
 
-## 9. Tiêm filler môi: Làm sao để không bị 'biến chứng'?
-- **Ưu tiên:** Vừa · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Giải thích 70% / Hậu trường 30% · **Nhóm:** Tiêm botox & filler · **Dịch vụ:** Tiêm
-- **Vì sao:** Video về filler môi lỗi đạt 21.963 view/ngày. Khán giả hỏi: 'Product name ?'. Cần giáo dục về chọn nơi uy tín thay vì sản phẩm.
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=aYcgrobTUVU)
+## 6. Tắm nước nóng: Thói quen hủy hoại làn da?
+- **Ưu tiên:** Vừa · **Chủ đề:** Khác trong da liễu · **Format:** Giải thích 100% · **Nhóm:** Chăm da & khác
+- **Vì sao:** Nhiều người thừa nhận nghiện tắm nước nóng dù biết hại da. Một bình luận tiêu biểu: "I'm so miserable because I'm addicted to hot showers but I know they're so bad for the skin" (9 lượt thích).
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=RuIxXa_VECc)
+
+## 7. Nâng cơ mặt: Máy tại nhà vs. Thủ thuật tại phòng khám
+- **Ưu tiên:** Vừa · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** So sánh 100% · **Nhóm:** Nâng cơ & lão hóa · **Dịch vụ:** Máy nâng cơ
+- **Vì sao:** Từ khóa 'hifu nâng cơ' tăng +50% trên Google Trends VN. Người xem cần phân biệt hiệu quả giữa thiết bị cầm tay và công nghệ chuyên sâu.
+- **Nguồn:** Google Trends VN
+
+## 8. Da khô, nhạy cảm: Có cần dùng kem dưỡng chứa Ceramide?
+- **Ưu tiên:** Vừa · **Chủ đề:** Khác trong da liễu · **Format:** Giải thích 100% · **Nhóm:** Chăm da & khác
+- **Vì sao:** Video của Dr. Dray (71.941 lượt xem) cho thấy sự quan tâm lớn về thành phần dưỡng da. Bình luận: "CeraVe burns my skin all the time. Why?!?" (7 lượt thích).
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=msD3pr8n6WU)
+
+## 9. Rụng tóc sau sinh: Khi nào cần can thiệp y tế?
+- **Ưu tiên:** Vừa · **Chủ đề:** Rụng tóc · **Format:** Giải thích 100% · **Nhóm:** Tóc & da đầu
+- **Vì sao:** Chủ đề rụng tóc sau sinh có video đạt 132.495 lượt xem/ngày. Khách hàng cần biết khi nào là sinh lý bình thường và khi nào cần gặp bác sĩ.
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=WnrwxS3oiYs)

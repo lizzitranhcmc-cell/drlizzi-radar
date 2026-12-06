@@ -1,0 +1,185 @@
+{
+ "date": "2026-12-06",
+ "status": "da-loc",
+ "model": "gemini-3.1-flash-lite",
+ "ideas": [
+  {
+   "idea": "Minoxidil: Dùng rồi có phải dùng cả đời?",
+   "why": "Chủ đề rụng tóc đang rất nóng với 264.853 lượt xem/ngày từ kênh Dr. Nakul Somani. Người xem lo lắng: \"Kya minoxidil lene k bad use kbhi chhod nhi skte? To kya jivn bhr lena pdega?\"",
+   "format": "Giải thích",
+   "topic": "Rụng tóc",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=Q80xKVkabQA"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "toc",
+   "services": [],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Dùng dầu xả vào chân tóc: Đúng hay sai?",
+   "why": "Dựa trên video về routine tắm (227.464 lượt xem), khán giả rất bối rối: \"So now I'm confused because I've always heard to NOT condition to the roots?\" (129 lượt thích).",
+   "format": "Đúng hay sai",
+   "topic": "Rụng tóc",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=RuIxXa_VECc"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "dung-sai",
+     "pct": 100
+    }
+   ],
+   "group": "toc",
+   "services": [],
+   "fmt": "dung-sai"
+  },
+  {
+   "idea": "Kem trị nám: Tại sao bôi mãi không hết?",
+   "why": "Từ khóa 'kem trị nám tốt nhất việt nam' tăng đột biến +17950% trên Google Trends VN, cho thấy nhu cầu tìm kiếm giải pháp thực tế thay vì quảng cáo.",
+   "format": "Giải thích",
+   "topic": "Nám, sạm",
+   "priority": 0,
+   "links": [],
+   "source": "Google Trends VN",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "nam-sac-to",
+   "services": [],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Tắm nước nóng: Thói quen hủy hoại làn da?",
+   "why": "Nhiều người thừa nhận nghiện tắm nước nóng dù biết hại da. Một bình luận tiêu biểu: \"I'm so miserable because I'm addicted to hot showers but I know they're so bad for the skin\" (9 lượt thích).",
+   "format": "Giải thích",
+   "topic": "Khác trong da liễu",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=RuIxXa_VECc"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "cham-da",
+   "services": [],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Bắn laser trị nám: Có làm mỏng da không?",
+   "why": "Từ khóa 'bắn laser trị nám' tăng +50% trên Google Trends VN. Đây là nỗi lo lớn nhất của khách hàng khi cân nhắc dịch vụ laser.",
+   "format": "Giải thích",
+   "topic": "Nám, sạm",
+   "priority": 0,
+   "links": [],
+   "source": "Google Trends VN",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "nam-sac-to",
+   "services": [
+    "laser"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Tiêm filler có an toàn không? Bác sĩ giải đáp",
+   "why": "Từ khóa 'tiêm filler có an toàn không' tăng +50% trên Google Trends VN. Khách hàng cần thông tin trung thực về rủi ro và độ an toàn.",
+   "format": "Giải thích",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 0,
+   "links": [],
+   "source": "Google Trends VN",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "tiem",
+   "services": [
+    "tiem"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Nâng cơ mặt: Máy tại nhà vs. Thủ thuật tại phòng khám",
+   "why": "Từ khóa 'hifu nâng cơ' tăng +50% trên Google Trends VN. Người xem cần phân biệt hiệu quả giữa thiết bị cầm tay và công nghệ chuyên sâu.",
+   "format": "So sánh",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 1,
+   "links": [],
+   "source": "Google Trends VN",
+   "fmtSug": [
+    {
+     "id": "so-sanh",
+     "pct": 100
+    }
+   ],
+   "group": "nang-co",
+   "services": [
+    "may"
+   ],
+   "fmt": "so-sanh"
+  },
+  {
+   "idea": "Da khô, nhạy cảm: Có cần dùng kem dưỡng chứa Ceramide?",
+   "why": "Video của Dr. Dray (71.941 lượt xem) cho thấy sự quan tâm lớn về thành phần dưỡng da. Bình luận: \"CeraVe burns my skin all the time. Why?!?\" (7 lượt thích).",
+   "format": "Giải thích",
+   "topic": "Khác trong da liễu",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=msD3pr8n6WU"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "cham-da",
+   "services": [],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Rụng tóc sau sinh: Khi nào cần can thiệp y tế?",
+   "why": "Chủ đề rụng tóc sau sinh có video đạt 132.495 lượt xem/ngày. Khách hàng cần biết khi nào là sinh lý bình thường và khi nào cần gặp bác sĩ.",
+   "format": "Giải thích",
+   "topic": "Rụng tóc",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=WnrwxS3oiYs"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "toc",
+   "services": [],
+   "fmt": "giai-thich"
+  }
+ ]
+}

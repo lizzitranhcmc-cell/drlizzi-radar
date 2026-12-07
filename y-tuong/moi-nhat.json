@@ -1,94 +1,66 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "status": "da-loc",
  "model": "gemini-3.1-flash-lite",
  "ideas": [
   {
-   "idea": "Minoxidil: Dùng rồi có phải dùng cả đời?",
-   "why": "Chủ đề rụng tóc đang rất nóng với 264.853 lượt xem/ngày từ kênh Dr. Nakul Somani. Người xem lo lắng: \"Kya minoxidil lene k bad use kbhi chhod nhi skte? To kya jivn bhr lena pdega?\"",
+   "idea": "Massage mặt bằng bút: Da săn chắc hay lệch hàm?",
+   "why": "Trend này đạt 4,1 triệu views nhưng gây tranh cãi lớn. Một người xem cảnh báo: \"Yall dont try the first one bcz ur lower jaw will start to shift\" (53 likes). Cần bóc trần sự thật về cấu trúc xương.",
+   "format": "Bóc clip",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=berGI_6bnBA"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "boc-trend",
+     "pct": 100
+    }
+   ],
+   "group": "nang-co",
+   "services": [
+    "may"
+   ],
+   "fmt": "boc-trend"
+  },
+  {
+   "idea": "Lăn kim trị rụng tóc: Tự làm tại nhà hay đến phòng khám?",
+   "why": "Người xem rất quan tâm đến quy trình tại nhà: \"I'm 38 years now...which one is best derma roller or derma stamp?\" (1 like). Cần giải thích rủi ro nhiễm khuẩn và áp lực cần thiết.",
    "format": "Giải thích",
    "topic": "Rụng tóc",
    "priority": 0,
    "links": [
-    "https://www.youtube.com/watch?v=Q80xKVkabQA"
+    "https://www.youtube.com/watch?v=DLCR6sFsIX4"
    ],
-   "source": "YouTube nước ngoài",
+   "source": "YouTube VN",
    "fmtSug": [
     {
      "id": "giai-thich",
-     "pct": 100
+     "pct": 80
+    },
+    {
+     "id": "so-sanh",
+     "pct": 20
     }
    ],
    "group": "toc",
-   "services": [],
+   "services": [
+    "tiem"
+   ],
    "fmt": "giai-thich"
   },
   {
-   "idea": "Dùng dầu xả vào chân tóc: Đúng hay sai?",
-   "why": "Dựa trên video về routine tắm (227.464 lượt xem), khán giả rất bối rối: \"So now I'm confused because I've always heard to NOT condition to the roots?\" (129 lượt thích).",
-   "format": "Đúng hay sai",
-   "topic": "Rụng tóc",
-   "priority": 1,
-   "links": [
-    "https://www.youtube.com/watch?v=RuIxXa_VECc"
-   ],
-   "source": "YouTube nước ngoài",
-   "fmtSug": [
-    {
-     "id": "dung-sai",
-     "pct": 100
-    }
-   ],
-   "group": "toc",
-   "services": [],
-   "fmt": "dung-sai"
-  },
-  {
-   "idea": "Kem trị nám: Tại sao bôi mãi không hết?",
-   "why": "Từ khóa 'kem trị nám tốt nhất việt nam' tăng đột biến +17950% trên Google Trends VN, cho thấy nhu cầu tìm kiếm giải pháp thực tế thay vì quảng cáo.",
+   "idea": "Đèn LED trị nám tại nhà: Hiệu quả hay 'tiền mất tật mang'?",
+   "why": "Chủ đề này đang gây tranh cãi với 77k views. Người xem lo lắng: \"Is red light therapy safe for those who have dark skin tones?\" (2 likes). Bác sĩ cần làm rõ cơ chế ánh sáng với nám.",
    "format": "Giải thích",
    "topic": "Nám, sạm",
    "priority": 0,
-   "links": [],
-   "source": "Google Trends VN",
-   "fmtSug": [
-    {
-     "id": "giai-thich",
-     "pct": 100
-    }
-   ],
-   "group": "nam-sac-to",
-   "services": [],
-   "fmt": "giai-thich"
-  },
-  {
-   "idea": "Tắm nước nóng: Thói quen hủy hoại làn da?",
-   "why": "Nhiều người thừa nhận nghiện tắm nước nóng dù biết hại da. Một bình luận tiêu biểu: \"I'm so miserable because I'm addicted to hot showers but I know they're so bad for the skin\" (9 lượt thích).",
-   "format": "Giải thích",
-   "topic": "Khác trong da liễu",
-   "priority": 1,
    "links": [
-    "https://www.youtube.com/watch?v=RuIxXa_VECc"
+    "https://www.youtube.com/watch?v=5Fxmx3u-MHg"
    ],
    "source": "YouTube nước ngoài",
-   "fmtSug": [
-    {
-     "id": "giai-thich",
-     "pct": 100
-    }
-   ],
-   "group": "cham-da",
-   "services": [],
-   "fmt": "giai-thich"
-  },
-  {
-   "idea": "Bắn laser trị nám: Có làm mỏng da không?",
-   "why": "Từ khóa 'bắn laser trị nám' tăng +50% trên Google Trends VN. Đây là nỗi lo lớn nhất của khách hàng khi cân nhắc dịch vụ laser.",
-   "format": "Giải thích",
-   "topic": "Nám, sạm",
-   "priority": 0,
-   "links": [],
-   "source": "Google Trends VN",
    "fmtSug": [
     {
      "id": "giai-thich",
@@ -102,28 +74,30 @@
    "fmt": "giai-thich"
   },
   {
-   "idea": "Tiêm filler có an toàn không? Bác sĩ giải đáp",
-   "why": "Từ khóa 'tiêm filler có an toàn không' tăng +50% trên Google Trends VN. Khách hàng cần thông tin trung thực về rủi ro và độ an toàn.",
+   "idea": "Lactic Acid 12% có làm dày da như lời đồn?",
+   "why": "Người xem hỏi trực tiếp: \"Would 12% lactic acid also help to increase dermal thickness?\" (7 likes). Cần giải thích khoa học về tác động của acid lên lớp biểu bì.",
    "format": "Giải thích",
-   "topic": "Trẻ hóa, thủ thuật",
-   "priority": 0,
-   "links": [],
-   "source": "Google Trends VN",
+   "topic": "Khác trong da liễu",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=EMXfoCau9Aw"
+   ],
+   "source": "YouTube VN",
    "fmtSug": [
     {
      "id": "giai-thich",
      "pct": 100
     }
    ],
-   "group": "tiem",
+   "group": "cham-da",
    "services": [
-    "tiem"
+    "peel"
    ],
    "fmt": "giai-thich"
   },
   {
-   "idea": "Nâng cơ mặt: Máy tại nhà vs. Thủ thuật tại phòng khám",
-   "why": "Từ khóa 'hifu nâng cơ' tăng +50% trên Google Trends VN. Người xem cần phân biệt hiệu quả giữa thiết bị cầm tay và công nghệ chuyên sâu.",
+   "idea": "Botox vs. Xeomin: Loại nào phù hợp với bạn?",
+   "why": "Google Trends VN cho thấy sự quan tâm về Xeomin tăng +140%. Khách hàng cần hiểu sự khác biệt giữa các dòng độc tố botulinum.",
    "format": "So sánh",
    "topic": "Trẻ hóa, thủ thuật",
    "priority": 1,
@@ -135,51 +109,60 @@
      "pct": 100
     }
    ],
-   "group": "nang-co",
+   "group": "tiem",
    "services": [
-    "may"
+    "tiem"
    ],
    "fmt": "so-sanh"
   },
   {
-   "idea": "Da khô, nhạy cảm: Có cần dùng kem dưỡng chứa Ceramide?",
-   "why": "Video của Dr. Dray (71.941 lượt xem) cho thấy sự quan tâm lớn về thành phần dưỡng da. Bình luận: \"CeraVe burns my skin all the time. Why?!?\" (7 lượt thích).",
-   "format": "Giải thích",
-   "topic": "Khác trong da liễu",
+   "idea": "Da chảy xệ: Bôi kem hay làm thủ thuật nâng cơ?",
+   "why": "Cần so sánh thực tế giữa mỹ phẩm và các công nghệ máy nâng cơ tại phòng khám.",
+   "format": "So sánh",
+   "topic": "Trẻ hóa, thủ thuật",
    "priority": 1,
    "links": [
-    "https://www.youtube.com/watch?v=msD3pr8n6WU"
+    "https://www.youtube.com/watch?v=6c8vykM37kQ"
    ],
    "source": "YouTube nước ngoài",
    "fmtSug": [
     {
+     "id": "so-sanh",
+     "pct": 70
+    },
+    {
      "id": "giai-thich",
-     "pct": 100
+     "pct": 30
     }
    ],
-   "group": "cham-da",
-   "services": [],
-   "fmt": "giai-thich"
+   "group": "nang-co",
+   "services": [
+    "may",
+    "chi"
+   ],
+   "fmt": "so-sanh"
   },
   {
-   "idea": "Rụng tóc sau sinh: Khi nào cần can thiệp y tế?",
-   "why": "Chủ đề rụng tóc sau sinh có video đạt 132.495 lượt xem/ngày. Khách hàng cần biết khi nào là sinh lý bình thường và khi nào cần gặp bác sĩ.",
-   "format": "Giải thích",
-   "topic": "Rụng tóc",
+   "idea": "Mụn bọc, mụn nang: Khi nào cần đến bác sĩ thay vì tự nặn?",
+   "why": "Các video về mụn vẫn thu hút người xem. Cần cảnh báo về hậu quả sẹo rỗ vĩnh viễn khi tự xử lý sai cách tại nhà.",
+   "format": "Danh sách",
+   "topic": "Mụn, sẹo",
    "priority": 1,
    "links": [
-    "https://www.youtube.com/watch?v=WnrwxS3oiYs"
+    "https://www.youtube.com/watch?v=VMNIfVGZVg0"
    ],
-   "source": "YouTube nước ngoài",
+   "source": "YouTube VN",
    "fmtSug": [
     {
-     "id": "giai-thich",
+     "id": "danh-sach",
      "pct": 100
     }
    ],
-   "group": "toc",
-   "services": [],
-   "fmt": "giai-thich"
+   "group": "mun-seo",
+   "services": [
+    "peel"
+   ],
+   "fmt": "danh-sach"
   }
  ]
 }

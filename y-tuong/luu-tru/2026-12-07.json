@@ -1,0 +1,168 @@
+{
+ "date": "2026-12-07",
+ "status": "da-loc",
+ "model": "gemini-3.1-flash-lite",
+ "ideas": [
+  {
+   "idea": "Massage mặt bằng bút: Da săn chắc hay lệch hàm?",
+   "why": "Trend này đạt 4,1 triệu views nhưng gây tranh cãi lớn. Một người xem cảnh báo: \"Yall dont try the first one bcz ur lower jaw will start to shift\" (53 likes). Cần bóc trần sự thật về cấu trúc xương.",
+   "format": "Bóc clip",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=berGI_6bnBA"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "boc-trend",
+     "pct": 100
+    }
+   ],
+   "group": "nang-co",
+   "services": [
+    "may"
+   ],
+   "fmt": "boc-trend"
+  },
+  {
+   "idea": "Lăn kim trị rụng tóc: Tự làm tại nhà hay đến phòng khám?",
+   "why": "Người xem rất quan tâm đến quy trình tại nhà: \"I'm 38 years now...which one is best derma roller or derma stamp?\" (1 like). Cần giải thích rủi ro nhiễm khuẩn và áp lực cần thiết.",
+   "format": "Giải thích",
+   "topic": "Rụng tóc",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=DLCR6sFsIX4"
+   ],
+   "source": "YouTube VN",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 80
+    },
+    {
+     "id": "so-sanh",
+     "pct": 20
+    }
+   ],
+   "group": "toc",
+   "services": [
+    "tiem"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Đèn LED trị nám tại nhà: Hiệu quả hay 'tiền mất tật mang'?",
+   "why": "Chủ đề này đang gây tranh cãi với 77k views. Người xem lo lắng: \"Is red light therapy safe for those who have dark skin tones?\" (2 likes). Bác sĩ cần làm rõ cơ chế ánh sáng với nám.",
+   "format": "Giải thích",
+   "topic": "Nám, sạm",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=5Fxmx3u-MHg"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "nam-sac-to",
+   "services": [
+    "laser"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Lactic Acid 12% có làm dày da như lời đồn?",
+   "why": "Người xem hỏi trực tiếp: \"Would 12% lactic acid also help to increase dermal thickness?\" (7 likes). Cần giải thích khoa học về tác động của acid lên lớp biểu bì.",
+   "format": "Giải thích",
+   "topic": "Khác trong da liễu",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=EMXfoCau9Aw"
+   ],
+   "source": "YouTube VN",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "cham-da",
+   "services": [
+    "peel"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Botox vs. Xeomin: Loại nào phù hợp với bạn?",
+   "why": "Google Trends VN cho thấy sự quan tâm về Xeomin tăng +140%. Khách hàng cần hiểu sự khác biệt giữa các dòng độc tố botulinum.",
+   "format": "So sánh",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 1,
+   "links": [],
+   "source": "Google Trends VN",
+   "fmtSug": [
+    {
+     "id": "so-sanh",
+     "pct": 100
+    }
+   ],
+   "group": "tiem",
+   "services": [
+    "tiem"
+   ],
+   "fmt": "so-sanh"
+  },
+  {
+   "idea": "Da chảy xệ: Bôi kem hay làm thủ thuật nâng cơ?",
+   "why": "Cần so sánh thực tế giữa mỹ phẩm và các công nghệ máy nâng cơ tại phòng khám.",
+   "format": "So sánh",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=6c8vykM37kQ"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "so-sanh",
+     "pct": 70
+    },
+    {
+     "id": "giai-thich",
+     "pct": 30
+    }
+   ],
+   "group": "nang-co",
+   "services": [
+    "may",
+    "chi"
+   ],
+   "fmt": "so-sanh"
+  },
+  {
+   "idea": "Mụn bọc, mụn nang: Khi nào cần đến bác sĩ thay vì tự nặn?",
+   "why": "Các video về mụn vẫn thu hút người xem. Cần cảnh báo về hậu quả sẹo rỗ vĩnh viễn khi tự xử lý sai cách tại nhà.",
+   "format": "Danh sách",
+   "topic": "Mụn, sẹo",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=VMNIfVGZVg0"
+   ],
+   "source": "YouTube VN",
+   "fmtSug": [
+    {
+     "id": "danh-sach",
+     "pct": 100
+    }
+   ],
+   "group": "mun-seo",
+   "services": [
+    "peel"
+   ],
+   "fmt": "danh-sach"
+  }
+ ]
+}

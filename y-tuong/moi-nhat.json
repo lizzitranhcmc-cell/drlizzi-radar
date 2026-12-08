@@ -1,64 +1,124 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "status": "da-loc",
  "model": "gemini-3.1-flash-lite",
  "ideas": [
   {
-   "idea": "Massage mặt bằng bút: Da săn chắc hay lệch hàm?",
-   "why": "Trend này đạt 4,1 triệu views nhưng gây tranh cãi lớn. Một người xem cảnh báo: \"Yall dont try the first one bcz ur lower jaw will start to shift\" (53 likes). Cần bóc trần sự thật về cấu trúc xương.",
-   "format": "Bóc clip",
+   "idea": "Tiêm filler rãnh cười: Tại sao bác sĩ không khuyên dùng kem bôi?",
+   "why": "Nhiều người tìm kiếm cách xóa rãnh cười bằng kem bôi giá rẻ (video 205k views, 8 ngày). Cần giải thích rõ tại sao kem bôi không thể thay thế thủ thuật tiêm filler. Câu hỏi thật: \"Is Desitin Cream used for Babies also good for for the folds?\" (7 likes).",
+   "format": "Giải thích",
    "topic": "Trẻ hóa, thủ thuật",
    "priority": 0,
    "links": [
-    "https://www.youtube.com/watch?v=berGI_6bnBA"
+    "https://www.youtube.com/watch?v=OxRsH9pFErI"
    ],
    "source": "YouTube nước ngoài",
    "fmtSug": [
     {
-     "id": "boc-trend",
+     "id": "giai-thich",
      "pct": 100
     }
    ],
-   "group": "nang-co",
-   "services": [
-    "may"
-   ],
-   "fmt": "boc-trend"
-  },
-  {
-   "idea": "Lăn kim trị rụng tóc: Tự làm tại nhà hay đến phòng khám?",
-   "why": "Người xem rất quan tâm đến quy trình tại nhà: \"I'm 38 years now...which one is best derma roller or derma stamp?\" (1 like). Cần giải thích rủi ro nhiễm khuẩn và áp lực cần thiết.",
-   "format": "Giải thích",
-   "topic": "Rụng tóc",
-   "priority": 0,
-   "links": [
-    "https://www.youtube.com/watch?v=DLCR6sFsIX4"
-   ],
-   "source": "YouTube VN",
-   "fmtSug": [
-    {
-     "id": "giai-thich",
-     "pct": 80
-    },
-    {
-     "id": "so-sanh",
-     "pct": 20
-    }
-   ],
-   "group": "toc",
+   "group": "tiem",
    "services": [
     "tiem"
    ],
    "fmt": "giai-thich"
   },
   {
-   "idea": "Đèn LED trị nám tại nhà: Hiệu quả hay 'tiền mất tật mang'?",
-   "why": "Chủ đề này đang gây tranh cãi với 77k views. Người xem lo lắng: \"Is red light therapy safe for those who have dark skin tones?\" (2 likes). Bác sĩ cần làm rõ cơ chế ánh sáng với nám.",
+   "idea": "Rụng tóc sau sinh: Khi nào nên đi khám thay vì tự chữa?",
+   "why": "Chủ đề rụng tóc sau sinh đang rất nhức nhối với các mẹ bỉm (262k views/ngày). Cần làm rõ khi nào là sinh lý, khi nào là bệnh lý cần can thiệp. Câu hỏi thật: \"Every shower feels like i can make a wig out of the drain hair\" (1 like).",
    "format": "Giải thích",
-   "topic": "Nám, sạm",
+   "topic": "Rụng tóc",
    "priority": 0,
    "links": [
-    "https://www.youtube.com/watch?v=5Fxmx3u-MHg"
+    "https://www.youtube.com/watch?v=yxPgdJUF2zQ"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 80
+    },
+    {
+     "id": "danh-sach",
+     "pct": 20
+    }
+   ],
+   "group": "toc",
+   "services": [],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Minoxidil không hiệu quả? Kiểm tra ngay 3 sai lầm này",
+   "why": "Từ khóa Minoxidil đang tăng +50% tìm kiếm. Nhiều người dùng sai cách dẫn đến không thấy kết quả.",
+   "format": "Danh sách",
+   "topic": "Rụng tóc",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=6-vAwJWHXC4"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "danh-sach",
+     "pct": 100
+    }
+   ],
+   "group": "toc",
+   "services": [],
+   "fmt": "danh-sach"
+  },
+  {
+   "idea": "Nặn mụn tại nhà: Tại sao bác sĩ da liễu luôn khuyên 'đừng'?",
+   "why": "Video cảnh báo nặn mụn có 123k views/tuần. Nhiều người bị dermatilomania (nghiện nặn mụn) hỏi cách khắc phục. Câu hỏi thật: \"I have severe skin-picking and I can't help it!! Has ANYONE got ANY IDEAS?\"",
+   "format": "Giải thích",
+   "topic": "Mụn, sẹo",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=XWZdiTR0NPY"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "mun-seo",
+   "services": [
+    "peel"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Bắn laser trị nám: Có làm mỏng da như lời đồn?",
+   "why": "Từ khóa 'bắn laser trị nám' tăng +50% tìm kiếm. Khách hàng rất sợ laser làm mỏng da. Cần giải thích cơ chế khoa học để khách yên tâm.",
+   "format": "Đúng hay sai",
+   "topic": "Nám, sạm",
+   "priority": 1,
+   "links": [],
+   "source": "Google Trends VN",
+   "fmtSug": [
+    {
+     "id": "dung-sai",
+     "pct": 100
+    }
+   ],
+   "group": "nam-sac-to",
+   "services": [
+    "laser"
+   ],
+   "fmt": "dung-sai"
+  },
+  {
+   "idea": "Nám da: Tại sao dùng serum trị nám mãi không hết?",
+   "why": "Nhiều người hỏi về việc kết hợp serum trị nám (như Niacinamide, Alpha Arbutin) nhưng không hiệu quả. Câu hỏi thật: \"I have both so what to do how to layer products please tell\" (1 reply).",
+   "format": "Giải thích",
+   "topic": "Nám, sạm",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=d5j9l3IGWhw"
    ],
    "source": "YouTube nước ngoài",
    "fmtSug": [
@@ -74,30 +134,8 @@
    "fmt": "giai-thich"
   },
   {
-   "idea": "Lactic Acid 12% có làm dày da như lời đồn?",
-   "why": "Người xem hỏi trực tiếp: \"Would 12% lactic acid also help to increase dermal thickness?\" (7 likes). Cần giải thích khoa học về tác động của acid lên lớp biểu bì.",
-   "format": "Giải thích",
-   "topic": "Khác trong da liễu",
-   "priority": 1,
-   "links": [
-    "https://www.youtube.com/watch?v=EMXfoCau9Aw"
-   ],
-   "source": "YouTube VN",
-   "fmtSug": [
-    {
-     "id": "giai-thich",
-     "pct": 100
-    }
-   ],
-   "group": "cham-da",
-   "services": [
-    "peel"
-   ],
-   "fmt": "giai-thich"
-  },
-  {
-   "idea": "Botox vs. Xeomin: Loại nào phù hợp với bạn?",
-   "why": "Google Trends VN cho thấy sự quan tâm về Xeomin tăng +140%. Khách hàng cần hiểu sự khác biệt giữa các dòng độc tố botulinum.",
+   "idea": "Máy nâng cơ tại nhà vs. Thủ thuật tại phòng khám: Chọn gì?",
+   "why": "Từ khóa 'máy nâng cơ medicube' tăng +200%. Khách hàng phân vân giữa đầu tư máy tại nhà hay làm thủ thuật chuyên nghiệp. Cần so sánh thẳng thắn.",
    "format": "So sánh",
    "topic": "Trẻ hóa, thủ thuật",
    "priority": 1,
@@ -109,60 +147,51 @@
      "pct": 100
     }
    ],
-   "group": "tiem",
+   "group": "nang-co",
    "services": [
-    "tiem"
+    "may"
    ],
    "fmt": "so-sanh"
   },
   {
-   "idea": "Da chảy xệ: Bôi kem hay làm thủ thuật nâng cơ?",
-   "why": "Cần so sánh thực tế giữa mỹ phẩm và các công nghệ máy nâng cơ tại phòng khám.",
-   "format": "So sánh",
-   "topic": "Trẻ hóa, thủ thuật",
-   "priority": 1,
+   "idea": "Bóc trần clip 'Dầu dưỡng thần thánh' trị rụng tóc",
+   "why": "Clip DIY dầu dưỡng tóc có 508k views/ngày nhưng thiếu bằng chứng khoa học. Cần bóc trần để khách hàng không mất tiền oan. Câu hỏi thật: \"This video has been matching with someone else's audio...is that true?!\"",
+   "format": "Bóc clip",
+   "topic": "Rụng tóc",
+   "priority": 0,
    "links": [
-    "https://www.youtube.com/watch?v=6c8vykM37kQ"
+    "https://www.youtube.com/watch?v=JJwHfjCLzcg"
    ],
    "source": "YouTube nước ngoài",
    "fmtSug": [
     {
-     "id": "so-sanh",
-     "pct": 70
-    },
-    {
-     "id": "giai-thich",
-     "pct": 30
-    }
-   ],
-   "group": "nang-co",
-   "services": [
-    "may",
-    "chi"
-   ],
-   "fmt": "so-sanh"
-  },
-  {
-   "idea": "Mụn bọc, mụn nang: Khi nào cần đến bác sĩ thay vì tự nặn?",
-   "why": "Các video về mụn vẫn thu hút người xem. Cần cảnh báo về hậu quả sẹo rỗ vĩnh viễn khi tự xử lý sai cách tại nhà.",
-   "format": "Danh sách",
-   "topic": "Mụn, sẹo",
-   "priority": 1,
-   "links": [
-    "https://www.youtube.com/watch?v=VMNIfVGZVg0"
-   ],
-   "source": "YouTube VN",
-   "fmtSug": [
-    {
-     "id": "danh-sach",
+     "id": "boc-trend",
      "pct": 100
     }
    ],
-   "group": "mun-seo",
-   "services": [
-    "peel"
+   "group": "toc",
+   "services": [],
+   "fmt": "boc-trend"
+  },
+  {
+   "idea": "Tiêm Botox Hàn Quốc: Có nên tin vào giá rẻ?",
+   "why": "Từ khóa 'botox hàn' tăng +80% tìm kiếm. Khách hàng thường bị thu hút bởi giá rẻ mà quên mất rủi ro. Cần cảnh báo về nguồn gốc và kỹ thuật tiêm.",
+   "format": "Giải thích",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 1,
+   "links": [],
+   "source": "Google Trends VN",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
    ],
-   "fmt": "danh-sach"
+   "group": "tiem",
+   "services": [
+    "tiem"
+   ],
+   "fmt": "giai-thich"
   }
  ]
 }

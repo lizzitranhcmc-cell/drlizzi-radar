@@ -1,21 +1,101 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "status": "da-loc",
  "model": "gemini-3.1-flash-lite",
  "ideas": [
   {
-   "idea": "Tiêm filler rãnh cười: Tại sao bác sĩ không khuyên dùng kem bôi?",
-   "why": "Nhiều người tìm kiếm cách xóa rãnh cười bằng kem bôi giá rẻ (video 205k views, 8 ngày). Cần giải thích rõ tại sao kem bôi không thể thay thế thủ thuật tiêm filler. Câu hỏi thật: \"Is Desitin Cream used for Babies also good for for the folds?\" (7 likes).",
+   "idea": "Rụng tóc mãi không khỏi? Kiểm tra ngay chỉ số Ferritin",
+   "why": "Nhiều người bỏ qua nguyên nhân này. Một bình luận với 159 lượt thích đã hỏi: \"What about checking ferritin levels? I rarely see anyone ever talk about this. I’ve read that having a ferritin level below 80 can affect hair health.\"",
    "format": "Giải thích",
-   "topic": "Trẻ hóa, thủ thuật",
+   "topic": "Rụng tóc",
    "priority": 0,
    "links": [
-    "https://www.youtube.com/watch?v=OxRsH9pFErI"
+    "https://www.youtube.com/watch?v=czg7y6hKcRQ"
    ],
    "source": "YouTube nước ngoài",
    "fmtSug": [
     {
      "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "toc",
+   "services": [
+    "tiem"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Dùng Minoxidil bị rụng tóc nhiều hơn: Đừng hoảng!",
+   "why": "Hiện tượng rụng tóc giai đoạn đầu (shedding phase) gây lo lắng lớn. Video về chủ đề này đạt 5.607 view/ngày, với câu hỏi: \"Suru suru meh minoxidil lagene se bahut hairfall hota hai kya bhaiya apka hua hai esha?\"",
+   "format": "Giải thích",
+   "topic": "Rụng tóc",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=52StpKZm5DE"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "toc",
+   "services": [],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Rụng tóc do stress: Tóc có mọc lại được không?",
+   "why": "Chủ đề này cực kỳ hot với 194.772 view/ngày. Người xem lo lắng: \"Can your hair grow back? If so what do i need. My hair loss is due stress.\"",
+   "format": "Giải thích",
+   "topic": "Rụng tóc",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=ujA2EPG13Hw"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "toc",
+   "services": [],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Mụn sưng to, áp xe: Tuyệt đối đừng tự nặn tại nhà",
+   "why": "Video về áp xe thu hút 96.192 view/ngày. Khán giả hỏi: \"Is that even numbed ???? He needs actual surgery on that\" (25 lượt thích), cho thấy nhu cầu hiểu về can thiệp y tế thay vì tự xử lý.",
+   "format": "Giải thích",
+   "topic": "Mụn, sẹo",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=liHrtjHIvVc"
+   ],
+   "source": "YouTube VN",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "mun-seo",
+   "services": [],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Tiêm filler có làm da bị chảy xệ về sau?",
+   "why": "Từ khóa \"tiêm filler có bị chảy xệ không\" đang tăng +200% trên Google Trends VN, cho thấy nỗi sợ hãi lớn của khách hàng về biến chứng thẩm mỹ.",
+   "format": "Đúng hay sai",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 0,
+   "links": [],
+   "source": "Google Trends VN",
+   "fmtSug": [
+    {
+     "id": "dung-sai",
      "pct": 100
     }
    ],
@@ -23,60 +103,80 @@
    "services": [
     "tiem"
    ],
-   "fmt": "giai-thich"
+   "fmt": "dung-sai"
   },
   {
-   "idea": "Rụng tóc sau sinh: Khi nào nên đi khám thay vì tự chữa?",
-   "why": "Chủ đề rụng tóc sau sinh đang rất nhức nhối với các mẹ bỉm (262k views/ngày). Cần làm rõ khi nào là sinh lý, khi nào là bệnh lý cần can thiệp. Câu hỏi thật: \"Every shower feels like i can make a wig out of the drain hair\" (1 like).",
-   "format": "Giải thích",
-   "topic": "Rụng tóc",
-   "priority": 0,
-   "links": [
-    "https://www.youtube.com/watch?v=yxPgdJUF2zQ"
-   ],
-   "source": "YouTube nước ngoài",
+   "idea": "Trị thâm nám: Laser tại phòng khám hay kem bôi tại nhà?",
+   "why": "Từ khóa \"bắn laser trị thâm\" tăng +50% và \"serum trị thâm nám\" tăng +80%. Khách hàng phân vân giữa việc tự điều trị và can thiệp công nghệ.",
+   "format": "So sánh",
+   "topic": "Nám, sạm",
+   "priority": 1,
+   "links": [],
+   "source": "Google Trends VN",
    "fmtSug": [
     {
-     "id": "giai-thich",
-     "pct": 80
-    },
-    {
-     "id": "danh-sach",
-     "pct": 20
+     "id": "so-sanh",
+     "pct": 100
     }
    ],
-   "group": "toc",
-   "services": [],
-   "fmt": "giai-thich"
+   "group": "nam-sac-to",
+   "services": [
+    "laser"
+   ],
+   "fmt": "so-sanh"
   },
   {
-   "idea": "Minoxidil không hiệu quả? Kiểm tra ngay 3 sai lầm này",
-   "why": "Từ khóa Minoxidil đang tăng +50% tìm kiếm. Nhiều người dùng sai cách dẫn đến không thấy kết quả.",
+   "idea": "Botox, Dysport, Xeomin: Loại nào phù hợp với bạn?",
+   "why": "Từ khóa \"botox dysport\" tăng +110%, \"botox xeomin\" tăng +70%. Khách hàng cần thông tin để lựa chọn sản phẩm phù hợp thay vì chỉ nghe theo quảng cáo.",
    "format": "Danh sách",
-   "topic": "Rụng tóc",
-   "priority": 0,
-   "links": [
-    "https://www.youtube.com/watch?v=6-vAwJWHXC4"
-   ],
-   "source": "YouTube nước ngoài",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 1,
+   "links": [],
+   "source": "Google Trends VN",
    "fmtSug": [
     {
      "id": "danh-sach",
      "pct": 100
     }
    ],
-   "group": "toc",
-   "services": [],
+   "group": "tiem",
+   "services": [
+    "tiem"
+   ],
    "fmt": "danh-sach"
   },
   {
-   "idea": "Nặn mụn tại nhà: Tại sao bác sĩ da liễu luôn khuyên 'đừng'?",
-   "why": "Video cảnh báo nặn mụn có 123k views/tuần. Nhiều người bị dermatilomania (nghiện nặn mụn) hỏi cách khắc phục. Câu hỏi thật: \"I have severe skin-picking and I can't help it!! Has ANYONE got ANY IDEAS?\"",
+   "idea": "Máy nâng cơ tại nhà: Có hiệu quả như máy tại phòng khám?",
+   "why": "Từ khóa \"máy nâng cơ medicube\" tăng +200% trên Google Trends VN, cho thấy xu hướng người dùng muốn tự làm đẹp tại nhà nhưng cần bác sĩ tư vấn tính thực tế.",
+   "format": "So sánh",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 1,
+   "links": [],
+   "source": "Google Trends VN",
+   "fmtSug": [
+    {
+     "id": "so-sanh",
+     "pct": 60
+    },
+    {
+     "id": "dung-sai",
+     "pct": 40
+    }
+   ],
+   "group": "nang-co",
+   "services": [
+    "may"
+   ],
+   "fmt": ""
+  },
+  {
+   "idea": "Sẹo mụn: Tại sao không thể dùng một phương pháp cho tất cả?",
+   "why": "Video về sẹo mụn đạt 56.103 view. Khách hàng thường sai lầm khi nghĩ lăn kim là giải pháp duy nhất, cần bác sĩ định hướng phác đồ cá nhân hóa.",
    "format": "Giải thích",
    "topic": "Mụn, sẹo",
    "priority": 1,
    "links": [
-    "https://www.youtube.com/watch?v=XWZdiTR0NPY"
+    "https://www.youtube.com/watch?v=uLcl5qKRVck"
    ],
    "source": "YouTube nước ngoài",
    "fmtSug": [
@@ -87,58 +187,17 @@
    ],
    "group": "mun-seo",
    "services": [
+    "laser",
     "peel"
    ],
    "fmt": "giai-thich"
   },
   {
-   "idea": "Bắn laser trị nám: Có làm mỏng da như lời đồn?",
-   "why": "Từ khóa 'bắn laser trị nám' tăng +50% tìm kiếm. Khách hàng rất sợ laser làm mỏng da. Cần giải thích cơ chế khoa học để khách yên tâm.",
-   "format": "Đúng hay sai",
-   "topic": "Nám, sạm",
-   "priority": 1,
-   "links": [],
-   "source": "Google Trends VN",
-   "fmtSug": [
-    {
-     "id": "dung-sai",
-     "pct": 100
-    }
-   ],
-   "group": "nam-sac-to",
-   "services": [
-    "laser"
-   ],
-   "fmt": "dung-sai"
-  },
-  {
-   "idea": "Nám da: Tại sao dùng serum trị nám mãi không hết?",
-   "why": "Nhiều người hỏi về việc kết hợp serum trị nám (như Niacinamide, Alpha Arbutin) nhưng không hiệu quả. Câu hỏi thật: \"I have both so what to do how to layer products please tell\" (1 reply).",
-   "format": "Giải thích",
-   "topic": "Nám, sạm",
-   "priority": 1,
-   "links": [
-    "https://www.youtube.com/watch?v=d5j9l3IGWhw"
-   ],
-   "source": "YouTube nước ngoài",
-   "fmtSug": [
-    {
-     "id": "giai-thich",
-     "pct": 100
-    }
-   ],
-   "group": "nam-sac-to",
-   "services": [
-    "laser"
-   ],
-   "fmt": "giai-thich"
-  },
-  {
-   "idea": "Máy nâng cơ tại nhà vs. Thủ thuật tại phòng khám: Chọn gì?",
-   "why": "Từ khóa 'máy nâng cơ medicube' tăng +200%. Khách hàng phân vân giữa đầu tư máy tại nhà hay làm thủ thuật chuyên nghiệp. Cần so sánh thẳng thắn.",
+   "idea": "Minoxidil uống hay bôi: Cái nào hiệu quả hơn?",
+   "why": "Từ khóa \"minoxidil 2 dạng xịt\" tăng +70%. Người dùng đang bối rối giữa việc dùng thuốc bôi ngoài da hay thuốc uống kê đơn.",
    "format": "So sánh",
-   "topic": "Trẻ hóa, thủ thuật",
-   "priority": 1,
+   "topic": "Rụng tóc",
+   "priority": 0,
    "links": [],
    "source": "Google Trends VN",
    "fmtSug": [
@@ -147,51 +206,9 @@
      "pct": 100
     }
    ],
-   "group": "nang-co",
-   "services": [
-    "may"
-   ],
-   "fmt": "so-sanh"
-  },
-  {
-   "idea": "Bóc trần clip 'Dầu dưỡng thần thánh' trị rụng tóc",
-   "why": "Clip DIY dầu dưỡng tóc có 508k views/ngày nhưng thiếu bằng chứng khoa học. Cần bóc trần để khách hàng không mất tiền oan. Câu hỏi thật: \"This video has been matching with someone else's audio...is that true?!\"",
-   "format": "Bóc clip",
-   "topic": "Rụng tóc",
-   "priority": 0,
-   "links": [
-    "https://www.youtube.com/watch?v=JJwHfjCLzcg"
-   ],
-   "source": "YouTube nước ngoài",
-   "fmtSug": [
-    {
-     "id": "boc-trend",
-     "pct": 100
-    }
-   ],
    "group": "toc",
    "services": [],
-   "fmt": "boc-trend"
-  },
-  {
-   "idea": "Tiêm Botox Hàn Quốc: Có nên tin vào giá rẻ?",
-   "why": "Từ khóa 'botox hàn' tăng +80% tìm kiếm. Khách hàng thường bị thu hút bởi giá rẻ mà quên mất rủi ro. Cần cảnh báo về nguồn gốc và kỹ thuật tiêm.",
-   "format": "Giải thích",
-   "topic": "Trẻ hóa, thủ thuật",
-   "priority": 1,
-   "links": [],
-   "source": "Google Trends VN",
-   "fmtSug": [
-    {
-     "id": "giai-thich",
-     "pct": 100
-    }
-   ],
-   "group": "tiem",
-   "services": [
-    "tiem"
-   ],
-   "fmt": "giai-thich"
+   "fmt": "so-sanh"
   }
  ]
 }

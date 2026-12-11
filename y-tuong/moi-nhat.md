@@ -1,53 +1,53 @@
-# Ý tưởng radar ngày 2026-12-10
+# Ý tưởng radar ngày 2026-12-11
 
 > Chưa lọc bằng AI hôm nay (hết hạn mức hoặc lỗi). Đây là danh sách thô.
 
-## 1. This Vitamin INSTANTLY Stops Hair Loss &amp; 10Xs Regrowth (Scientific Proof)
+## 1. Hairfall ka REASON ❌😱🚿# #viral #ytshorts #shorts # #selfcare #haircare #skincare
 - **Ưu tiên:** Vừa · **Chủ đề:** Khác trong da liễu · **Format:** 
-- **Vì sao:** Chưa lọc (Gemini lỗi). 261,732 view/ngày.
-- **Nguồn:** YouTube · [link 1](https://www.youtube.com/watch?v=075nowgAR9Y)
+- **Vì sao:** Chưa lọc (Gemini lỗi). 125,287 view/ngày.
+- **Nguồn:** YouTube · [link 1](https://www.youtube.com/watch?v=m9TTITxgzas)
 
-## 2. ✨ Treat Melasma &amp; Pigmentation #MelasmaTreatment#PigmentationTreatment #DarkSpots #Hyperpigmentation
+## 2. Literally the BEST FEELING EVER #alopecia
 - **Ưu tiên:** Vừa · **Chủ đề:** Khác trong da liễu · **Format:** 
-- **Vì sao:** Chưa lọc (Gemini lỗi). 258,609 view/ngày.
-- **Nguồn:** YouTube · [link 1](https://www.youtube.com/watch?v=_CMlaOeRhs4)
+- **Vì sao:** Chưa lọc (Gemini lỗi). 123,017 view/ngày.
+- **Nguồn:** YouTube · [link 1](https://www.youtube.com/watch?v=aHvk1pWZcFQ)
 
-## 3. भांग रुंद होतोय? 😳 Ponytail पातळ होतेय? हे Hair Thinning चे लक्षण असू शकते!
+## 3. Clear dark spots in just 15days😱 #shortviral#darkspots#pigmentation #melasma#facepack#viralreel#diy
 - **Ưu tiên:** Vừa · **Chủ đề:** Khác trong da liễu · **Format:** 
-- **Vì sao:** Chưa lọc (Gemini lỗi). 226,464 view/ngày.
-- **Nguồn:** YouTube · [link 1](https://www.youtube.com/watch?v=lpaX8mZR-mw)
+- **Vì sao:** Chưa lọc (Gemini lỗi). 78,707 view/ngày.
+- **Nguồn:** YouTube · [link 1](https://www.youtube.com/watch?v=BQJ26W7MvA4)
 
-## 4. بودرة تغطية الصلع والفراغات ... #اليمن # #صنعاء
+## 4. Dark Spots &amp; Pimple Marks: Herbal Face Pack Once a Week
 - **Ưu tiên:** Vừa · **Chủ đề:** Khác trong da liễu · **Format:** 
-- **Vì sao:** Chưa lọc (Gemini lỗi). 143,729 view/ngày.
-- **Nguồn:** YouTube · [link 1](https://www.youtube.com/watch?v=Zx74Rxj6ODo)
+- **Vì sao:** Chưa lọc (Gemini lỗi). 55,006 view/ngày.
+- **Nguồn:** YouTube · [link 1](https://www.youtube.com/watch?v=ottceX97NJo)
 
-## 5. This is art. #dermreacts  #skincare  #dermatologist #dermangelo  #reactionvideo
+## 5. Mela Exo: Làn Da Sáng Khoẻ, Căng Mịn Và Đều Màu Hơn, Ưu Đãi 50% Cho Khách Hàng Đăng Ký Sớm
 - **Ưu tiên:** Vừa · **Chủ đề:** Khác trong da liễu · **Format:** 
-- **Vì sao:** Chưa lọc (Gemini lỗi). 129,219 view/ngày.
-- **Nguồn:** YouTube · [link 1](https://www.youtube.com/watch?v=DskIJKsaAOI)
+- **Vì sao:** Chưa lọc (Gemini lỗi). 42,441 view/ngày.
+- **Nguồn:** YouTube · [link 1](https://www.youtube.com/watch?v=k3Es3rNmf-s)
 
-## 6. Vaseline For Wrinkles &amp; Pigmentation Removal Winter Skincare #skincare #diy #shorts #antiaging
+## 6. ليش تجر شعرها؟ معاينة طفلة ويه الدكتور 🥺
 - **Ưu tiên:** Vừa · **Chủ đề:** Khác trong da liễu · **Format:** 
-- **Vì sao:** Chưa lọc (Gemini lỗi). 128,801 view/ngày.
-- **Nguồn:** YouTube · [link 1](https://www.youtube.com/watch?v=vf4jmEoPL1Q)
+- **Vì sao:** Chưa lọc (Gemini lỗi). 36,514 view/ngày.
+- **Nguồn:** YouTube · [link 1](https://www.youtube.com/watch?v=Ert3gjKLK7g)
 
-## 7. ¡CEBOLLA, AJO Y CAFÉ! ¿EL SECRETO PARA UN CABELLO MÁS FUERTE?
+## 7. Things you hear as a bald woman in the wild…#funny #bald #shave #baldwomen #haircut #shorthair
 - **Ưu tiên:** Vừa · **Chủ đề:** Khác trong da liễu · **Format:** 
-- **Vì sao:** Chưa lọc (Gemini lỗi). 110,749 view/ngày.
-- **Nguồn:** YouTube · [link 1](https://www.youtube.com/watch?v=UH2FVsYQ62o)
+- **Vì sao:** Chưa lọc (Gemini lỗi). 35,636 view/ngày.
+- **Nguồn:** YouTube · [link 1](https://www.youtube.com/watch?v=bk3HG9LuLOs)
 
-## 8. Dermatologist Reacts to Extreme Ear Blackheads!
+## 8. اقوى فيتامين للتساقط والعنايه بالشعر   #اكسبلور  # حمل
 - **Ưu tiên:** Vừa · **Chủ đề:** Khác trong da liễu · **Format:** 
-- **Vì sao:** Chưa lọc (Gemini lỗi). 77,874 view/ngày.
-- **Nguồn:** YouTube · [link 1](https://www.youtube.com/watch?v=S6gq_vCMmiE)
+- **Vì sao:** Chưa lọc (Gemini lỗi). 30,763 view/ngày.
+- **Nguồn:** YouTube · [link 1](https://www.youtube.com/watch?v=NeN6z5rYOEk)
 
-## 9. 100% *Best Acne Cure* Products✅ #acne #skincare #acnetreatment #ytshorts #shortsfeed #clearskin
+## 9. Vợ Thật Bị Gọi Là Tiểu Tam, Không Ngờ Trong Công Ty Chồng Còn Có Một Phu Nhân Nữa
 - **Ưu tiên:** Vừa · **Chủ đề:** Khác trong da liễu · **Format:** 
-- **Vì sao:** Chưa lọc (Gemini lỗi). 50,033 view/ngày.
-- **Nguồn:** YouTube · [link 1](https://www.youtube.com/watch?v=Caj3NJieKS0)
+- **Vì sao:** Chưa lọc (Gemini lỗi). 21,863 view/ngày.
+- **Nguồn:** YouTube · [link 1](https://www.youtube.com/watch?v=YTErfdNVseg)
 
-## 10. Nếp gấp ở ngón tay tiết lộ điều bất ngờ
+## 10. Hair Fall &amp; Regrowth Solution : बाल झड़ना कैसे रोकें? | Dr. Arika Bansal | Podcast by Arvind Arora |
 - **Ưu tiên:** Vừa · **Chủ đề:** Khác trong da liễu · **Format:** 
-- **Vì sao:** Chưa lọc (Gemini lỗi). 49,952 view/ngày.
-- **Nguồn:** YouTube · [link 1](https://www.youtube.com/watch?v=xzaNmVriboo)
+- **Vì sao:** Chưa lọc (Gemini lỗi). 21,104 view/ngày.
+- **Nguồn:** YouTube · [link 1](https://www.youtube.com/watch?v=XlJKgchXKHY)

@@ -1,147 +1,213 @@
 {
- "date": "2026-12-11",
- "status": "chua-loc",
+ "date": "2026-12-12",
+ "status": "da-loc",
  "model": "gemini-3.1-flash-lite",
  "ideas": [
   {
-   "idea": "Hairfall ka REASON ❌😱🚿# #viral #ytshorts #shorts # #selfcare #haircare #skincare",
-   "why": "Chưa lọc (Gemini lỗi). 125,287 view/ngày.",
-   "format": "",
-   "topic": "Khác trong da liễu",
-   "priority": 1,
+   "idea": "Minoxidil: Tại sao bôi đúng chỗ vẫn bị kích ứng?",
+   "why": "Nhiều người dùng gặp phản ứng phụ nhưng không rõ nguyên nhân. Có câu hỏi thật: \"근데 미녹시딜을 바르고 나면 두피에만 바르는데...왜 피부가 뒤집어지는걸까요?\" (Tại sao tôi chỉ bôi trên da đầu mà da vẫn bị kích ứng?).",
+   "format": "Giải thích",
+   "topic": "Rụng tóc",
+   "priority": 0,
    "links": [
-    "https://www.youtube.com/watch?v=m9TTITxgzas"
+    "https://www.youtube.com/watch?v=Si2VDARfNpA"
    ],
-   "source": "YouTube",
-   "fmt": "",
-   "group": "",
-   "services": []
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "toc",
+   "services": [],
+   "fmt": "giai-thich"
   },
   {
-   "idea": "Literally the BEST FEELING EVER #alopecia",
-   "why": "Chưa lọc (Gemini lỗi). 123,017 view/ngày.",
-   "format": "",
-   "topic": "Khác trong da liễu",
-   "priority": 1,
+   "idea": "Dầu dưỡng tóc tự chế: Thần dược hay 'cú lừa'?",
+   "why": "Video về dầu dưỡng đang đạt 203.858 view/ngày. Người xem rất hoang mang về cách dùng: \"Why don’t u give full information??? 😢 Onion or Rosemary oil - how much and how many times a week ??\" (0 likes, 2 replies).",
+   "format": "Đúng hay sai",
+   "topic": "Rụng tóc",
+   "priority": 0,
    "links": [
-    "https://www.youtube.com/watch?v=aHvk1pWZcFQ"
+    "https://www.youtube.com/watch?v=1DCDYqd0yjc"
    ],
-   "source": "YouTube",
-   "fmt": "",
-   "group": "",
-   "services": []
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "dung-sai",
+     "pct": 100
+    }
+   ],
+   "group": "toc",
+   "services": [],
+   "fmt": "dung-sai"
   },
   {
-   "idea": "Clear dark spots in just 15days😱 #shortviral#darkspots#pigmentation #melasma#facepack#viralreel#diy",
-   "why": "Chưa lọc (Gemini lỗi). 78,707 view/ngày.",
-   "format": "",
-   "topic": "Khác trong da liễu",
+   "idea": "Tretinoin + Azelaic Acid: Dùng chung để trị nám có ổn?",
+   "why": "Kết hợp hoạt chất là xu hướng nhưng cần bằng chứng. Có câu hỏi: \"If I’m looking for anti-aging effects should I use both?\" (13 likes).",
+   "format": "Giải thích",
+   "topic": "Nám, sạm",
    "priority": 1,
    "links": [
-    "https://www.youtube.com/watch?v=BQJ26W7MvA4"
+    "https://www.youtube.com/watch?v=AR--GAe4aTw"
    ],
-   "source": "YouTube",
-   "fmt": "",
-   "group": "",
-   "services": []
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "nam-sac-to",
+   "services": [],
+   "fmt": "giai-thich"
   },
   {
-   "idea": "Dark Spots &amp; Pimple Marks: Herbal Face Pack Once a Week",
-   "why": "Chưa lọc (Gemini lỗi). 55,006 view/ngày.",
-   "format": "",
-   "topic": "Khác trong da liễu",
-   "priority": 1,
+   "idea": "Thích Botox thon gọn hàm nhưng sợ rủi ro: Có cách nào thay thế?",
+   "why": "Nỗi lo về thủ thuật tiêm rất phổ biến. Có câu hỏi: \"턱보톡스 너무 좋아하는데 그럼 대신할 것이 있을까요?\" (Tôi rất thích tiêm botox thon gọn hàm, có cách nào thay thế không?).",
+   "format": "So sánh",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 0,
    "links": [
-    "https://www.youtube.com/watch?v=ottceX97NJo"
+    "https://www.youtube.com/watch?v=LQWt8m3JWi8"
    ],
-   "source": "YouTube",
-   "fmt": "",
-   "group": "",
-   "services": []
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "so-sanh",
+     "pct": 100
+    }
+   ],
+   "group": "tiem",
+   "services": [
+    "tiem"
+   ],
+   "fmt": "so-sanh"
   },
   {
-   "idea": "Mela Exo: Làn Da Sáng Khoẻ, Căng Mịn Và Đều Màu Hơn, Ưu Đãi 50% Cho Khách Hàng Đăng Ký Sớm",
-   "why": "Chưa lọc (Gemini lỗi). 42,441 view/ngày.",
-   "format": "",
-   "topic": "Khác trong da liễu",
-   "priority": 1,
+   "idea": "Thermage hay Density: Chọn máy nâng cơ nào?",
+   "why": "Người dùng băn khoăn về hiệu quả và cảm giác đau. Câu hỏi: \"써마지 대체로 덴서티 괜찮은가요? 써마지 너무 아프다고 들어서요..\" (Density có thay thế được Thermage không? Nghe nói Thermage đau lắm) (2 likes).",
+   "format": "So sánh",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 0,
    "links": [
-    "https://www.youtube.com/watch?v=k3Es3rNmf-s"
+    "https://www.youtube.com/watch?v=LQWt8m3JWi8"
    ],
-   "source": "YouTube",
-   "fmt": "",
-   "group": "",
-   "services": []
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "so-sanh",
+     "pct": 100
+    }
+   ],
+   "group": "nang-co",
+   "services": [
+    "may"
+   ],
+   "fmt": "so-sanh"
   },
   {
-   "idea": "ليش تجر شعرها؟ معاينة طفلة ويه الدكتور 🥺",
-   "why": "Chưa lọc (Gemini lỗi). 36,514 view/ngày.",
-   "format": "",
-   "topic": "Khác trong da liễu",
+   "idea": "Tại sao bác sĩ không nặn sạch mủ trong ổ áp xe?",
+   "why": "Giải đáp hiểu lầm về quy trình y tế.\" (5 likes).",
+   "format": "Giải thích",
+   "topic": "Mụn, sẹo",
    "priority": 1,
    "links": [
-    "https://www.youtube.com/watch?v=Ert3gjKLK7g"
+    "https://www.youtube.com/watch?v=LJU03DtCGjU"
    ],
-   "source": "YouTube",
-   "fmt": "",
-   "group": "",
-   "services": []
+   "source": "YouTube VN",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "mun-seo",
+   "services": [],
+   "fmt": "giai-thich"
   },
   {
-   "idea": "Things you hear as a bald woman in the wild…#funny #bald #shave #baldwomen #haircut #shorthair",
-   "why": "Chưa lọc (Gemini lỗi). 35,636 view/ngày.",
-   "format": "",
-   "topic": "Khác trong da liễu",
+   "idea": "Chăm sóc tóc theo chất tóc: Bạn đã làm đúng?",
+   "why": "Chủ đề tóc rất được quan tâm với 117 likes cho câu hỏi: \"What type of hair do you have? I have fine strands, high-density, low-porosity, kinky hair. knowing this helps me make better decisions\".",
+   "format": "Giải thích",
+   "topic": "Rụng tóc",
    "priority": 1,
    "links": [
-    "https://www.youtube.com/watch?v=bk3HG9LuLOs"
+    "https://www.youtube.com/watch?v=WpuLDCvXhxo"
    ],
-   "source": "YouTube",
-   "fmt": "",
-   "group": "",
-   "services": []
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "toc",
+   "services": [],
+   "fmt": "giai-thich"
   },
   {
-   "idea": "اقوى فيتامين للتساقط والعنايه بالشعر   #اكسبلور  # حمل",
-   "why": "Chưa lọc (Gemini lỗi). 30,763 view/ngày.",
-   "format": "",
-   "topic": "Khác trong da liễu",
+   "idea": "Glycolic Acid mỗi ngày: Da sáng hay da hỏng?",
+   "why": "Cảnh báo về lạm dụng hoạt chất. Câu hỏi: \"But I don't think we should use glycolic acid on daily basis? It can be harsh for our skin, right ?\" (3 likes).",
+   "format": "Đúng hay sai",
+   "topic": "Nám, sạm",
    "priority": 1,
    "links": [
-    "https://www.youtube.com/watch?v=NeN6z5rYOEk"
+    "https://www.youtube.com/watch?v=ExYtZYNxDCk"
    ],
-   "source": "YouTube",
-   "fmt": "",
-   "group": "",
-   "services": []
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "dung-sai",
+     "pct": 100
+    }
+   ],
+   "group": "nam-sac-to",
+   "services": [],
+   "fmt": "dung-sai"
   },
   {
-   "idea": "Vợ Thật Bị Gọi Là Tiểu Tam, Không Ngờ Trong Công Ty Chồng Còn Có Một Phu Nhân Nữa",
-   "why": "Chưa lọc (Gemini lỗi). 21,863 view/ngày.",
-   "format": "",
-   "topic": "Khác trong da liễu",
+   "idea": "Skinbooster 2026: Có gì khác biệt?",
+   "why": "Xu hướng thủ thuật đang lên với 2.625 view/ngày. Cần giải thích rõ cho khách hàng về công nghệ mới.",
+   "format": "Giải thích",
+   "topic": "Trẻ hóa, thủ thuật",
    "priority": 1,
    "links": [
-    "https://www.youtube.com/watch?v=YTErfdNVseg"
+    "https://www.youtube.com/watch?v=ZvQ3YeTvlgI"
    ],
-   "source": "YouTube",
-   "fmt": "",
-   "group": "",
-   "services": []
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "tiem",
+   "services": [
+    "tiem"
+   ],
+   "fmt": "giai-thich"
   },
   {
-   "idea": "Hair Fall &amp; Regrowth Solution : बाल झड़ना कैसे रोकें? | Dr. Arika Bansal | Podcast by Arvind Arora |",
-   "why": "Chưa lọc (Gemini lỗi). 21,104 view/ngày.",
-   "format": "",
-   "topic": "Khác trong da liễu",
-   "priority": 1,
+   "idea": "Retinol cho tuổi 70: Có còn tác dụng?",
+   "why": "Nhu cầu trẻ hóa ở người lớn tuổi. Câu hỏi: \"Hey Dustin , I am 71 and I need retinol.....any suggestions ????\".",
+   "format": "Giải thích",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 2,
    "links": [
-    "https://www.youtube.com/watch?v=XlJKgchXKHY"
+    "https://www.youtube.com/watch?v=t2iHXOuo0ZQ"
    ],
-   "source": "YouTube",
-   "fmt": "",
-   "group": "",
-   "services": []
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "nang-co",
+   "services": [],
+   "fmt": "giai-thich"
   }
  ]
 }

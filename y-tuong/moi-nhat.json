@@ -1,122 +1,18 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "status": "da-loc",
  "model": "gemini-3.1-flash-lite",
  "ideas": [
   {
-   "idea": "Minoxidil: Tại sao bôi đúng chỗ vẫn bị kích ứng?",
-   "why": "Nhiều người dùng gặp phản ứng phụ nhưng không rõ nguyên nhân. Có câu hỏi thật: \"근데 미녹시딜을 바르고 나면 두피에만 바르는데...왜 피부가 뒤집어지는걸까요?\" (Tại sao tôi chỉ bôi trên da đầu mà da vẫn bị kích ứng?).",
-   "format": "Giải thích",
-   "topic": "Rụng tóc",
-   "priority": 0,
-   "links": [
-    "https://www.youtube.com/watch?v=Si2VDARfNpA"
-   ],
-   "source": "YouTube nước ngoài",
-   "fmtSug": [
-    {
-     "id": "giai-thich",
-     "pct": 100
-    }
-   ],
-   "group": "toc",
-   "services": [],
-   "fmt": "giai-thich"
-  },
-  {
-   "idea": "Dầu dưỡng tóc tự chế: Thần dược hay 'cú lừa'?",
-   "why": "Video về dầu dưỡng đang đạt 203.858 view/ngày. Người xem rất hoang mang về cách dùng: \"Why don’t u give full information??? 😢 Onion or Rosemary oil - how much and how many times a week ??\" (0 likes, 2 replies).",
-   "format": "Đúng hay sai",
-   "topic": "Rụng tóc",
-   "priority": 0,
-   "links": [
-    "https://www.youtube.com/watch?v=1DCDYqd0yjc"
-   ],
-   "source": "YouTube nước ngoài",
-   "fmtSug": [
-    {
-     "id": "dung-sai",
-     "pct": 100
-    }
-   ],
-   "group": "toc",
-   "services": [],
-   "fmt": "dung-sai"
-  },
-  {
-   "idea": "Tretinoin + Azelaic Acid: Dùng chung để trị nám có ổn?",
-   "why": "Kết hợp hoạt chất là xu hướng nhưng cần bằng chứng. Có câu hỏi: \"If I’m looking for anti-aging effects should I use both?\" (13 likes).",
-   "format": "Giải thích",
-   "topic": "Nám, sạm",
-   "priority": 1,
-   "links": [
-    "https://www.youtube.com/watch?v=AR--GAe4aTw"
-   ],
-   "source": "YouTube nước ngoài",
-   "fmtSug": [
-    {
-     "id": "giai-thich",
-     "pct": 100
-    }
-   ],
-   "group": "nam-sac-to",
-   "services": [],
-   "fmt": "giai-thich"
-  },
-  {
-   "idea": "Thích Botox thon gọn hàm nhưng sợ rủi ro: Có cách nào thay thế?",
-   "why": "Nỗi lo về thủ thuật tiêm rất phổ biến. Có câu hỏi: \"턱보톡스 너무 좋아하는데 그럼 대신할 것이 있을까요?\" (Tôi rất thích tiêm botox thon gọn hàm, có cách nào thay thế không?).",
-   "format": "So sánh",
-   "topic": "Trẻ hóa, thủ thuật",
-   "priority": 0,
-   "links": [
-    "https://www.youtube.com/watch?v=LQWt8m3JWi8"
-   ],
-   "source": "YouTube nước ngoài",
-   "fmtSug": [
-    {
-     "id": "so-sanh",
-     "pct": 100
-    }
-   ],
-   "group": "tiem",
-   "services": [
-    "tiem"
-   ],
-   "fmt": "so-sanh"
-  },
-  {
-   "idea": "Thermage hay Density: Chọn máy nâng cơ nào?",
-   "why": "Người dùng băn khoăn về hiệu quả và cảm giác đau. Câu hỏi: \"써마지 대체로 덴서티 괜찮은가요? 써마지 너무 아프다고 들어서요..\" (Density có thay thế được Thermage không? Nghe nói Thermage đau lắm) (2 likes).",
-   "format": "So sánh",
-   "topic": "Trẻ hóa, thủ thuật",
-   "priority": 0,
-   "links": [
-    "https://www.youtube.com/watch?v=LQWt8m3JWi8"
-   ],
-   "source": "YouTube nước ngoài",
-   "fmtSug": [
-    {
-     "id": "so-sanh",
-     "pct": 100
-    }
-   ],
-   "group": "nang-co",
-   "services": [
-    "may"
-   ],
-   "fmt": "so-sanh"
-  },
-  {
-   "idea": "Tại sao bác sĩ không nặn sạch mủ trong ổ áp xe?",
-   "why": "Giải đáp hiểu lầm về quy trình y tế.\" (5 likes).",
+   "idea": "Mụn nang, áp xe: Tại sao nặn sạch mủ vẫn tái phát?",
+   "why": "Video 'This cyst keeps coming back' đạt 320.082 views. Một người xem hỏi: \"Opening that up to remove the cyst and stitching it closed after should be what they’re doing?\" - đây là nỗi lo thực tế về việc tự nặn mụn sai cách.",
    "format": "Giải thích",
    "topic": "Mụn, sẹo",
-   "priority": 1,
+   "priority": 0,
    "links": [
-    "https://www.youtube.com/watch?v=LJU03DtCGjU"
+    "https://www.youtube.com/watch?v=wDwEFUCoDho"
    ],
-   "source": "YouTube VN",
+   "source": "YouTube nước ngoài",
    "fmtSug": [
     {
      "id": "giai-thich",
@@ -128,15 +24,15 @@
    "fmt": "giai-thich"
   },
   {
-   "idea": "Chăm sóc tóc theo chất tóc: Bạn đã làm đúng?",
-   "why": "Chủ đề tóc rất được quan tâm với 117 likes cho câu hỏi: \"What type of hair do you have? I have fine strands, high-density, low-porosity, kinky hair. knowing this helps me make better decisions\".",
+   "idea": "Rụng tóc kiểu nữ: Khi nào cần can thiệp y tế?",
+   "why": "Từ khóa 'cách khắc phục rụng tóc ở nữ giới' tăng +21450% trên Google Trends. Có bình luận từ người dùng: \"Sis female pattern hair loss irku How to stop??\" (2 lượt thích), cho thấy nhu cầu tìm kiếm phác đồ chuẩn y khoa.",
    "format": "Giải thích",
    "topic": "Rụng tóc",
-   "priority": 1,
+   "priority": 0,
    "links": [
-    "https://www.youtube.com/watch?v=WpuLDCvXhxo"
+    "https://www.youtube.com/watch?v=DLTQjAcC3NI"
    ],
-   "source": "YouTube nước ngoài",
+   "source": "Google Trends VN",
    "fmtSug": [
     {
      "id": "giai-thich",
@@ -148,15 +44,35 @@
    "fmt": "giai-thich"
   },
   {
-   "idea": "Glycolic Acid mỗi ngày: Da sáng hay da hỏng?",
-   "why": "Cảnh báo về lạm dụng hoạt chất. Câu hỏi: \"But I don't think we should use glycolic acid on daily basis? It can be harsh for our skin, right ?\" (3 likes).",
-   "format": "Đúng hay sai",
-   "topic": "Nám, sạm",
+   "idea": "Retinol và Vitamin C: Có nên dùng chung trong một routine?",
+   "why": "Người xem hỏi: \"if i use your Retinal i dont need to add Vitamin C right ? its already in it ?\" (4 lượt thích, 2 trả lời). Đây là thắc mắc phổ biến về cách kết hợp hoạt chất.",
+   "format": "Giải thích",
+   "topic": "Khác trong da liễu",
    "priority": 1,
    "links": [
-    "https://www.youtube.com/watch?v=ExYtZYNxDCk"
+    "https://www.youtube.com/watch?v=T9_6MCMaLJ8"
    ],
    "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "cham-da",
+   "services": [],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Trị nám tàn nhang tại nhà: Đúng hay sai?",
+   "why": "Từ khóa 'trị nám tàn nhang tại nhà' tăng vọt +55600% trên Google Trends. Người dùng đang tìm kiếm giải pháp tại nhà nhưng dễ gặp rủi ro nếu không có kiến thức.",
+   "format": "Đúng hay sai",
+   "topic": "Nám, sạm",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=U6YASKi6jkE"
+   ],
+   "source": "Google Trends VN",
    "fmtSug": [
     {
      "id": "dung-sai",
@@ -164,22 +80,46 @@
     }
    ],
    "group": "nam-sac-to",
-   "services": [],
+   "services": [
+    "laser"
+   ],
    "fmt": "dung-sai"
   },
   {
-   "idea": "Skinbooster 2026: Có gì khác biệt?",
-   "why": "Xu hướng thủ thuật đang lên với 2.625 view/ngày. Cần giải thích rõ cho khách hàng về công nghệ mới.",
+   "idea": "Mụn đầu đen hay sợi bã nhờn? Cách xử lý đúng",
+   "why": "Từ bình luận video 'Càng trị mụn đầu đen mũi càng Đỏ': \"chị ơi mụn cám với bã nhờn ở mũi thì sao chị\". Người xem thường nhầm lẫn hai vấn đề này dẫn đến việc nặn mụn sai cách.",
    "format": "Giải thích",
-   "topic": "Trẻ hóa, thủ thuật",
+   "topic": "Mụn, sẹo",
    "priority": 1,
    "links": [
-    "https://www.youtube.com/watch?v=ZvQ3YeTvlgI"
+    "https://www.youtube.com/watch?v=gFyQXyly1gs"
    ],
-   "source": "YouTube nước ngoài",
+   "source": "YouTube VN",
    "fmtSug": [
     {
      "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "mun-seo",
+   "services": [
+    "peel"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Tiêm Botox gọn hàm: Những điều cần kiêng khem",
+   "why": "Từ khóa 'tiêm botox gọn hàm kiêng gì' tăng +28950% trên Google Trends. Khách hàng thực sự quan tâm đến quy trình chăm sóc sau tiêm để đạt kết quả tốt nhất.",
+   "format": "Danh sách",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=T9_6MCMaLJ8"
+   ],
+   "source": "Google Trends VN",
+   "fmtSug": [
+    {
+     "id": "danh-sach",
      "pct": 100
     }
    ],
@@ -187,27 +127,7 @@
    "services": [
     "tiem"
    ],
-   "fmt": "giai-thich"
-  },
-  {
-   "idea": "Retinol cho tuổi 70: Có còn tác dụng?",
-   "why": "Nhu cầu trẻ hóa ở người lớn tuổi. Câu hỏi: \"Hey Dustin , I am 71 and I need retinol.....any suggestions ????\".",
-   "format": "Giải thích",
-   "topic": "Trẻ hóa, thủ thuật",
-   "priority": 2,
-   "links": [
-    "https://www.youtube.com/watch?v=t2iHXOuo0ZQ"
-   ],
-   "source": "YouTube nước ngoài",
-   "fmtSug": [
-    {
-     "id": "giai-thich",
-     "pct": 100
-    }
-   ],
-   "group": "nang-co",
-   "services": [],
-   "fmt": "giai-thich"
+   "fmt": "danh-sach"
   }
  ]
 }

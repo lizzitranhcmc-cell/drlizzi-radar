@@ -1,0 +1,179 @@
+{
+ "date": "2026-12-14",
+ "status": "da-loc",
+ "model": "gemini-3.1-flash-lite",
+ "ideas": [
+  {
+   "idea": "Rụng tóc: Có nên khám online hay phải đi xét nghiệm?",
+   "why": "Nhiều người hỏi về quy trình khám: \"Mein direct dermatologist see consult karu yaa blood test paale kaaru?\" (Câu hỏi thật từ bình luận).",
+   "format": "Giải thích",
+   "topic": "Rụng tóc",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=bbDQUJG4Uwo"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "toc",
+   "services": [],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Dầu mù u trị nám: Thần dược hay 'cú lừa'?",
+   "why": "Từ khóa \"dầu mù u trị nám\" tăng +550% trên Google Trends, cho thấy sự quan tâm lớn đến các phương pháp tự nhiên.",
+   "format": "Đúng hay sai",
+   "topic": "Nám, sạm",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=3hTvsJjsDNw"
+   ],
+   "source": "Google Trends VN",
+   "fmtSug": [
+    {
+     "id": "dung-sai",
+     "pct": 100
+    }
+   ],
+   "group": "nam-sac-to",
+   "services": [
+    "laser"
+   ],
+   "fmt": "dung-sai"
+  },
+  {
+   "idea": "Trị sẹo rỗ tại nhà: Tại sao bạn mãi không đầy sẹo?",
+   "why": "Từ khóa \"cách trị sẹo rỗ tại nhà\" tăng đột biến +94050% trên Google Trends, cần bác sĩ lên tiếng cảnh báo.",
+   "format": "Giải thích",
+   "topic": "Mụn, sẹo",
+   "priority": 0,
+   "links": [
+    "https://www.tiktok.com/@khuyenmaingocdung/video/7524915893898415378"
+   ],
+   "source": "Google Trends VN",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "mun-seo",
+   "services": [
+    "laser",
+    "peel"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Tiêm Botox gọn hàm: Giữ được bao lâu là thật?",
+   "why": "Từ khóa \"tiêm botox gọn hàm giữ được bao lâu\" tăng +27450% trên Google Trends, người dùng đang rất hoang mang về hiệu quả.",
+   "format": "Giải thích",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=3NDvgWOpYHs"
+   ],
+   "source": "Google Trends VN",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "tiem",
+   "services": [
+    "tiem"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Tại sao bác sĩ da liễu nói 'không' với một số serum đình đám?",
+   "why": "Nhiều người thắc mắc: \"Why “ NO” on Ordinary serum?\" (Câu hỏi thật, 1 lượt thích), cần giải thích rõ về khoa học.",
+   "format": "Giải thích",
+   "topic": "Khác trong da liễu",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=ZEhEytVb_VI"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "cham-da",
+   "services": [],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Trị sẹo rỗ bao nhiêu tiền một buổi? Sự thật cần biết",
+   "why": "Người xem quan tâm thực tế: \"how much does it cost for a session\" (Câu hỏi thật từ bình luận).",
+   "format": "Giải thích",
+   "topic": "Mụn, sẹo",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=JDsOaBH3DwI"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "mun-seo",
+   "services": [
+    "laser"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Bôi kem xóa nhăn: Có thay thế được Botox?",
+   "why": "Video \"It Smooths Wrinkles So Well People Accuse You of Botox\" đạt 66,933 views/ngày, cho thấy nhu cầu so sánh cao.",
+   "format": "So sánh",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=fNJnAchQG08"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "so-sanh",
+     "pct": 100
+    }
+   ],
+   "group": "nang-co",
+   "services": [
+    "tiem",
+    "may"
+   ],
+   "fmt": "so-sanh"
+  },
+  {
+   "idea": "Rụng tóc: Có thể tư vấn online không?",
+   "why": "Nhiều người hỏi: \"online consultation undo??\" (2 lần lặp lại, câu hỏi thật), cho thấy nhu cầu khám từ xa.",
+   "format": "Giải thích",
+   "topic": "Rụng tóc",
+   "priority": 2,
+   "links": [
+    "https://www.youtube.com/watch?v=dV3lxx6M_fI"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "toc",
+   "services": [],
+   "fmt": "giai-thich"
+  }
+ ]
+}

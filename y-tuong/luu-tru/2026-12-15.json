@@ -1,0 +1,170 @@
+{
+ "date": "2026-12-15",
+ "status": "da-loc",
+ "model": "gemini-3.1-flash-lite",
+ "ideas": [
+  {
+   "idea": "Minoxidil cho nữ: Dùng sao để an toàn và hiệu quả?",
+   "why": "Video về Minoxidil đang đạt 11.644 view/ngày. Người xem rất lo lắng về tác dụng phụ, điển hình là câu hỏi: \"Tablet ka koi side effects to nahi hoga na doctor sahab?\" (Liệu có tác dụng phụ nào không bác sĩ?)",
+   "format": "Giải thích",
+   "topic": "Rụng tóc",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=k_cJPh8_QgY"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "toc",
+   "services": [
+    "tiem"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Rụng tóc sau sinh: Tại sao mỗi lần sinh lại rụng nhiều hơn?",
+   "why": "Chủ đề này đang nhận 14.563 view/ngày. Nhiều mẹ bỉm hoang mang, một người dùng hỏi: \"So does is shedding worse because of breastfeeding?\" (Rụng tóc có tệ hơn khi cho con bú không?)",
+   "format": "Giải thích",
+   "topic": "Rụng tóc",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=0BL318_Ladg"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 80
+    },
+    {
+     "id": "danh-sach",
+     "pct": 20
+    }
+   ],
+   "group": "toc",
+   "services": [
+    "tiem"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Hói đầu ở nữ: Khi nào cần dùng tóc giả, khi nào cần điều trị?",
+   "why": "Video về tóc giả/hói đầu đạt 180.910 view/ngày. Nhu cầu tìm giải pháp che khuyết điểm rất cao, câu hỏi tiêu biểu: \"How do you get the right cap size on your wigs??\" (Làm sao chọn size tóc giả phù hợp?)",
+   "format": "Danh sách",
+   "topic": "Rụng tóc",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=ltUUjtBlz_o"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "danh-sach",
+     "pct": 70
+    },
+    {
+     "id": "giai-thich",
+     "pct": 30
+    }
+   ],
+   "group": "toc",
+   "services": [],
+   "fmt": "danh-sach"
+  },
+  {
+   "idea": "Trị nám bằng kem bôi: Tại sao bác sĩ không hứa 'hết sạch'?",
+   "why": "Video về nám đạt 201.241 view/ngày. Người xem thường bị lừa bởi quảng cáo, câu hỏi phổ biến: \"Donde se compra esa crema ?\" (Mua kem này ở đâu?) cho thấy họ đang tìm kiếm 'thần dược'.",
+   "format": "Đúng hay sai",
+   "topic": "Nám, sạm",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=mz85kHF8Ebs"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "dung-sai",
+     "pct": 100
+    }
+   ],
+   "group": "nam-sac-to",
+   "services": [
+    "laser"
+   ],
+   "fmt": "dung-sai"
+  },
+  {
+   "idea": "Massage mặt tại nhà: Có thực sự nâng cơ được như máy?",
+   "why": "Video về nâng cơ tại nhà đạt 46.711 view/ngày. Người xem quan tâm đến công cụ hỗ trợ, câu hỏi: \"손가락으로 말고 문어발괄사로 해도 될까요?\" (Dùng thanh gua sha thay ngón tay được không?)",
+   "format": "So sánh",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=FW9ugzDLS8U"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "so-sanh",
+     "pct": 100
+    }
+   ],
+   "group": "nang-co",
+   "services": [
+    "may"
+   ],
+   "fmt": "so-sanh"
+  },
+  {
+   "idea": "Da chảy xệ, mỏng đi theo tuổi tác: Có cách nào làm dày da?",
+   "why": "Video về da lão hóa đạt 19.441 view/ngày. Người xem lo lắng về cấu trúc da, câu hỏi: \"Hi Chris, what can I use to thicken my skin?\" (Tôi dùng gì để làm dày da được?)",
+   "format": "Giải thích",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=97QrzwoQW-c"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "nang-co",
+   "services": [
+    "tiem",
+    "may"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Skincare Hàn Quốc: Tại sao bác sĩ da liễu khuyên bạn nên tỉnh táo?",
+   "why": "Video về K-Beauty đạt 31.463 view/ngày. Người xem hoang mang về hiệu quả thực sự, câu hỏi: \"Koreans are less focused on active ingredients because they have cheap and easy access to dermatologists.\"",
+   "format": "Đúng hay sai",
+   "topic": "Khác trong da liễu",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=Ks9GREUfVcg"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "dung-sai",
+     "pct": 60
+    },
+    {
+     "id": "giai-thich",
+     "pct": 40
+    }
+   ],
+   "group": "cham-da",
+   "services": [],
+   "fmt": ""
+  }
+ ]
+}

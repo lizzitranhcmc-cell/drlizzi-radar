@@ -1,36 +1,41 @@
-# Ý tưởng radar ngày 2026-12-15
+# Ý tưởng radar ngày 2026-12-16
 
-## 1. Minoxidil cho nữ: Dùng sao để an toàn và hiệu quả?
+## 1. Minoxidil: Bôi sao cho đúng để tóc mọc lại?
 - **Ưu tiên:** Cao · **Chủ đề:** Rụng tóc · **Format:** Giải thích 100% · **Nhóm:** Tóc & da đầu · **Dịch vụ:** Tiêm
-- **Vì sao:** Video về Minoxidil đang đạt 11.644 view/ngày. Người xem rất lo lắng về tác dụng phụ, điển hình là câu hỏi: "Tablet ka koi side effects to nahi hoga na doctor sahab?" (Liệu có tác dụng phụ nào không bác sĩ?)
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=k_cJPh8_QgY)
+- **Vì sao:** Lượng tìm kiếm Minoxidil tăng 50-120% trên Google Trends.
+- **Nguồn:** Google Trends VN & YouTube · [link 1](https://www.youtube.com/watch?v=oicux_s4Ic4)
 
-## 2. Rụng tóc sau sinh: Tại sao mỗi lần sinh lại rụng nhiều hơn?
-- **Ưu tiên:** Cao · **Chủ đề:** Rụng tóc · **Format:** Giải thích 80% / Danh sách 20% · **Nhóm:** Tóc & da đầu · **Dịch vụ:** Tiêm
-- **Vì sao:** Chủ đề này đang nhận 14.563 view/ngày. Nhiều mẹ bỉm hoang mang, một người dùng hỏi: "So does is shedding worse because of breastfeeding?" (Rụng tóc có tệ hơn khi cho con bú không?)
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=0BL318_Ladg)
+## 2. Tiêm tan filler: Bao lâu thì tan hết?
+- **Ưu tiên:** Cao · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Giải thích 100% · **Nhóm:** Tiêm botox & filler · **Dịch vụ:** Tiêm
+- **Vì sao:** Tìm kiếm "tiêm tan filler" tăng +300% trên Google Trends. Đây là nỗi lo lớn của khách hàng khi gặp biến chứng hoặc không ưng ý.
+- **Nguồn:** Google Trends VN · [link 1](https://www.youtube.com/watch?v=G6Hl51JPYbI)
 
-## 3. Trị nám bằng kem bôi: Tại sao bác sĩ không hứa 'hết sạch'?
-- **Ưu tiên:** Cao · **Chủ đề:** Nám, sạm · **Format:** Đúng hay sai 100% · **Nhóm:** Nám & sắc tố · **Dịch vụ:** Laser
-- **Vì sao:** Video về nám đạt 201.241 view/ngày. Người xem thường bị lừa bởi quảng cáo, câu hỏi phổ biến: "Donde se compra esa crema ?" (Mua kem này ở đâu?) cho thấy họ đang tìm kiếm 'thần dược'.
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=mz85kHF8Ebs)
+## 3. Rụng tóc sau sinh: Khi nào cần đi khám?
+- **Ưu tiên:** Cao · **Chủ đề:** Rụng tóc · **Format:** Giải thích 100% · **Nhóm:** Tóc & da đầu · **Dịch vụ:** Tiêm
+- **Vì sao:** Từ khóa "cách trị rụng tóc ở nữ" tăng +10800% trên Google Trends. Nhiều mẹ bỉm đang hoang mang tìm giải pháp y tế thay vì mẹo dân gian.
+- **Nguồn:** Google Trends VN · [link 1](https://www.youtube.com/watch?v=wNm68lcrpzI)
 
-## 4. Hói đầu ở nữ: Khi nào cần dùng tóc giả, khi nào cần điều trị?
-- **Ưu tiên:** Vừa · **Chủ đề:** Rụng tóc · **Format:** Danh sách 70% / Giải thích 30% · **Nhóm:** Tóc & da đầu
-- **Vì sao:** Video về tóc giả/hói đầu đạt 180.910 view/ngày. Nhu cầu tìm giải pháp che khuyết điểm rất cao, câu hỏi tiêu biểu: "How do you get the right cap size on your wigs??" (Làm sao chọn size tóc giả phù hợp?)
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=ltUUjtBlz_o)
+## 4. Tại sao dịch vụ thẩm mỹ lại đắt? Bác sĩ nói thật
+- **Ưu tiên:** Vừa · **Chủ đề:** Khác trong da liễu · **Format:** Giải thích 100% · **Nhóm:** Chăm da & khác · **Dịch vụ:** Tiêm, Laser, Máy nâng cơ
+- **Vì sao:** Trả lời trực tiếp câu hỏi "Why don't people on here tell us how much they PAY for these FANTASTIC Products?" (1 reply) để minh bạch hóa chi phí.
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=GS07McZ9O6k)
 
-## 5. Massage mặt tại nhà: Có thực sự nâng cơ được như máy?
+## 5. Đội mũ có gây rụng tóc không?
+- **Ưu tiên:** Vừa · **Chủ đề:** Rụng tóc · **Format:** Giải thích 100% · **Nhóm:** Tóc & da đầu
+- **Vì sao:** Trả lời câu hỏi "Have you done a video about the science of if wearing hats causes hairloss?" (2 replies) từ người xem đang lo lắng về thói quen hàng ngày.
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=oicux_s4Ic4)
+
+## 6. Tại sao bác sĩ không quay hết quá trình nặn mụn?
+- **Ưu tiên:** Vừa · **Chủ đề:** Mụn, sẹo · **Format:** Hậu trường 100% · **Nhóm:** Mụn & sẹo · **Dịch vụ:** Peel
+- **Vì sao:** Giải đáp sự bức xúc của người xem: "I don't understand why you do this. This is why people get so frustrated and quit" (21 likes, 5 replies).
+- **Nguồn:** YouTube VN · [link 1](https://www.youtube.com/watch?v=yQSRQLuG-oU)
+
+## 7. Tiêm Botox gọn hàm: Giữ được bao lâu?
+- **Ưu tiên:** Vừa · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Giải thích 100% · **Nhóm:** Tiêm botox & filler · **Dịch vụ:** Tiêm
+- **Vì sao:** Tìm kiếm "tiêm botox gọn hàm giá bao nhiêu" tăng +40% trên Google Trends. Khách hàng cần hiểu rõ về thời gian hiệu quả thực tế.
+- **Nguồn:** Google Trends VN · [link 1](https://www.youtube.com/watch?v=G6Hl51JPYbI)
+
+## 8. Máy nâng cơ tại nhà vs. Phòng khám: Chọn gì?
 - **Ưu tiên:** Vừa · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** So sánh 100% · **Nhóm:** Nâng cơ & lão hóa · **Dịch vụ:** Máy nâng cơ
-- **Vì sao:** Video về nâng cơ tại nhà đạt 46.711 view/ngày. Người xem quan tâm đến công cụ hỗ trợ, câu hỏi: "손가락으로 말고 문어발괄사로 해도 될까요?" (Dùng thanh gua sha thay ngón tay được không?)
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=FW9ugzDLS8U)
-
-## 6. Da chảy xệ, mỏng đi theo tuổi tác: Có cách nào làm dày da?
-- **Ưu tiên:** Vừa · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Giải thích 100% · **Nhóm:** Nâng cơ & lão hóa · **Dịch vụ:** Tiêm, Máy nâng cơ
-- **Vì sao:** Video về da lão hóa đạt 19.441 view/ngày. Người xem lo lắng về cấu trúc da, câu hỏi: "Hi Chris, what can I use to thicken my skin?" (Tôi dùng gì để làm dày da được?)
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=97QrzwoQW-c)
-
-## 7. Skincare Hàn Quốc: Tại sao bác sĩ da liễu khuyên bạn nên tỉnh táo?
-- **Ưu tiên:** Vừa · **Chủ đề:** Khác trong da liễu · **Format:** Đúng hay sai 60% / Giải thích 40% · **Nhóm:** Chăm da & khác
-- **Vì sao:** Video về K-Beauty đạt 31.463 view/ngày. Người xem hoang mang về hiệu quả thực sự, câu hỏi: "Koreans are less focused on active ingredients because they have cheap and easy access to dermatologists."
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=Ks9GREUfVcg)
+- **Vì sao:** " từ các video về thiết bị làm đẹp (nhiều lượt xem).
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=G6Hl51JPYbI) · [link 2](https://www.youtube.com/watch?v=GS07McZ9O6k)

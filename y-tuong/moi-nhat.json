@@ -1,18 +1,18 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "status": "da-loc",
  "model": "gemini-3.1-flash-lite",
  "ideas": [
   {
-   "idea": "Minoxidil cho nữ: Dùng sao để an toàn và hiệu quả?",
-   "why": "Video về Minoxidil đang đạt 11.644 view/ngày. Người xem rất lo lắng về tác dụng phụ, điển hình là câu hỏi: \"Tablet ka koi side effects to nahi hoga na doctor sahab?\" (Liệu có tác dụng phụ nào không bác sĩ?)",
+   "idea": "Minoxidil: Bôi sao cho đúng để tóc mọc lại?",
+   "why": "Lượng tìm kiếm Minoxidil tăng 50-120% trên Google Trends.",
    "format": "Giải thích",
    "topic": "Rụng tóc",
    "priority": 0,
    "links": [
-    "https://www.youtube.com/watch?v=k_cJPh8_QgY"
+    "https://www.youtube.com/watch?v=oicux_s4Ic4"
    ],
-   "source": "YouTube nước ngoài",
+   "source": "Google Trends VN & YouTube",
    "fmtSug": [
     {
      "id": "giai-thich",
@@ -26,85 +26,146 @@
    "fmt": "giai-thich"
   },
   {
-   "idea": "Rụng tóc sau sinh: Tại sao mỗi lần sinh lại rụng nhiều hơn?",
-   "why": "Chủ đề này đang nhận 14.563 view/ngày. Nhiều mẹ bỉm hoang mang, một người dùng hỏi: \"So does is shedding worse because of breastfeeding?\" (Rụng tóc có tệ hơn khi cho con bú không?)",
+   "idea": "Tiêm tan filler: Bao lâu thì tan hết?",
+   "why": "Tìm kiếm \"tiêm tan filler\" tăng +300% trên Google Trends. Đây là nỗi lo lớn của khách hàng khi gặp biến chứng hoặc không ưng ý.",
    "format": "Giải thích",
-   "topic": "Rụng tóc",
+   "topic": "Trẻ hóa, thủ thuật",
    "priority": 0,
    "links": [
-    "https://www.youtube.com/watch?v=0BL318_Ladg"
+    "https://www.youtube.com/watch?v=G6Hl51JPYbI"
    ],
-   "source": "YouTube nước ngoài",
+   "source": "Google Trends VN",
    "fmtSug": [
     {
      "id": "giai-thich",
-     "pct": 80
-    },
-    {
-     "id": "danh-sach",
-     "pct": 20
+     "pct": 100
     }
    ],
-   "group": "toc",
+   "group": "tiem",
    "services": [
     "tiem"
    ],
    "fmt": "giai-thich"
   },
   {
-   "idea": "Hói đầu ở nữ: Khi nào cần dùng tóc giả, khi nào cần điều trị?",
-   "why": "Video về tóc giả/hói đầu đạt 180.910 view/ngày. Nhu cầu tìm giải pháp che khuyết điểm rất cao, câu hỏi tiêu biểu: \"How do you get the right cap size on your wigs??\" (Làm sao chọn size tóc giả phù hợp?)",
-   "format": "Danh sách",
-   "topic": "Rụng tóc",
+   "idea": "Tại sao dịch vụ thẩm mỹ lại đắt? Bác sĩ nói thật",
+   "why": "Trả lời trực tiếp câu hỏi \"Why don't people on here tell us how much they PAY for these FANTASTIC Products?\" (1 reply) để minh bạch hóa chi phí.",
+   "format": "Giải thích",
+   "topic": "Khác trong da liễu",
    "priority": 1,
    "links": [
-    "https://www.youtube.com/watch?v=ltUUjtBlz_o"
+    "https://www.youtube.com/watch?v=GS07McZ9O6k"
    ],
    "source": "YouTube nước ngoài",
    "fmtSug": [
     {
-     "id": "danh-sach",
-     "pct": 70
-    },
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "cham-da",
+   "services": [
+    "tiem",
+    "laser",
+    "may"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Đội mũ có gây rụng tóc không?",
+   "why": "Trả lời câu hỏi \"Have you done a video about the science of if wearing hats causes hairloss?\" (2 replies) từ người xem đang lo lắng về thói quen hàng ngày.",
+   "format": "Giải thích",
+   "topic": "Rụng tóc",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=oicux_s4Ic4"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
     {
      "id": "giai-thich",
-     "pct": 30
+     "pct": 100
     }
    ],
    "group": "toc",
    "services": [],
-   "fmt": "danh-sach"
+   "fmt": "giai-thich"
   },
   {
-   "idea": "Trị nám bằng kem bôi: Tại sao bác sĩ không hứa 'hết sạch'?",
-   "why": "Video về nám đạt 201.241 view/ngày. Người xem thường bị lừa bởi quảng cáo, câu hỏi phổ biến: \"Donde se compra esa crema ?\" (Mua kem này ở đâu?) cho thấy họ đang tìm kiếm 'thần dược'.",
-   "format": "Đúng hay sai",
-   "topic": "Nám, sạm",
-   "priority": 0,
+   "idea": "Tại sao bác sĩ không quay hết quá trình nặn mụn?",
+   "why": "Giải đáp sự bức xúc của người xem: \"I don't understand why you do this. This is why people get so frustrated and quit\" (21 likes, 5 replies).",
+   "format": "Hậu trường",
+   "topic": "Mụn, sẹo",
+   "priority": 1,
    "links": [
-    "https://www.youtube.com/watch?v=mz85kHF8Ebs"
+    "https://www.youtube.com/watch?v=yQSRQLuG-oU"
    ],
-   "source": "YouTube nước ngoài",
+   "source": "YouTube VN",
    "fmtSug": [
     {
-     "id": "dung-sai",
+     "id": "hau-truong",
      "pct": 100
     }
    ],
-   "group": "nam-sac-to",
+   "group": "mun-seo",
    "services": [
-    "laser"
+    "peel"
    ],
-   "fmt": "dung-sai"
+   "fmt": "hau-truong"
   },
   {
-   "idea": "Massage mặt tại nhà: Có thực sự nâng cơ được như máy?",
-   "why": "Video về nâng cơ tại nhà đạt 46.711 view/ngày. Người xem quan tâm đến công cụ hỗ trợ, câu hỏi: \"손가락으로 말고 문어발괄사로 해도 될까요?\" (Dùng thanh gua sha thay ngón tay được không?)",
+   "idea": "Rụng tóc sau sinh: Khi nào cần đi khám?",
+   "why": "Từ khóa \"cách trị rụng tóc ở nữ\" tăng +10800% trên Google Trends. Nhiều mẹ bỉm đang hoang mang tìm giải pháp y tế thay vì mẹo dân gian.",
+   "format": "Giải thích",
+   "topic": "Rụng tóc",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=wNm68lcrpzI"
+   ],
+   "source": "Google Trends VN",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "toc",
+   "services": [
+    "tiem"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Tiêm Botox gọn hàm: Giữ được bao lâu?",
+   "why": "Tìm kiếm \"tiêm botox gọn hàm giá bao nhiêu\" tăng +40% trên Google Trends. Khách hàng cần hiểu rõ về thời gian hiệu quả thực tế.",
+   "format": "Giải thích",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=G6Hl51JPYbI"
+   ],
+   "source": "Google Trends VN",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "tiem",
+   "services": [
+    "tiem"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Máy nâng cơ tại nhà vs. Phòng khám: Chọn gì?",
+   "why": "\" từ các video về thiết bị làm đẹp (nhiều lượt xem).",
    "format": "So sánh",
    "topic": "Trẻ hóa, thủ thuật",
    "priority": 1,
    "links": [
-    "https://www.youtube.com/watch?v=FW9ugzDLS8U"
+    "https://www.youtube.com/watch?v=G6Hl51JPYbI",
+    "https://www.youtube.com/watch?v=GS07McZ9O6k"
    ],
    "source": "YouTube nước ngoài",
    "fmtSug": [
@@ -118,53 +179,6 @@
     "may"
    ],
    "fmt": "so-sanh"
-  },
-  {
-   "idea": "Da chảy xệ, mỏng đi theo tuổi tác: Có cách nào làm dày da?",
-   "why": "Video về da lão hóa đạt 19.441 view/ngày. Người xem lo lắng về cấu trúc da, câu hỏi: \"Hi Chris, what can I use to thicken my skin?\" (Tôi dùng gì để làm dày da được?)",
-   "format": "Giải thích",
-   "topic": "Trẻ hóa, thủ thuật",
-   "priority": 1,
-   "links": [
-    "https://www.youtube.com/watch?v=97QrzwoQW-c"
-   ],
-   "source": "YouTube nước ngoài",
-   "fmtSug": [
-    {
-     "id": "giai-thich",
-     "pct": 100
-    }
-   ],
-   "group": "nang-co",
-   "services": [
-    "tiem",
-    "may"
-   ],
-   "fmt": "giai-thich"
-  },
-  {
-   "idea": "Skincare Hàn Quốc: Tại sao bác sĩ da liễu khuyên bạn nên tỉnh táo?",
-   "why": "Video về K-Beauty đạt 31.463 view/ngày. Người xem hoang mang về hiệu quả thực sự, câu hỏi: \"Koreans are less focused on active ingredients because they have cheap and easy access to dermatologists.\"",
-   "format": "Đúng hay sai",
-   "topic": "Khác trong da liễu",
-   "priority": 1,
-   "links": [
-    "https://www.youtube.com/watch?v=Ks9GREUfVcg"
-   ],
-   "source": "YouTube nước ngoài",
-   "fmtSug": [
-    {
-     "id": "dung-sai",
-     "pct": 60
-    },
-    {
-     "id": "giai-thich",
-     "pct": 40
-    }
-   ],
-   "group": "cham-da",
-   "services": [],
-   "fmt": ""
   }
  ]
 }

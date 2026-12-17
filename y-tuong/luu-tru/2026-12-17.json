@@ -1,0 +1,134 @@
+{
+ "date": "2026-12-17",
+ "status": "da-loc",
+ "model": "gemini-3.1-flash-lite",
+ "ideas": [
+  {
+   "idea": "Sẹo mới vs. Sẹo cũ: Cách điều trị khác nhau thế nào?",
+   "why": "Video đạt 182.464 views/ngày. Khách hàng hỏi: 'Would these treatments work on scalp scars?' (2 lượt like).",
+   "format": "Giải thích",
+   "topic": "Mụn, sẹo",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=ekMYVDoPxag"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "mun-seo",
+   "services": [
+    "laser"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Mặt nạ LED tại nhà: Có hiệu quả như máy tại phòng khám?",
+   "why": "Video đạt 5.808 views/ngày. Người xem quan tâm cụ thể: 'What do you think about the Shark Cryoglow mask?' (7 lượt like).",
+   "format": "So sánh",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=i8QoSGqu06U"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "so-sanh",
+     "pct": 100
+    }
+   ],
+   "group": "cham-da",
+   "services": [
+    "may"
+   ],
+   "fmt": "so-sanh"
+  },
+  {
+   "idea": "Rụng tóc ở nữ: Khi nào là dấu hiệu bệnh lý?",
+   "why": "Video đạt 826.800 views/ngày. Người xem nghi ngờ tính xác thực: 'Really is this growth your hair ? If yes please share link' (26 lượt like).",
+   "format": "Giải thích",
+   "topic": "Rụng tóc",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=iQJ8yJI5WPo"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "toc",
+   "services": [],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Trị nám: Tại sao bôi kem mãi không hết?",
+   "why": "Từ khóa 'kem dongsung trị nám' tăng +120% trên Google Trends VN. Người xem cần lời khuyên thực tế thay vì quảng cáo.",
+   "format": "Giải thích",
+   "topic": "Nám, sạm",
+   "priority": 1,
+   "links": [],
+   "source": "Google Trends VN",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "nam-sac-to",
+   "services": [
+    "laser",
+    "peel"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Sẹo mụn: Tại sao không nên xấu hổ về chúng?",
+   "why": "Video đạt 182.464 views/ngày. Cộng đồng chia sẻ: 'Why are we ashamed of scars? It's normal and that's what makes us human.' (8 lượt like).",
+   "format": "Giải thích",
+   "topic": "Mụn, sẹo",
+   "priority": 2,
+   "links": [
+    "https://www.youtube.com/watch?v=ekMYVDoPxag"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "mun-seo",
+   "services": [
+    "laser"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Chế độ ăn có thực sự ảnh hưởng đến rụng tóc?",
+   "why": "Video đạt 16.231 views/ngày. Khách hàng chia sẻ: 'I've developed conditions based on diet and you really summed up how difficult it is...' (12 lượt like).",
+   "format": "Giải thích",
+   "topic": "Rụng tóc",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=MyQ4Fs1sylk"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "toc",
+   "services": [],
+   "fmt": "giai-thich"
+  }
+ ]
+}

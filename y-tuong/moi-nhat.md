@@ -1,41 +1,31 @@
-# Ý tưởng radar ngày 2026-12-16
+# Ý tưởng radar ngày 2026-12-17
 
-## 1. Minoxidil: Bôi sao cho đúng để tóc mọc lại?
-- **Ưu tiên:** Cao · **Chủ đề:** Rụng tóc · **Format:** Giải thích 100% · **Nhóm:** Tóc & da đầu · **Dịch vụ:** Tiêm
-- **Vì sao:** Lượng tìm kiếm Minoxidil tăng 50-120% trên Google Trends.
-- **Nguồn:** Google Trends VN & YouTube · [link 1](https://www.youtube.com/watch?v=oicux_s4Ic4)
+## 1. Sẹo mới vs. Sẹo cũ: Cách điều trị khác nhau thế nào?
+- **Ưu tiên:** Cao · **Chủ đề:** Mụn, sẹo · **Format:** Giải thích 100% · **Nhóm:** Mụn & sẹo · **Dịch vụ:** Laser
+- **Vì sao:** Video đạt 182.464 views/ngày. Khách hàng hỏi: 'Would these treatments work on scalp scars?' (2 lượt like).
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=ekMYVDoPxag)
 
-## 2. Tiêm tan filler: Bao lâu thì tan hết?
-- **Ưu tiên:** Cao · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Giải thích 100% · **Nhóm:** Tiêm botox & filler · **Dịch vụ:** Tiêm
-- **Vì sao:** Tìm kiếm "tiêm tan filler" tăng +300% trên Google Trends. Đây là nỗi lo lớn của khách hàng khi gặp biến chứng hoặc không ưng ý.
-- **Nguồn:** Google Trends VN · [link 1](https://www.youtube.com/watch?v=G6Hl51JPYbI)
+## 2. Rụng tóc ở nữ: Khi nào là dấu hiệu bệnh lý?
+- **Ưu tiên:** Cao · **Chủ đề:** Rụng tóc · **Format:** Giải thích 100% · **Nhóm:** Tóc & da đầu
+- **Vì sao:** Video đạt 826.800 views/ngày. Người xem nghi ngờ tính xác thực: 'Really is this growth your hair ? If yes please share link' (26 lượt like).
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=iQJ8yJI5WPo)
 
-## 3. Rụng tóc sau sinh: Khi nào cần đi khám?
-- **Ưu tiên:** Cao · **Chủ đề:** Rụng tóc · **Format:** Giải thích 100% · **Nhóm:** Tóc & da đầu · **Dịch vụ:** Tiêm
-- **Vì sao:** Từ khóa "cách trị rụng tóc ở nữ" tăng +10800% trên Google Trends. Nhiều mẹ bỉm đang hoang mang tìm giải pháp y tế thay vì mẹo dân gian.
-- **Nguồn:** Google Trends VN · [link 1](https://www.youtube.com/watch?v=wNm68lcrpzI)
+## 3. Mặt nạ LED tại nhà: Có hiệu quả như máy tại phòng khám?
+- **Ưu tiên:** Vừa · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** So sánh 100% · **Nhóm:** Chăm da & khác · **Dịch vụ:** Máy nâng cơ
+- **Vì sao:** Video đạt 5.808 views/ngày. Người xem quan tâm cụ thể: 'What do you think about the Shark Cryoglow mask?' (7 lượt like).
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=i8QoSGqu06U)
 
-## 4. Tại sao dịch vụ thẩm mỹ lại đắt? Bác sĩ nói thật
-- **Ưu tiên:** Vừa · **Chủ đề:** Khác trong da liễu · **Format:** Giải thích 100% · **Nhóm:** Chăm da & khác · **Dịch vụ:** Tiêm, Laser, Máy nâng cơ
-- **Vì sao:** Trả lời trực tiếp câu hỏi "Why don't people on here tell us how much they PAY for these FANTASTIC Products?" (1 reply) để minh bạch hóa chi phí.
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=GS07McZ9O6k)
+## 4. Trị nám: Tại sao bôi kem mãi không hết?
+- **Ưu tiên:** Vừa · **Chủ đề:** Nám, sạm · **Format:** Giải thích 100% · **Nhóm:** Nám & sắc tố · **Dịch vụ:** Laser, Peel
+- **Vì sao:** Từ khóa 'kem dongsung trị nám' tăng +120% trên Google Trends VN. Người xem cần lời khuyên thực tế thay vì quảng cáo.
+- **Nguồn:** Google Trends VN
 
-## 5. Đội mũ có gây rụng tóc không?
+## 5. Chế độ ăn có thực sự ảnh hưởng đến rụng tóc?
 - **Ưu tiên:** Vừa · **Chủ đề:** Rụng tóc · **Format:** Giải thích 100% · **Nhóm:** Tóc & da đầu
-- **Vì sao:** Trả lời câu hỏi "Have you done a video about the science of if wearing hats causes hairloss?" (2 replies) từ người xem đang lo lắng về thói quen hàng ngày.
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=oicux_s4Ic4)
+- **Vì sao:** Video đạt 16.231 views/ngày. Khách hàng chia sẻ: 'I've developed conditions based on diet and you really summed up how difficult it is...' (12 lượt like).
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=MyQ4Fs1sylk)
 
-## 6. Tại sao bác sĩ không quay hết quá trình nặn mụn?
-- **Ưu tiên:** Vừa · **Chủ đề:** Mụn, sẹo · **Format:** Hậu trường 100% · **Nhóm:** Mụn & sẹo · **Dịch vụ:** Peel
-- **Vì sao:** Giải đáp sự bức xúc của người xem: "I don't understand why you do this. This is why people get so frustrated and quit" (21 likes, 5 replies).
-- **Nguồn:** YouTube VN · [link 1](https://www.youtube.com/watch?v=yQSRQLuG-oU)
-
-## 7. Tiêm Botox gọn hàm: Giữ được bao lâu?
-- **Ưu tiên:** Vừa · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Giải thích 100% · **Nhóm:** Tiêm botox & filler · **Dịch vụ:** Tiêm
-- **Vì sao:** Tìm kiếm "tiêm botox gọn hàm giá bao nhiêu" tăng +40% trên Google Trends. Khách hàng cần hiểu rõ về thời gian hiệu quả thực tế.
-- **Nguồn:** Google Trends VN · [link 1](https://www.youtube.com/watch?v=G6Hl51JPYbI)
-
-## 8. Máy nâng cơ tại nhà vs. Phòng khám: Chọn gì?
-- **Ưu tiên:** Vừa · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** So sánh 100% · **Nhóm:** Nâng cơ & lão hóa · **Dịch vụ:** Máy nâng cơ
-- **Vì sao:** " từ các video về thiết bị làm đẹp (nhiều lượt xem).
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=G6Hl51JPYbI) · [link 2](https://www.youtube.com/watch?v=GS07McZ9O6k)
+## 6. Sẹo mụn: Tại sao không nên xấu hổ về chúng?
+- **Ưu tiên:** Thấp · **Chủ đề:** Mụn, sẹo · **Format:** Giải thích 100% · **Nhóm:** Mụn & sẹo · **Dịch vụ:** Laser
+- **Vì sao:** Video đạt 182.464 views/ngày. Cộng đồng chia sẻ: 'Why are we ashamed of scars? It's normal and that's what makes us human.' (8 lượt like).
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=ekMYVDoPxag)

@@ -1,18 +1,18 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "status": "da-loc",
  "model": "gemini-3.1-flash-lite",
  "ideas": [
   {
-   "idea": "Minoxidil 5%: Ethanol hay Non-alcohol tốt hơn?",
-   "why": "Người dùng thắc mắc về sự khác biệt giữa các loại Minoxidil. Câu hỏi tiêu biểu: \"Which minoxidil 5 is better 1 ethanol or alcohol...\" (1 reply).",
+   "idea": "Minoxidil, Finasteride: Khi nào cần dùng thuốc kê đơn?",
+   "why": "Tìm kiếm về 'Finasteride 1mg' tăng +250% trên Google Trends. Nhiều người dùng bình luận hỏi: \"Do these guys not know about Finasteride and Dutasteride?\" (6 likes).",
    "format": "Giải thích",
    "topic": "Rụng tóc",
    "priority": 0,
    "links": [
-    "https://www.youtube.com/watch?v=RmsBH69M1bw"
+    "https://www.youtube.com/watch?v=mfG2Kcg22hk"
    ],
-   "source": "YouTube nước ngoài",
+   "source": "Google Trends VN & YouTube",
    "fmtSug": [
     {
      "id": "giai-thich",
@@ -24,37 +24,75 @@
    "fmt": "giai-thich"
   },
   {
-   "idea": "Trị nám: Pico hay Laser Toning, cái nào tốt hơn?",
-   "why": "Nhu cầu tìm hiểu về công nghệ laser tăng cao. Câu hỏi tiêu biểu: \"흑자 없애는데 피코 줌패스랑 토닝 차이가...\" (6 likes).",
-   "format": "So sánh",
-   "topic": "Nám, sạm",
+   "idea": "Nâng cơ bằng máy: Có thực sự thay thế được phẫu thuật?",
+   "why": "Video về nâng cơ đạt 121k views/ngày. Khán giả hoài nghi: \"Really… please show real surgery\" (2 likes).",
+   "format": "Hậu trường",
+   "topic": "Trẻ hóa, thủ thuật",
    "priority": 0,
    "links": [
-    "https://www.youtube.com/watch?v=yeiw57VucdA"
+    "https://www.youtube.com/watch?v=i9LCA0BGKJA"
    ],
    "source": "YouTube nước ngoài",
    "fmtSug": [
     {
-     "id": "so-sanh",
+     "id": "hau-truong",
+     "pct": 70
+    },
+    {
+     "id": "giai-thich",
+     "pct": 30
+    }
+   ],
+   "group": "nang-co",
+   "services": [
+    "may"
+   ],
+   "fmt": "hau-truong"
+  },
+  {
+   "idea": "Mụn nội tiết: Tại sao trị mãi không hết?",
+   "why": "Chủ đề Hormonal Acne có 129k views. Người xem lo lắng: \"Forehead p pimples h koii solution bta dijiye pls!!!\" (0 likes, nhưng là câu hỏi thực tế).",
+   "format": "Giải thích",
+   "topic": "Mụn, sẹo",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=Dn1n1m4sRg4"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
      "pct": 100
     }
    ],
-   "group": "nam-sac-to",
+   "group": "mun-seo",
    "services": [
-    "laser"
+    "peel"
    ],
-   "fmt": "so-sanh"
+   "fmt": "giai-thich"
   },
   {
-   "idea": "Botox không chỉ để xóa nhăn: 3 vị trí bạn chưa biết",
-   "why": "Người xem bất ngờ với ứng dụng của Botox. Câu hỏi tiêu biểu: \"보톡스가 이렇게 다양한 쓰임이 있는지 처음 알았네요...\" (4 likes).",
+   "idea": "Influencer khuyên dùng mỹ phẩm: Tin được không?",
+   "why": "Video bác sĩ phản biện đạt 644k views. Khán giả bức xúc: \"is there any genuine influencer whom we can trust anymore???\" (49 likes).",
+   "format": "",
+   "topic": "Khác trong da liễu",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=QgKdRTJYcw8"
+   ],
+   "source": "YouTube nước ngoài",
+   "group": "cham-da",
+   "services": [],
+   "fmt": ""
+  },
+  {
+   "idea": "Tiêm Botox gọn hàm: 3 điều cần biết trước khi làm",
+   "why": "Từ khóa 'tiêm botox gọn hàm giá bao nhiêu' tăng +50% trên Google Trends VN.",
    "format": "Danh sách",
    "topic": "Trẻ hóa, thủ thuật",
    "priority": 1,
-   "links": [
-    "https://www.youtube.com/watch?v=htimMCrWYkI"
-   ],
-   "source": "YouTube nước ngoài",
+   "links": [],
+   "source": "Google Trends VN",
    "fmtSug": [
     {
      "id": "danh-sach",
@@ -68,13 +106,36 @@
    "fmt": "danh-sach"
   },
   {
-   "idea": "Mụn nang, áp xe: Tại sao bác sĩ không nặn hết mủ?",
-   "why": "Giải đáp thắc mắc về quy trình y khoa. Câu hỏi tiêu biểu: \"Why isn’t the cut longer to let more come out?\" (3 likes, 1 reply).",
-   "format": "Giải thích",
+   "idea": "Trị sẹo rỗ tại nhà: Có thực sự hiệu quả?",
+   "why": "Từ khóa 'cách trị sẹo rỗ tại nhà' tăng +40% trên Google Trends. Video về sẹo rỗ đạt 89k views.",
+   "format": "Đúng hay sai",
    "topic": "Mụn, sẹo",
-   "priority": 0,
+   "priority": 1,
    "links": [
-    "https://www.youtube.com/watch?v=7RyJf2G3YcQ"
+    "https://www.youtube.com/watch?v=-IARuhgCBg8"
+   ],
+   "source": "Google Trends VN & YouTube",
+   "fmtSug": [
+    {
+     "id": "dung-sai",
+     "pct": 100
+    }
+   ],
+   "group": "mun-seo",
+   "services": [
+    "laser",
+    "peel"
+   ],
+   "fmt": "dung-sai"
+  },
+  {
+   "idea": "Tiêm Skinbooster: Da nào cần, da nào không?",
+   "why": "Video về Skinbooster có 5k views. Khán giả thắc mắc: \"How old are you for all of this\" (0 likes).",
+   "format": "Giải thích",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=Cu25F2ikSN0"
    ],
    "source": "YouTube VN",
    "fmtSug": [
@@ -83,18 +144,22 @@
      "pct": 100
     }
    ],
-   "group": "mun-seo",
-   "services": [],
+   "group": "tiem",
+   "services": [
+    "tiem"
+   ],
    "fmt": "giai-thich"
   },
   {
-   "idea": "Tóc rụng nhiều: Khi nào là do bệnh lý?",
-   "why": "Từ khóa 'tóc rụng nhiều nguyên nhân do đâu' đang tăng +140% trên Google Trends VN.",
+   "idea": "Tại sao có người hói sớm, có người tóc dày?",
+   "why": "Video về rụng tóc đạt 1.9M views. Khán giả thắc mắc: \"I don't understand why some men never go bald and some go bald as early as their adolescence year\" (19 likes).",
    "format": "Giải thích",
    "topic": "Rụng tóc",
-   "priority": 0,
-   "links": [],
-   "source": "Google Trends VN",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=CtBlLL9SHaM"
+   ],
+   "source": "YouTube nước ngoài",
    "fmtSug": [
     {
      "id": "giai-thich",
@@ -104,47 +169,6 @@
    "group": "toc",
    "services": [],
    "fmt": "giai-thich"
-  },
-  {
-   "idea": "Tiêm Botox xong bao lâu thì làm máy nâng cơ?",
-   "why": "Câu hỏi thực tế từ người dùng về thứ tự thủ thuật. Câu hỏi tiêu biểu: \"며칠전 이마,미간 보톡스를 맞았는데요...약1주일후 온다리프팅 받아도될까요?\" (2 repeats).",
-   "format": "Giải thích",
-   "topic": "Trẻ hóa, thủ thuật",
-   "priority": 1,
-   "links": [
-    "https://www.youtube.com/watch?v=htimMCrWYkI"
-   ],
-   "source": "YouTube nước ngoài",
-   "fmtSug": [
-    {
-     "id": "giai-thich",
-     "pct": 100
-    }
-   ],
-   "group": "tiem",
-   "services": [
-    "tiem",
-    "may"
-   ],
-   "fmt": "giai-thich"
-  },
-  {
-   "idea": "Kem trị nám Dongsung: Bác sĩ da liễu nói gì?",
-   "why": "Từ khóa 'kem dongsung trị nám' đang tăng +110% trên Google Trends VN.",
-   "format": "Đúng hay sai",
-   "topic": "Nám, sạm",
-   "priority": 1,
-   "links": [],
-   "source": "Google Trends VN",
-   "fmtSug": [
-    {
-     "id": "dung-sai",
-     "pct": 100
-    }
-   ],
-   "group": "nam-sac-to",
-   "services": [],
-   "fmt": "dung-sai"
   }
  ]
 }

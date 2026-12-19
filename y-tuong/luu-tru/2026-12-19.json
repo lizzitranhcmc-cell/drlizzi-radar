@@ -1,0 +1,174 @@
+{
+ "date": "2026-12-19",
+ "status": "da-loc",
+ "model": "gemini-3.1-flash-lite",
+ "ideas": [
+  {
+   "idea": "Minoxidil, Finasteride: Khi nào cần dùng thuốc kê đơn?",
+   "why": "Tìm kiếm về 'Finasteride 1mg' tăng +250% trên Google Trends. Nhiều người dùng bình luận hỏi: \"Do these guys not know about Finasteride and Dutasteride?\" (6 likes).",
+   "format": "Giải thích",
+   "topic": "Rụng tóc",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=mfG2Kcg22hk"
+   ],
+   "source": "Google Trends VN & YouTube",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "toc",
+   "services": [],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Nâng cơ bằng máy: Có thực sự thay thế được phẫu thuật?",
+   "why": "Video về nâng cơ đạt 121k views/ngày. Khán giả hoài nghi: \"Really… please show real surgery\" (2 likes).",
+   "format": "Hậu trường",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=i9LCA0BGKJA"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "hau-truong",
+     "pct": 70
+    },
+    {
+     "id": "giai-thich",
+     "pct": 30
+    }
+   ],
+   "group": "nang-co",
+   "services": [
+    "may"
+   ],
+   "fmt": "hau-truong"
+  },
+  {
+   "idea": "Mụn nội tiết: Tại sao trị mãi không hết?",
+   "why": "Chủ đề Hormonal Acne có 129k views. Người xem lo lắng: \"Forehead p pimples h koii solution bta dijiye pls!!!\" (0 likes, nhưng là câu hỏi thực tế).",
+   "format": "Giải thích",
+   "topic": "Mụn, sẹo",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=Dn1n1m4sRg4"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "mun-seo",
+   "services": [
+    "peel"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Influencer khuyên dùng mỹ phẩm: Tin được không?",
+   "why": "Video bác sĩ phản biện đạt 644k views. Khán giả bức xúc: \"is there any genuine influencer whom we can trust anymore???\" (49 likes).",
+   "format": "",
+   "topic": "Khác trong da liễu",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=QgKdRTJYcw8"
+   ],
+   "source": "YouTube nước ngoài",
+   "group": "cham-da",
+   "services": [],
+   "fmt": ""
+  },
+  {
+   "idea": "Tiêm Botox gọn hàm: 3 điều cần biết trước khi làm",
+   "why": "Từ khóa 'tiêm botox gọn hàm giá bao nhiêu' tăng +50% trên Google Trends VN.",
+   "format": "Danh sách",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 1,
+   "links": [],
+   "source": "Google Trends VN",
+   "fmtSug": [
+    {
+     "id": "danh-sach",
+     "pct": 100
+    }
+   ],
+   "group": "tiem",
+   "services": [
+    "tiem"
+   ],
+   "fmt": "danh-sach"
+  },
+  {
+   "idea": "Trị sẹo rỗ tại nhà: Có thực sự hiệu quả?",
+   "why": "Từ khóa 'cách trị sẹo rỗ tại nhà' tăng +40% trên Google Trends. Video về sẹo rỗ đạt 89k views.",
+   "format": "Đúng hay sai",
+   "topic": "Mụn, sẹo",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=-IARuhgCBg8"
+   ],
+   "source": "Google Trends VN & YouTube",
+   "fmtSug": [
+    {
+     "id": "dung-sai",
+     "pct": 100
+    }
+   ],
+   "group": "mun-seo",
+   "services": [
+    "laser",
+    "peel"
+   ],
+   "fmt": "dung-sai"
+  },
+  {
+   "idea": "Tiêm Skinbooster: Da nào cần, da nào không?",
+   "why": "Video về Skinbooster có 5k views. Khán giả thắc mắc: \"How old are you for all of this\" (0 likes).",
+   "format": "Giải thích",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=Cu25F2ikSN0"
+   ],
+   "source": "YouTube VN",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "tiem",
+   "services": [
+    "tiem"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Tại sao có người hói sớm, có người tóc dày?",
+   "why": "Video về rụng tóc đạt 1.9M views. Khán giả thắc mắc: \"I don't understand why some men never go bald and some go bald as early as their adolescence year\" (19 likes).",
+   "format": "Giải thích",
+   "topic": "Rụng tóc",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=CtBlLL9SHaM"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "toc",
+   "services": [],
+   "fmt": "giai-thich"
+  }
+ ]
+}

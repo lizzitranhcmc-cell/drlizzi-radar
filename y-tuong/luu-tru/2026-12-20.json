@@ -1,0 +1,213 @@
+{
+ "date": "2026-12-20",
+ "status": "da-loc",
+ "model": "gemini-3.1-flash-lite",
+ "ideas": [
+  {
+   "idea": "Botox nâng cơ: Tại sao tiêm xong lại đau đầu, nặng trán?",
+   "why": "Nhiều khách hàng lo lắng về tác dụng phụ khi tiêm Botox. Video giải đáp thắc mắc từ bình luận: \"이마 보톡스 맞으면 머리가 무겁고 두통이 있던데 왜 그런가요? 부작용인가요?\" (12 likes).",
+   "format": "Giải thích",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=SKfXQHhRLL0"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "tiem",
+   "services": [
+    "tiem"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Dừng Minoxidil: Tóc có rụng sạch như lời đồn?",
+   "why": "Nỗi lo về việc phụ thuộc thuốc là rất lớn. Trích dẫn câu hỏi thực tế: \"I have heard that when you stop on minoxidil, everything goes back to how it was\" (5 likes).",
+   "format": "Giải thích",
+   "topic": "Rụng tóc",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=iuKhyh1x2ZE"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 80
+    },
+    {
+     "id": "dung-sai",
+     "pct": 20
+    }
+   ],
+   "group": "toc",
+   "services": [],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Trị thâm quanh miệng: Tại sao dùng sai cách lại thâm nặng hơn?",
+   "why": "Khách hàng thường tự ý dùng sản phẩm mạnh gây kích ứng.",
+   "format": "Giải thích",
+   "topic": "Nám, sạm",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=VLuPoOQNApo"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "nam-sac-to",
+   "services": [
+    "laser",
+    "peel"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Tiêm Botox: Tại sao cần hỏi về 'đơn vị' thay vì 'cc'?",
+   "why": "Sự minh bạch trong thẩm mỹ là ưu tiên của Dr Lizzi. Trích dẫn câu hỏi: \"선생님은 보톡스 유닛으로 판매하시나요? 요새 물톡스 판매하는곳이 너무 많아서 CC로 판매하는 병원은 거르려고요.\" (13 likes).",
+   "format": "Danh sách",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=SKfXQHhRLL0"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "danh-sach",
+     "pct": 70
+    },
+    {
+     "id": "giai-thich",
+     "pct": 30
+    }
+   ],
+   "group": "tiem",
+   "services": [
+    "tiem"
+   ],
+   "fmt": "danh-sach"
+  },
+  {
+   "idea": "Tiêm Botox thon gọn hàm: Làm sao để không bị chảy xệ?",
+   "why": "Nhiều người sợ tiêm hàm xong mặt bị hóp hoặc chảy xệ.",
+   "format": "Giải thích",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=SKfXQHhRLL0"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "tiem",
+   "services": [
+    "tiem",
+    "may"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Sẹo rỗ, lỗ chân lông to: Có nên tin vào quảng cáo 'hết sạch'?",
+   "why": "Nhu cầu trị sẹo rất cao nhưng khách hàng thường kỳ vọng sai lệch.",
+   "format": "Đúng hay sai",
+   "topic": "Mụn, sẹo",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=4orsd-s4eUI"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "dung-sai",
+     "pct": 100
+    }
+   ],
+   "group": "mun-seo",
+   "services": [
+    "laser",
+    "peel"
+   ],
+   "fmt": "dung-sai"
+  },
+  {
+   "idea": "Nám da: Tại sao bôi kem mãi không hết?",
+   "why": "Từ khóa 'kem đặc trị nám' tăng 50% trên Google Trends VN, cho thấy nhu cầu tìm kiếm giải pháp tại nhà rất cao nhưng thường thất bại.",
+   "format": "Giải thích",
+   "topic": "Nám, sạm",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=VLuPoOQNApo"
+   ],
+   "source": "Google Trends VN",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "nam-sac-to",
+   "services": [
+    "laser"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Nâng cơ: Máy tại phòng khám hay Botox, cái nào đáng tiền hơn?",
+   "why": "Khách hàng thường phân vân giữa các thủ thuật trẻ hóa. Video gốc so sánh hiệu quả và chi phí (219,291 views).",
+   "format": "So sánh",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=SKfXQHhRLL0"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "so-sanh",
+     "pct": 100
+    }
+   ],
+   "group": "nang-co",
+   "services": [
+    "tiem",
+    "may"
+   ],
+   "fmt": "so-sanh"
+  },
+  {
+   "idea": "Xăm da đầu (SMP) trị hói: Giá cao vì sao?",
+   "why": "Nhiều người thắc mắc về chi phí và hiệu quả của SMP. Câu hỏi thực tế: \"it should cost 300-500 max WTF\" (4 likes).",
+   "format": "Giải thích",
+   "topic": "Rụng tóc",
+   "priority": 2,
+   "links": [
+    "https://www.youtube.com/watch?v=sfZYznyABAA"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "toc",
+   "services": [],
+   "fmt": "giai-thich"
+  }
+ ]
+}

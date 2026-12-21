@@ -1,0 +1,178 @@
+{
+ "date": "2026-12-21",
+ "status": "da-loc",
+ "model": "gemini-3.1-flash-lite",
+ "ideas": [
+  {
+   "idea": "Tóc rụng nhiều: Khi nào là bệnh, khi nào là bình thường?",
+   "why": "Nhiều người lo lắng về việc rụng tóc kéo dài nhưng không biết khi nào cần gặp bác sĩ.",
+   "format": "Giải thích",
+   "topic": "Rụng tóc",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=uLdlmNoFClc"
+   ],
+   "source": "Google Trends VN",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "toc",
+   "services": [],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Tiêm filler có tác hại gì không? Sự thật bác sĩ cần nói",
+   "why": "Tìm kiếm 'tiêm filler có tác hại gì không' tăng vọt +45100% trên Google Trends. Khách hàng đang rất hoang mang về rủi ro thực sự của thủ thuật này.",
+   "format": "Giải thích",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 0,
+   "links": [],
+   "source": "Google Trends VN",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "tiem",
+   "services": [
+    "tiem"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Mụn thịt ở cổ: Có nên tự xử lý tại nhà?",
+   "why": "Từ khóa 'cách trị mụn thịt ở cổ' tăng +13650% trên Google Trends. Người xem đang tìm kiếm giải pháp nhanh chóng nhưng cần cảnh báo về việc tự xử lý sai cách.",
+   "format": "Đúng hay sai",
+   "topic": "Mụn, sẹo",
+   "priority": 1,
+   "links": [],
+   "source": "Google Trends VN",
+   "fmtSug": [
+    {
+     "id": "dung-sai",
+     "pct": 100
+    }
+   ],
+   "group": "mun-seo",
+   "services": [
+    "laser",
+    "peel"
+   ],
+   "fmt": "dung-sai"
+  },
+  {
+   "idea": "Massage nâng cơ mặt: Có thực sự thay thế được máy?",
+   "why": "Chủ đề nâng cơ rất hot trên TikTok với video đạt 856.301 lượt xem.",
+   "format": "So sánh",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 1,
+   "links": [
+    "https://www.tiktok.com/@xinhdepmoingay1210/video/7658162090858843399"
+   ],
+   "source": "TikTok",
+   "fmtSug": [
+    {
+     "id": "so-sanh",
+     "pct": 70
+    },
+    {
+     "id": "giai-thich",
+     "pct": 30
+    }
+   ],
+   "group": "nang-co",
+   "services": [
+    "may"
+   ],
+   "fmt": "so-sanh"
+  },
+  {
+   "idea": "Dầu dưỡng tóc 'thần thánh': Bác sĩ nói gì?",
+   "why": "Video về dầu dưỡng tóc đạt 1.534.992 lượt xem. Người xem liên tục hỏi: 'Tell me please 🙏 is this real?' và 'di yeh child ke liye bhi hai kya ?'. Cần bóc trần sự thật.",
+   "format": "Bóc clip",
+   "topic": "Rụng tóc",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=crOXsdh3AOQ",
+    "https://www.youtube.com/watch?v=N9i4SlSbuTA"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "boc-trend",
+     "pct": 100
+    }
+   ],
+   "group": "toc",
+   "services": [],
+   "fmt": "boc-trend"
+  },
+  {
+   "idea": "Laser trị sẹo rỗ: Có đau như lời đồn?",
+   "why": "Video về laser trị sẹo đạt 430.456 lượt xem. Bình luận tiêu biểu: 'YOU CAN GET RID OF ACNE SCARS?! SIGN ME UP IDC HOW MICH IT HURTS PLEASEE' cho thấy nhu cầu cao nhưng sợ đau.",
+   "format": "Giải thích",
+   "topic": "Mụn, sẹo",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=yLQTY60zxxQ"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "mun-seo",
+   "services": [
+    "laser"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Kem trị nám của Nhật: Tại sao bôi mãi không hết?",
+   "why": "Từ khóa 'kem trị nám của nhật' tăng +60% trên Google Trends. Người xem thường thắc mắc tại sao sản phẩm quảng cáo tốt nhưng dùng mãi không thấy hiệu quả.",
+   "format": "Giải thích",
+   "topic": "Nám, sạm",
+   "priority": 1,
+   "links": [],
+   "source": "Google Trends VN",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "nam-sac-to",
+   "services": [
+    "laser",
+    "peel"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Tiêm Botox gọn hàm: Bao lâu thì vào form?",
+   "why": "Từ khóa 'tiêm botox có hại không' tăng +50% và 'tiêm filler bao lâu thì vào form' tăng +40% trên Google Trends. Khách hàng cần thông tin thực tế về thời gian hiệu quả.",
+   "format": "Giải thích",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 1,
+   "links": [],
+   "source": "Google Trends VN",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "tiem",
+   "services": [
+    "tiem"
+   ],
+   "fmt": "giai-thich"
+  }
+ ]
+}

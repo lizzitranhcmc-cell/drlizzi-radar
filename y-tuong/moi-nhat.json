@@ -1,48 +1,22 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "status": "da-loc",
  "model": "gemini-3.1-flash-lite",
  "ideas": [
   {
-   "idea": "Botox nâng cơ: Tại sao tiêm xong lại đau đầu, nặng trán?",
-   "why": "Nhiều khách hàng lo lắng về tác dụng phụ khi tiêm Botox. Video giải đáp thắc mắc từ bình luận: \"이마 보톡스 맞으면 머리가 무겁고 두통이 있던데 왜 그런가요? 부작용인가요?\" (12 likes).",
-   "format": "Giải thích",
-   "topic": "Trẻ hóa, thủ thuật",
-   "priority": 0,
-   "links": [
-    "https://www.youtube.com/watch?v=SKfXQHhRLL0"
-   ],
-   "source": "YouTube nước ngoài",
-   "fmtSug": [
-    {
-     "id": "giai-thich",
-     "pct": 100
-    }
-   ],
-   "group": "tiem",
-   "services": [
-    "tiem"
-   ],
-   "fmt": "giai-thich"
-  },
-  {
-   "idea": "Dừng Minoxidil: Tóc có rụng sạch như lời đồn?",
-   "why": "Nỗi lo về việc phụ thuộc thuốc là rất lớn. Trích dẫn câu hỏi thực tế: \"I have heard that when you stop on minoxidil, everything goes back to how it was\" (5 likes).",
+   "idea": "Tóc rụng nhiều: Khi nào là bệnh, khi nào là bình thường?",
+   "why": "Nhiều người lo lắng về việc rụng tóc kéo dài nhưng không biết khi nào cần gặp bác sĩ.",
    "format": "Giải thích",
    "topic": "Rụng tóc",
    "priority": 0,
    "links": [
-    "https://www.youtube.com/watch?v=iuKhyh1x2ZE"
+    "https://www.youtube.com/watch?v=uLdlmNoFClc"
    ],
-   "source": "YouTube nước ngoài",
+   "source": "Google Trends VN",
    "fmtSug": [
     {
      "id": "giai-thich",
-     "pct": 80
-    },
-    {
-     "id": "dung-sai",
-     "pct": 20
+     "pct": 100
     }
    ],
    "group": "toc",
@@ -50,87 +24,33 @@
    "fmt": "giai-thich"
   },
   {
-   "idea": "Trị thâm quanh miệng: Tại sao dùng sai cách lại thâm nặng hơn?",
-   "why": "Khách hàng thường tự ý dùng sản phẩm mạnh gây kích ứng.",
+   "idea": "Tiêm filler có tác hại gì không? Sự thật bác sĩ cần nói",
+   "why": "Tìm kiếm 'tiêm filler có tác hại gì không' tăng vọt +45100% trên Google Trends. Khách hàng đang rất hoang mang về rủi ro thực sự của thủ thuật này.",
    "format": "Giải thích",
-   "topic": "Nám, sạm",
-   "priority": 1,
-   "links": [
-    "https://www.youtube.com/watch?v=VLuPoOQNApo"
-   ],
-   "source": "YouTube nước ngoài",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 0,
+   "links": [],
+   "source": "Google Trends VN",
    "fmtSug": [
     {
      "id": "giai-thich",
      "pct": 100
-    }
-   ],
-   "group": "nam-sac-to",
-   "services": [
-    "laser",
-    "peel"
-   ],
-   "fmt": "giai-thich"
-  },
-  {
-   "idea": "Tiêm Botox: Tại sao cần hỏi về 'đơn vị' thay vì 'cc'?",
-   "why": "Sự minh bạch trong thẩm mỹ là ưu tiên của Dr Lizzi. Trích dẫn câu hỏi: \"선생님은 보톡스 유닛으로 판매하시나요? 요새 물톡스 판매하는곳이 너무 많아서 CC로 판매하는 병원은 거르려고요.\" (13 likes).",
-   "format": "Danh sách",
-   "topic": "Trẻ hóa, thủ thuật",
-   "priority": 0,
-   "links": [
-    "https://www.youtube.com/watch?v=SKfXQHhRLL0"
-   ],
-   "source": "YouTube nước ngoài",
-   "fmtSug": [
-    {
-     "id": "danh-sach",
-     "pct": 70
-    },
-    {
-     "id": "giai-thich",
-     "pct": 30
     }
    ],
    "group": "tiem",
    "services": [
     "tiem"
    ],
-   "fmt": "danh-sach"
-  },
-  {
-   "idea": "Tiêm Botox thon gọn hàm: Làm sao để không bị chảy xệ?",
-   "why": "Nhiều người sợ tiêm hàm xong mặt bị hóp hoặc chảy xệ.",
-   "format": "Giải thích",
-   "topic": "Trẻ hóa, thủ thuật",
-   "priority": 1,
-   "links": [
-    "https://www.youtube.com/watch?v=SKfXQHhRLL0"
-   ],
-   "source": "YouTube nước ngoài",
-   "fmtSug": [
-    {
-     "id": "giai-thich",
-     "pct": 100
-    }
-   ],
-   "group": "tiem",
-   "services": [
-    "tiem",
-    "may"
-   ],
    "fmt": "giai-thich"
   },
   {
-   "idea": "Sẹo rỗ, lỗ chân lông to: Có nên tin vào quảng cáo 'hết sạch'?",
-   "why": "Nhu cầu trị sẹo rất cao nhưng khách hàng thường kỳ vọng sai lệch.",
+   "idea": "Mụn thịt ở cổ: Có nên tự xử lý tại nhà?",
+   "why": "Từ khóa 'cách trị mụn thịt ở cổ' tăng +13650% trên Google Trends. Người xem đang tìm kiếm giải pháp nhanh chóng nhưng cần cảnh báo về việc tự xử lý sai cách.",
    "format": "Đúng hay sai",
    "topic": "Mụn, sẹo",
    "priority": 1,
-   "links": [
-    "https://www.youtube.com/watch?v=4orsd-s4eUI"
-   ],
-   "source": "YouTube nước ngoài",
+   "links": [],
+   "source": "Google Trends VN",
    "fmtSug": [
     {
      "id": "dung-sai",
@@ -145,14 +65,81 @@
    "fmt": "dung-sai"
   },
   {
-   "idea": "Nám da: Tại sao bôi kem mãi không hết?",
-   "why": "Từ khóa 'kem đặc trị nám' tăng 50% trên Google Trends VN, cho thấy nhu cầu tìm kiếm giải pháp tại nhà rất cao nhưng thường thất bại.",
-   "format": "Giải thích",
-   "topic": "Nám, sạm",
+   "idea": "Massage nâng cơ mặt: Có thực sự thay thế được máy?",
+   "why": "Chủ đề nâng cơ rất hot trên TikTok với video đạt 856.301 lượt xem.",
+   "format": "So sánh",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 1,
+   "links": [
+    "https://www.tiktok.com/@xinhdepmoingay1210/video/7658162090858843399"
+   ],
+   "source": "TikTok",
+   "fmtSug": [
+    {
+     "id": "so-sanh",
+     "pct": 70
+    },
+    {
+     "id": "giai-thich",
+     "pct": 30
+    }
+   ],
+   "group": "nang-co",
+   "services": [
+    "may"
+   ],
+   "fmt": "so-sanh"
+  },
+  {
+   "idea": "Dầu dưỡng tóc 'thần thánh': Bác sĩ nói gì?",
+   "why": "Video về dầu dưỡng tóc đạt 1.534.992 lượt xem. Người xem liên tục hỏi: 'Tell me please 🙏 is this real?' và 'di yeh child ke liye bhi hai kya ?'. Cần bóc trần sự thật.",
+   "format": "Bóc clip",
+   "topic": "Rụng tóc",
    "priority": 0,
    "links": [
-    "https://www.youtube.com/watch?v=VLuPoOQNApo"
+    "https://www.youtube.com/watch?v=crOXsdh3AOQ",
+    "https://www.youtube.com/watch?v=N9i4SlSbuTA"
    ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "boc-trend",
+     "pct": 100
+    }
+   ],
+   "group": "toc",
+   "services": [],
+   "fmt": "boc-trend"
+  },
+  {
+   "idea": "Laser trị sẹo rỗ: Có đau như lời đồn?",
+   "why": "Video về laser trị sẹo đạt 430.456 lượt xem. Bình luận tiêu biểu: 'YOU CAN GET RID OF ACNE SCARS?! SIGN ME UP IDC HOW MICH IT HURTS PLEASEE' cho thấy nhu cầu cao nhưng sợ đau.",
+   "format": "Giải thích",
+   "topic": "Mụn, sẹo",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=yLQTY60zxxQ"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "mun-seo",
+   "services": [
+    "laser"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Kem trị nám của Nhật: Tại sao bôi mãi không hết?",
+   "why": "Từ khóa 'kem trị nám của nhật' tăng +60% trên Google Trends. Người xem thường thắc mắc tại sao sản phẩm quảng cáo tốt nhưng dùng mãi không thấy hiệu quả.",
+   "format": "Giải thích",
+   "topic": "Nám, sạm",
+   "priority": 1,
+   "links": [],
    "source": "Google Trends VN",
    "fmtSug": [
     {
@@ -162,51 +149,29 @@
    ],
    "group": "nam-sac-to",
    "services": [
-    "laser"
+    "laser",
+    "peel"
    ],
    "fmt": "giai-thich"
   },
   {
-   "idea": "Nâng cơ: Máy tại phòng khám hay Botox, cái nào đáng tiền hơn?",
-   "why": "Khách hàng thường phân vân giữa các thủ thuật trẻ hóa. Video gốc so sánh hiệu quả và chi phí (219,291 views).",
-   "format": "So sánh",
+   "idea": "Tiêm Botox gọn hàm: Bao lâu thì vào form?",
+   "why": "Từ khóa 'tiêm botox có hại không' tăng +50% và 'tiêm filler bao lâu thì vào form' tăng +40% trên Google Trends. Khách hàng cần thông tin thực tế về thời gian hiệu quả.",
+   "format": "Giải thích",
    "topic": "Trẻ hóa, thủ thuật",
    "priority": 1,
-   "links": [
-    "https://www.youtube.com/watch?v=SKfXQHhRLL0"
-   ],
-   "source": "YouTube nước ngoài",
-   "fmtSug": [
-    {
-     "id": "so-sanh",
-     "pct": 100
-    }
-   ],
-   "group": "nang-co",
-   "services": [
-    "tiem",
-    "may"
-   ],
-   "fmt": "so-sanh"
-  },
-  {
-   "idea": "Xăm da đầu (SMP) trị hói: Giá cao vì sao?",
-   "why": "Nhiều người thắc mắc về chi phí và hiệu quả của SMP. Câu hỏi thực tế: \"it should cost 300-500 max WTF\" (4 likes).",
-   "format": "Giải thích",
-   "topic": "Rụng tóc",
-   "priority": 2,
-   "links": [
-    "https://www.youtube.com/watch?v=sfZYznyABAA"
-   ],
-   "source": "YouTube nước ngoài",
+   "links": [],
+   "source": "Google Trends VN",
    "fmtSug": [
     {
      "id": "giai-thich",
      "pct": 100
     }
    ],
-   "group": "toc",
-   "services": [],
+   "group": "tiem",
+   "services": [
+    "tiem"
+   ],
    "fmt": "giai-thich"
   }
  ]

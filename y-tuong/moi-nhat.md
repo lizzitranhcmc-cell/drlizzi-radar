@@ -1,46 +1,41 @@
-# Ý tưởng radar ngày 2026-12-20
+# Ý tưởng radar ngày 2026-12-21
 
-## 1. Botox nâng cơ: Tại sao tiêm xong lại đau đầu, nặng trán?
+## 1. Tóc rụng nhiều: Khi nào là bệnh, khi nào là bình thường?
+- **Ưu tiên:** Cao · **Chủ đề:** Rụng tóc · **Format:** Giải thích 100% · **Nhóm:** Tóc & da đầu
+- **Vì sao:** Nhiều người lo lắng về việc rụng tóc kéo dài nhưng không biết khi nào cần gặp bác sĩ.
+- **Nguồn:** Google Trends VN · [link 1](https://www.youtube.com/watch?v=uLdlmNoFClc)
+
+## 2. Tiêm filler có tác hại gì không? Sự thật bác sĩ cần nói
 - **Ưu tiên:** Cao · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Giải thích 100% · **Nhóm:** Tiêm botox & filler · **Dịch vụ:** Tiêm
-- **Vì sao:** Nhiều khách hàng lo lắng về tác dụng phụ khi tiêm Botox. Video giải đáp thắc mắc từ bình luận: "이마 보톡스 맞으면 머리가 무겁고 두통이 있던데 왜 그런가요? 부작용인가요?" (12 likes).
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=SKfXQHhRLL0)
+- **Vì sao:** Tìm kiếm 'tiêm filler có tác hại gì không' tăng vọt +45100% trên Google Trends. Khách hàng đang rất hoang mang về rủi ro thực sự của thủ thuật này.
+- **Nguồn:** Google Trends VN
 
-## 2. Dừng Minoxidil: Tóc có rụng sạch như lời đồn?
-- **Ưu tiên:** Cao · **Chủ đề:** Rụng tóc · **Format:** Giải thích 80% / Đúng hay sai 20% · **Nhóm:** Tóc & da đầu
-- **Vì sao:** Nỗi lo về việc phụ thuộc thuốc là rất lớn. Trích dẫn câu hỏi thực tế: "I have heard that when you stop on minoxidil, everything goes back to how it was" (5 likes).
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=iuKhyh1x2ZE)
+## 3. Dầu dưỡng tóc 'thần thánh': Bác sĩ nói gì?
+- **Ưu tiên:** Cao · **Chủ đề:** Rụng tóc · **Format:** Bóc clip 100% · **Nhóm:** Tóc & da đầu
+- **Vì sao:** Video về dầu dưỡng tóc đạt 1.534.992 lượt xem. Người xem liên tục hỏi: 'Tell me please 🙏 is this real?' và 'di yeh child ke liye bhi hai kya ?'. Cần bóc trần sự thật.
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=crOXsdh3AOQ) · [link 2](https://www.youtube.com/watch?v=N9i4SlSbuTA)
 
-## 3. Tiêm Botox: Tại sao cần hỏi về 'đơn vị' thay vì 'cc'?
-- **Ưu tiên:** Cao · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Danh sách 70% / Giải thích 30% · **Nhóm:** Tiêm botox & filler · **Dịch vụ:** Tiêm
-- **Vì sao:** Sự minh bạch trong thẩm mỹ là ưu tiên của Dr Lizzi. Trích dẫn câu hỏi: "선생님은 보톡스 유닛으로 판매하시나요? 요새 물톡스 판매하는곳이 너무 많아서 CC로 판매하는 병원은 거르려고요." (13 likes).
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=SKfXQHhRLL0)
-
-## 4. Nám da: Tại sao bôi kem mãi không hết?
-- **Ưu tiên:** Cao · **Chủ đề:** Nám, sạm · **Format:** Giải thích 100% · **Nhóm:** Nám & sắc tố · **Dịch vụ:** Laser
-- **Vì sao:** Từ khóa 'kem đặc trị nám' tăng 50% trên Google Trends VN, cho thấy nhu cầu tìm kiếm giải pháp tại nhà rất cao nhưng thường thất bại.
-- **Nguồn:** Google Trends VN · [link 1](https://www.youtube.com/watch?v=VLuPoOQNApo)
-
-## 5. Trị thâm quanh miệng: Tại sao dùng sai cách lại thâm nặng hơn?
-- **Ưu tiên:** Vừa · **Chủ đề:** Nám, sạm · **Format:** Giải thích 100% · **Nhóm:** Nám & sắc tố · **Dịch vụ:** Laser, Peel
-- **Vì sao:** Khách hàng thường tự ý dùng sản phẩm mạnh gây kích ứng.
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=VLuPoOQNApo)
-
-## 6. Tiêm Botox thon gọn hàm: Làm sao để không bị chảy xệ?
-- **Ưu tiên:** Vừa · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Giải thích 100% · **Nhóm:** Tiêm botox & filler · **Dịch vụ:** Tiêm, Máy nâng cơ
-- **Vì sao:** Nhiều người sợ tiêm hàm xong mặt bị hóp hoặc chảy xệ.
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=SKfXQHhRLL0)
-
-## 7. Sẹo rỗ, lỗ chân lông to: Có nên tin vào quảng cáo 'hết sạch'?
+## 4. Mụn thịt ở cổ: Có nên tự xử lý tại nhà?
 - **Ưu tiên:** Vừa · **Chủ đề:** Mụn, sẹo · **Format:** Đúng hay sai 100% · **Nhóm:** Mụn & sẹo · **Dịch vụ:** Laser, Peel
-- **Vì sao:** Nhu cầu trị sẹo rất cao nhưng khách hàng thường kỳ vọng sai lệch.
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=4orsd-s4eUI)
+- **Vì sao:** Từ khóa 'cách trị mụn thịt ở cổ' tăng +13650% trên Google Trends. Người xem đang tìm kiếm giải pháp nhanh chóng nhưng cần cảnh báo về việc tự xử lý sai cách.
+- **Nguồn:** Google Trends VN
 
-## 8. Nâng cơ: Máy tại phòng khám hay Botox, cái nào đáng tiền hơn?
-- **Ưu tiên:** Vừa · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** So sánh 100% · **Nhóm:** Nâng cơ & lão hóa · **Dịch vụ:** Tiêm, Máy nâng cơ
-- **Vì sao:** Khách hàng thường phân vân giữa các thủ thuật trẻ hóa. Video gốc so sánh hiệu quả và chi phí (219,291 views).
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=SKfXQHhRLL0)
+## 5. Massage nâng cơ mặt: Có thực sự thay thế được máy?
+- **Ưu tiên:** Vừa · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** So sánh 70% / Giải thích 30% · **Nhóm:** Nâng cơ & lão hóa · **Dịch vụ:** Máy nâng cơ
+- **Vì sao:** Chủ đề nâng cơ rất hot trên TikTok với video đạt 856.301 lượt xem.
+- **Nguồn:** TikTok · [link 1](https://www.tiktok.com/@xinhdepmoingay1210/video/7658162090858843399)
 
-## 9. Xăm da đầu (SMP) trị hói: Giá cao vì sao?
-- **Ưu tiên:** Thấp · **Chủ đề:** Rụng tóc · **Format:** Giải thích 100% · **Nhóm:** Tóc & da đầu
-- **Vì sao:** Nhiều người thắc mắc về chi phí và hiệu quả của SMP. Câu hỏi thực tế: "it should cost 300-500 max WTF" (4 likes).
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=sfZYznyABAA)
+## 6. Laser trị sẹo rỗ: Có đau như lời đồn?
+- **Ưu tiên:** Vừa · **Chủ đề:** Mụn, sẹo · **Format:** Giải thích 100% · **Nhóm:** Mụn & sẹo · **Dịch vụ:** Laser
+- **Vì sao:** Video về laser trị sẹo đạt 430.456 lượt xem. Bình luận tiêu biểu: 'YOU CAN GET RID OF ACNE SCARS?! SIGN ME UP IDC HOW MICH IT HURTS PLEASEE' cho thấy nhu cầu cao nhưng sợ đau.
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=yLQTY60zxxQ)
+
+## 7. Kem trị nám của Nhật: Tại sao bôi mãi không hết?
+- **Ưu tiên:** Vừa · **Chủ đề:** Nám, sạm · **Format:** Giải thích 100% · **Nhóm:** Nám & sắc tố · **Dịch vụ:** Laser, Peel
+- **Vì sao:** Từ khóa 'kem trị nám của nhật' tăng +60% trên Google Trends. Người xem thường thắc mắc tại sao sản phẩm quảng cáo tốt nhưng dùng mãi không thấy hiệu quả.
+- **Nguồn:** Google Trends VN
+
+## 8. Tiêm Botox gọn hàm: Bao lâu thì vào form?
+- **Ưu tiên:** Vừa · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Giải thích 100% · **Nhóm:** Tiêm botox & filler · **Dịch vụ:** Tiêm
+- **Vì sao:** Từ khóa 'tiêm botox có hại không' tăng +50% và 'tiêm filler bao lâu thì vào form' tăng +40% trên Google Trends. Khách hàng cần thông tin thực tế về thời gian hiệu quả.
+- **Nguồn:** Google Trends VN

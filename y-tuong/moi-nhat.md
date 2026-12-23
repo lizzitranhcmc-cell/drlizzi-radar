@@ -1,51 +1,51 @@
-# Ý tưởng radar ngày 2026-12-22
+# Ý tưởng radar ngày 2026-12-23
 
-## 1. Minoxidil: Tại sao dùng đúng mà tóc vẫn không mọc?
-- **Ưu tiên:** Cao · **Chủ đề:** Rụng tóc · **Format:** Giải thích 100% · **Nhóm:** Tóc & da đầu
-- **Vì sao:** Từ khóa 'xịt mọc tóc minoxidil' tăng +40% trên Google Trends. Nhiều người dùng hỏi 'How to use' và 'Kya sach mein yeh 1 week se kam karta hai ?' (Liệu nó có thực sự hiệu quả trong 1 tuần không?) cho thấy sự thiếu kiên nhẫn và hiểu sai về thời gian tác dụng.
-- **Nguồn:** Google Trends VN, YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=FV62KiXQRtc)
+## 1. Lược điện trị hói: Bác sĩ da liễu nói gì?
+- **Ưu tiên:** Cao · **Chủ đề:** Rụng tóc · **Format:**  · **Nhóm:** Tóc & da đầu · **Dịch vụ:** Laser
+- **Vì sao:** Chủ đề đang hot với 52,108 lượt xem/ngày. Người xem đang rất quan tâm và hỏi 'Where to buy?' và 'How to get that comb?'.
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=XnACgIHgA-Q)
 
-## 2. Nặn mụn: Tại sao bác sĩ không lấy hết mủ trong một lần?
-- **Ưu tiên:** Cao · **Chủ đề:** Mụn, sẹo · **Format:** Giải thích 100% · **Nhóm:** Mụn & sẹo · **Dịch vụ:** Peel
-- **Vì sao:** Nhiều bình luận như 'Just pop it it do not show it' (Chỉ nặn đi đừng chiếu) hoặc 'Why only showing?' (Sao chỉ quay thôi?) cho thấy khách hàng chưa hiểu về quy trình an toàn y khoa. Video cần giải thích việc nặn mụn không phải là 'lấy sạch' mà là xử lý viêm.
-- **Nguồn:** YouTube VN · [link 1](https://www.youtube.com/watch?v=EZA0uAgzDRQ) · [link 2](https://www.youtube.com/watch?v=RR2447PkKVU)
-
-## 3. 40 tuổi mới dùng kem chống nắng: Có còn kịp trị nám?
-- **Ưu tiên:** Cao · **Chủ đề:** Nám, sạm · **Format:** Giải thích 100% · **Nhóm:** Nám & sắc tố · **Dịch vụ:** Laser
-- **Vì sao:** Từ khóa 'viên uống trị nám' tăng +40%... giờ 40 tuổi tôi bị nám). Đây là nỗi đau thực tế của nhóm khách hàng 40+.
-- **Nguồn:** Google Trends VN, YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=zn1dxjs0C44)
-
-## 4. Tiêm tan filler: Khi nào cần làm và rủi ro là gì?
+## 2. Tiêm Botox có nguy hiểm không? Sự thật cần biết
 - **Ưu tiên:** Cao · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Giải thích 100% · **Nhóm:** Tiêm botox & filler · **Dịch vụ:** Tiêm
-- **Vì sao:** Google Trends VN ghi nhận từ khóa 'tiêm tan filler giá bao nhiêu' tăng +350%. Đây là nhu cầu cấp thiết của những người đã tiêm filler nhưng gặp biến chứng hoặc không hài lòng với kết quả.
+- **Vì sao:** Từ khóa tìm kiếm tăng vọt +46,850% tại Việt Nam. Khách hàng đang rất lo lắng về độ an toàn của thủ thuật này.
+- **Nguồn:** Google Trends VN · [link 1](https://www.youtube.com/watch?v=xLWfDaMubr8)
+
+## 3. Dùng Minoxidil bị ngứa, bong vảy: Làm sao khắc phục?
+- **Ưu tiên:** Cao · **Chủ đề:** Rụng tóc · **Format:** Giải thích 100% · **Nhóm:** Tóc & da đầu
+- **Vì sao:** Video có 1,503 lượt xem/ngày.
+- **Nguồn:** Bình luận · [link 1](https://www.youtube.com/watch?v=eq1qfxV6CMo)
+
+## 4. Tiêm filler có tác hại gì không? 3 điều cần biết
+- **Ưu tiên:** Cao · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Danh sách 100% · **Nhóm:** Tiêm botox & filler · **Dịch vụ:** Tiêm
+- **Vì sao:** Từ khóa tìm kiếm tăng +28,050%. Khách hàng cần thông tin trung thực về rủi ro trước khi thực hiện.
 - **Nguồn:** Google Trends VN
 
-## 5. BPO, Klenzit C trị mụn: Dùng sao để không 'toang' da?
+## 5. Mụn hết nhưng thâm đỏ còn mãi: Sẹo hay thâm?
+- **Ưu tiên:** Vừa · **Chủ đề:** Mụn, sẹo · **Format:** Giải thích 100% · **Nhóm:** Mụn & sẹo · **Dịch vụ:** Laser, Peel
+- **Vì sao:** Người xem rất bối rối, có câu hỏi thật: '흉터 아니고 자국인거 같은데.. 이런거 어떻게 없애나요?' (Không phải sẹo mà là vết đỏ, làm sao để hết?).
+- **Nguồn:** Bình luận · [link 1](https://www.youtube.com/watch?v=dJlsN29h3mY)
+
+## 6. Bột thảo dược trị nám: Bác sĩ da liễu khuyên gì?
+- **Ưu tiên:** Vừa · **Chủ đề:** Nám, sạm · **Format:** Đúng hay sai 100% · **Nhóm:** Nám & sắc tố
+- **Vì sao:** Video này đạt 351,516 lượt xem/ngày. Người xem đặt câu hỏi trực tiếp: 'Daily use panalama doctor?' (Có dùng hàng ngày được không bác sĩ?).
+- **Nguồn:** Bình luận · [link 1](https://www.youtube.com/watch?v=KKIq2hswqM0)
+
+## 7. Trộn dầu vào kem dưỡng: Da trẻ ra hay bít tắc?
+- **Ưu tiên:** Vừa · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Đúng hay sai 30% · **Nhóm:** Chăm da & khác
+- **Vì sao:** Video đạt 75,306 lượt xem/ngày. Người dùng đang hỏi: 'Can we mix two of the mentioned oils together for use every night?'
+- **Nguồn:** Bình luận · [link 1](https://www.youtube.com/watch?v=lnhVkhL5lqE)
+
+## 8. Mụn bọc hay áp xe? Khi nào cần gặp bác sĩ?
 - **Ưu tiên:** Vừa · **Chủ đề:** Mụn, sẹo · **Format:** Giải thích 100% · **Nhóm:** Mụn & sẹo
-- **Vì sao:** Người xem đang tìm kiếm cách dùng các hoạt chất này nhưng thường gặp tình trạng kích ứng do không biết phác đồ chuẩn.
-- **Nguồn:** Google Trends VN
+- **Vì sao:** Video có 4,563 lượt xem/ngày. Người xem hỏi: 'So when do you know is not a pimple like a whit head? And it's a abcecess?'
+- **Nguồn:** Bình luận · [link 1](https://www.youtube.com/watch?v=rqy54Fe87v0)
 
-## 6. Rụng tóc: Chi phí điều trị phụ thuộc vào yếu tố nào?
+## 9. Căng chỉ nâng cơ: Có đáng sợ như lời đồn?
+- **Ưu tiên:** Vừa · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Hậu trường 100% · **Nhóm:** Nâng cơ & lão hóa · **Dịch vụ:** Căng chỉ
+- **Vì sao:** Video về căng chỉ đạt 82,095 lượt xem/ngày. Khách hàng thường sợ đau và biến chứng, cần thấy thực tế tại phòng khám.
+- **Nguồn:** YouTube VN · [link 1](https://www.youtube.com/watch?v=_Q5VDLVMnYM)
+
+## 10. Rụng tóc từng mảng: Dấu hiệu bệnh lý hay stress?
 - **Ưu tiên:** Vừa · **Chủ đề:** Rụng tóc · **Format:** Giải thích 100% · **Nhóm:** Tóc & da đầu
-- **Vì sao:** Người xem liên tục hỏi về giá cả, ví dụ: 'Alopecia areata treatment ethra cost aakum??' (Điều trị rụng tóc tốn bao nhiêu?). Cần minh bạch về việc chi phí phụ thuộc vào tình trạng và phác đồ cá nhân hóa.
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=N4nbcOpRWfc)
-
-## 7. Massage mặt nâng cơ: Có thay thế được máy nâng cơ?
-- **Ưu tiên:** Vừa · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** So sánh 100% · **Nhóm:** Nâng cơ & lão hóa · **Dịch vụ:** Máy nâng cơ
-- **Vì sao:** Video về 'Face Yoga' đạt 387.487 view, cho thấy nhu cầu nâng cơ tại nhà rất lớn. Cần so sánh giữa phương pháp vật lý này và các thủ thuật chuyên sâu tại phòng khám để khách hàng có kỳ vọng đúng.
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=i9R-BGw7aOY)
-
-## 8. Mụn đầu đen: Nặn hay dùng BHA/Retinol?
-- **Ưu tiên:** Vừa · **Chủ đề:** Mụn, sẹo · **Format:** Giải thích 100% · **Nhóm:** Mụn & sẹo · **Dịch vụ:** Peel
-- **Vì sao:** Người dùng hỏi: 'Do you have some tips for blackheads?' (Bạn có mẹo nào cho mụn đầu đen không?). Đây là vấn đề phổ biến, cần hướng dẫn cách xử lý khoa học thay vì nặn vô tội vạ.
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=URVzJSNN9KU)
-
-## 9. Influencer quảng cáo mỹ phẩm: Làm sao để không 'tiền mất tật mang'?
-- **Ưu tiên:** Vừa · **Chủ đề:** Khác trong da liễu · **Format:** Giải thích 100% · **Nhóm:** Chăm da & khác
-- **Vì sao:** Câu hỏi 'Don't you folks get paid by YouTube? Do you really have to hawk products too?' (Các bạn có được trả tiền không? Có nhất thiết phải bán hàng không?) cho thấy sự hoài nghi của khách hàng về các lời khuyên trên mạng.
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=XHUGe0byRc0)
-
-## 10. Tại sao bác sĩ da liễu ít trả lời bình luận?
-- **Ưu tiên:** Thấp · **Chủ đề:** Khác trong da liễu · **Format:** Giải thích 100% · **Nhóm:** Chăm da & khác
-- **Vì sao:** Một người dùng phàn nàn: 'I don't understand why you don't reply to your viewers' comments' (Tôi không hiểu sao bạn không trả lời bình luận). Đây là cơ hội để bác sĩ Lizzi xây dựng sự tin tưởng và giải thích về khối lượng công việc chuyên môn.
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=URVzJSNN9KU)
+- **Vì sao:** Chủ đề rụng tóc đạt 52,108 lượt xem/ngày. Người xem chia sẻ: 'women shedding clumps of hair in the shower is far too common'.
+- **Nguồn:** Bình luận · [link 1](https://www.youtube.com/watch?v=XnACgIHgA-Q)

@@ -1,0 +1,116 @@
+{
+ "date": "2026-12-24",
+ "status": "da-loc",
+ "model": "gemini-3.1-flash-lite",
+ "ideas": [
+  {
+   "idea": "Tiêm Botox thon gọn hàm: Có nguy hiểm như lời đồn?",
+   "why": "Từ khóa 'tiêm botox có nguy hiểm không' tăng 90% trên Google Trends. Nhiều khách hàng lo lắng về biến chứng khi tiêm vùng cơ cắn.",
+   "format": "Giải thích",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=6r3SSV3f8-A"
+   ],
+   "source": "Google Trends VN",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "tiem",
+   "services": [
+    "tiem"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Tại sao bác sĩ không nặn sạch mủ trong một lần?",
+   "why": "Bình luận 'It would have been nice if you actually emptied more of them...' (2 likes) cho thấy hiểu lầm phổ biến về quy trình lấy nhân mụn an toàn.",
+   "format": "Giải thích",
+   "topic": "Mụn, sẹo",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=x-d3_Td8i4c"
+   ],
+   "source": "YouTube VN",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "mun-seo",
+   "services": [
+    "peel"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Rụng tóc sau sinh: Tại sao nội tiết tố là 'thủ phạm'?",
+   "why": "",
+   "format": "Giải thích",
+   "topic": "Rụng tóc",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=nkjIUOD_FrA"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "toc",
+   "services": [],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Lỗ chân lông to: Tại sao skincare mãi không thấy nhỏ đi?",
+   "why": "Bình luận 'Tôi dùng thử không hiểu sao không thấy lỗ chân lông nhỏ đi...' cho thấy sự thất vọng khi dùng mỹ phẩm sai cách để trị lỗ chân lông.",
+   "format": "Giải thích",
+   "topic": "Khác trong da liễu",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=pHfSC75VAHk"
+   ],
+   "source": "YouTube VN",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "cham-da",
+   "services": [
+    "laser",
+    "peel"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Tiêm Botox: Tại sao phải hỏi về 'đơn vị' thay vì 'cc'?",
+   "why": "Đây là kiến thức quan trọng để khách hàng tránh bị tiêm quá liều hoặc thiếu liều, giúp định vị bác sĩ chuyên môn cao thay vì chỉ chạy theo giá rẻ.",
+   "format": "Giải thích",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=6r3SSV3f8-A"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "tiem",
+   "services": [
+    "tiem"
+   ],
+   "fmt": "giai-thich"
+  }
+ ]
+}

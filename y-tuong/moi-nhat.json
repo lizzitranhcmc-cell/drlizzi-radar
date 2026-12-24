@@ -1,32 +1,16 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "status": "da-loc",
  "model": "gemini-3.1-flash-lite",
  "ideas": [
   {
-   "idea": "Lược điện trị hói: Bác sĩ da liễu nói gì?",
-   "why": "Chủ đề đang hot với 52,108 lượt xem/ngày. Người xem đang rất quan tâm và hỏi 'Where to buy?' và 'How to get that comb?'.",
-   "format": "",
-   "topic": "Rụng tóc",
-   "priority": 0,
-   "links": [
-    "https://www.youtube.com/watch?v=XnACgIHgA-Q"
-   ],
-   "source": "YouTube nước ngoài",
-   "group": "toc",
-   "services": [
-    "laser"
-   ],
-   "fmt": ""
-  },
-  {
-   "idea": "Tiêm Botox có nguy hiểm không? Sự thật cần biết",
-   "why": "Từ khóa tìm kiếm tăng vọt +46,850% tại Việt Nam. Khách hàng đang rất lo lắng về độ an toàn của thủ thuật này.",
+   "idea": "Tiêm Botox thon gọn hàm: Có nguy hiểm như lời đồn?",
+   "why": "Từ khóa 'tiêm botox có nguy hiểm không' tăng 90% trên Google Trends. Nhiều khách hàng lo lắng về biến chứng khi tiêm vùng cơ cắn.",
    "format": "Giải thích",
    "topic": "Trẻ hóa, thủ thuật",
    "priority": 0,
    "links": [
-    "https://www.youtube.com/watch?v=xLWfDaMubr8"
+    "https://www.youtube.com/watch?v=6r3SSV3f8-A"
    ],
    "source": "Google Trends VN",
    "fmtSug": [
@@ -42,15 +26,15 @@
    "fmt": "giai-thich"
   },
   {
-   "idea": "Mụn hết nhưng thâm đỏ còn mãi: Sẹo hay thâm?",
-   "why": "Người xem rất bối rối, có câu hỏi thật: '흉터 아니고 자국인거 같은데.. 이런거 어떻게 없애나요?' (Không phải sẹo mà là vết đỏ, làm sao để hết?).",
+   "idea": "Tại sao bác sĩ không nặn sạch mủ trong một lần?",
+   "why": "Bình luận 'It would have been nice if you actually emptied more of them...' (2 likes) cho thấy hiểu lầm phổ biến về quy trình lấy nhân mụn an toàn.",
    "format": "Giải thích",
    "topic": "Mụn, sẹo",
    "priority": 1,
    "links": [
-    "https://www.youtube.com/watch?v=dJlsN29h3mY"
+    "https://www.youtube.com/watch?v=x-d3_Td8i4c"
    ],
-   "source": "Bình luận",
+   "source": "YouTube VN",
    "fmtSug": [
     {
      "id": "giai-thich",
@@ -58,6 +42,48 @@
     }
    ],
    "group": "mun-seo",
+   "services": [
+    "peel"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Rụng tóc sau sinh: Tại sao nội tiết tố là 'thủ phạm'?",
+   "why": "",
+   "format": "Giải thích",
+   "topic": "Rụng tóc",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=nkjIUOD_FrA"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "toc",
+   "services": [],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Lỗ chân lông to: Tại sao skincare mãi không thấy nhỏ đi?",
+   "why": "Bình luận 'Tôi dùng thử không hiểu sao không thấy lỗ chân lông nhỏ đi...' cho thấy sự thất vọng khi dùng mỹ phẩm sai cách để trị lỗ chân lông.",
+   "format": "Giải thích",
+   "topic": "Khác trong da liễu",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=pHfSC75VAHk"
+   ],
+   "source": "YouTube VN",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "cham-da",
    "services": [
     "laser",
     "peel"
@@ -65,56 +91,18 @@
    "fmt": "giai-thich"
   },
   {
-   "idea": "Bột thảo dược trị nám: Bác sĩ da liễu khuyên gì?",
-   "why": "Video này đạt 351,516 lượt xem/ngày. Người xem đặt câu hỏi trực tiếp: 'Daily use panalama doctor?' (Có dùng hàng ngày được không bác sĩ?).",
-   "format": "Đúng hay sai",
-   "topic": "Nám, sạm",
+   "idea": "Tiêm Botox: Tại sao phải hỏi về 'đơn vị' thay vì 'cc'?",
+   "why": "Đây là kiến thức quan trọng để khách hàng tránh bị tiêm quá liều hoặc thiếu liều, giúp định vị bác sĩ chuyên môn cao thay vì chỉ chạy theo giá rẻ.",
+   "format": "Giải thích",
+   "topic": "Trẻ hóa, thủ thuật",
    "priority": 1,
    "links": [
-    "https://www.youtube.com/watch?v=KKIq2hswqM0"
+    "https://www.youtube.com/watch?v=6r3SSV3f8-A"
    ],
-   "source": "Bình luận",
-   "fmtSug": [
-    {
-     "id": "dung-sai",
-     "pct": 100
-    }
-   ],
-   "group": "nam-sac-to",
-   "services": [],
-   "fmt": "dung-sai"
-  },
-  {
-   "idea": "Dùng Minoxidil bị ngứa, bong vảy: Làm sao khắc phục?",
-   "why": "Video có 1,503 lượt xem/ngày.",
-   "format": "Giải thích",
-   "topic": "Rụng tóc",
-   "priority": 0,
-   "links": [
-    "https://www.youtube.com/watch?v=eq1qfxV6CMo"
-   ],
-   "source": "Bình luận",
+   "source": "YouTube nước ngoài",
    "fmtSug": [
     {
      "id": "giai-thich",
-     "pct": 100
-    }
-   ],
-   "group": "toc",
-   "services": [],
-   "fmt": "giai-thich"
-  },
-  {
-   "idea": "Tiêm filler có tác hại gì không? 3 điều cần biết",
-   "why": "Từ khóa tìm kiếm tăng +28,050%. Khách hàng cần thông tin trung thực về rủi ro trước khi thực hiện.",
-   "format": "Danh sách",
-   "topic": "Trẻ hóa, thủ thuật",
-   "priority": 0,
-   "links": [],
-   "source": "Google Trends VN",
-   "fmtSug": [
-    {
-     "id": "danh-sach",
      "pct": 100
     }
    ],
@@ -122,88 +110,6 @@
    "services": [
     "tiem"
    ],
-   "fmt": "danh-sach"
-  },
-  {
-   "idea": "Trộn dầu vào kem dưỡng: Da trẻ ra hay bít tắc?",
-   "why": "Video đạt 75,306 lượt xem/ngày. Người dùng đang hỏi: 'Can we mix two of the mentioned oils together for use every night?'",
-   "format": "Đúng hay sai",
-   "topic": "Trẻ hóa, thủ thuật",
-   "priority": 1,
-   "links": [
-    "https://www.youtube.com/watch?v=lnhVkhL5lqE"
-   ],
-   "source": "Bình luận",
-   "fmtSug": [
-    {
-     "id": "dung-sai",
-     "pct": 30
-    }
-   ],
-   "group": "cham-da",
-   "services": [],
-   "fmt": ""
-  },
-  {
-   "idea": "Mụn bọc hay áp xe? Khi nào cần gặp bác sĩ?",
-   "why": "Video có 4,563 lượt xem/ngày. Người xem hỏi: 'So when do you know is not a pimple like a whit head? And it's a abcecess?'",
-   "format": "Giải thích",
-   "topic": "Mụn, sẹo",
-   "priority": 1,
-   "links": [
-    "https://www.youtube.com/watch?v=rqy54Fe87v0"
-   ],
-   "source": "Bình luận",
-   "fmtSug": [
-    {
-     "id": "giai-thich",
-     "pct": 100
-    }
-   ],
-   "group": "mun-seo",
-   "services": [],
-   "fmt": "giai-thich"
-  },
-  {
-   "idea": "Căng chỉ nâng cơ: Có đáng sợ như lời đồn?",
-   "why": "Video về căng chỉ đạt 82,095 lượt xem/ngày. Khách hàng thường sợ đau và biến chứng, cần thấy thực tế tại phòng khám.",
-   "format": "Hậu trường",
-   "topic": "Trẻ hóa, thủ thuật",
-   "priority": 1,
-   "links": [
-    "https://www.youtube.com/watch?v=_Q5VDLVMnYM"
-   ],
-   "source": "YouTube VN",
-   "fmtSug": [
-    {
-     "id": "hau-truong",
-     "pct": 100
-    }
-   ],
-   "group": "nang-co",
-   "services": [
-    "chi"
-   ],
-   "fmt": "hau-truong"
-  },
-  {
-   "idea": "Rụng tóc từng mảng: Dấu hiệu bệnh lý hay stress?",
-   "why": "Chủ đề rụng tóc đạt 52,108 lượt xem/ngày. Người xem chia sẻ: 'women shedding clumps of hair in the shower is far too common'.",
-   "format": "Giải thích",
-   "topic": "Rụng tóc",
-   "priority": 1,
-   "links": [
-    "https://www.youtube.com/watch?v=XnACgIHgA-Q"
-   ],
-   "source": "Bình luận",
-   "fmtSug": [
-    {
-     "id": "giai-thich",
-     "pct": 100
-    }
-   ],
-   "group": "toc",
-   "services": [],
    "fmt": "giai-thich"
   }
  ]

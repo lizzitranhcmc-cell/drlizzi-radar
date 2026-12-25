@@ -1,17 +1,166 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "status": "da-loc",
  "model": "gemini-3.1-flash-lite",
  "ideas": [
   {
-   "idea": "Tiêm Botox thon gọn hàm: Có nguy hiểm như lời đồn?",
-   "why": "Từ khóa 'tiêm botox có nguy hiểm không' tăng 90% trên Google Trends. Nhiều khách hàng lo lắng về biến chứng khi tiêm vùng cơ cắn.",
+   "idea": "Dùng Minoxidil 4 tháng vẫn rụng tóc: Có phải thuốc không hiệu quả?",
+   "why": "Nhiều người lo lắng khi thấy rụng tóc tăng lên sau khi dùng thuốc. Câu hỏi thật: \"4 months ah use panre bro...but inum shedding aguthu bro\" (10 lượt trả lời) cho thấy đây là nỗi lo lớn.",
+   "format": "Giải thích",
+   "topic": "Rụng tóc",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=Gz3Z82T7Zh4"
+   ],
+   "source": "YouTube VN",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "toc",
+   "services": [
+    "tiem"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Tiêm Botox gọn hàm và nỗi lo chảy xệ: Sự thật là gì?",
+   "why": "Người xem băn khoăn về tác dụng phụ khi tiêm Botox lâu dài.",
    "format": "Giải thích",
    "topic": "Trẻ hóa, thủ thuật",
    "priority": 0,
    "links": [
-    "https://www.youtube.com/watch?v=6r3SSV3f8-A"
+    "https://www.youtube.com/watch?v=QgkkyT-4eN8"
    ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "tiem",
+   "services": [
+    "tiem"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Bóc trần clip 'Lược điện trị hói': Có thần thánh như lời đồn?",
+   "why": "Clip này đang gây tranh cãi với 133,680 view/ngày. Bác sĩ cần lên tiếng về tính khoa học thay vì tin vào quảng cáo thổi phồng.",
+   "format": "Bóc clip",
+   "topic": "Rụng tóc",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=WRQYrg4zuJs"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "boc-trend",
+     "pct": 100
+    }
+   ],
+   "group": "toc",
+   "services": [],
+   "fmt": "boc-trend"
+  },
+  {
+   "idea": "Bóc trần kem '7 trong 1': Trị nám, mụn, sẹo cùng lúc?",
+   "why": "Sản phẩm đa năng thường là quảng cáo sai sự thật. Video gốc đạt 91,491 view/ngày. Cần cảnh báo người dùng về việc dùng sai cách.",
+   "format": "Bóc clip",
+   "topic": "Mụn, sẹo",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=wmiXa81xNhI"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "boc-trend",
+     "pct": 100
+    }
+   ],
+   "group": "mun-seo",
+   "services": [
+    "peel"
+   ],
+   "fmt": "boc-trend"
+  },
+  {
+   "idea": "Làm máy nâng cơ bao lâu một lần là chuẩn?",
+   "why": "Khách hàng rất bối rối về tần suất. Câu hỏi thật: \"의원에서는 2달이나 3달 간격으로 하라는데 뭐가 맞나요?\" (4 lượt trả lời) từ video 74,105 view.",
+   "format": "Giải thích",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=QgkkyT-4eN8"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "nang-co",
+   "services": [
+    "may"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Nám da: Tại sao dùng kem trị nám mãi không hết?",
+   "why": "Từ khóa 'kem trị nám dongsung' tăng 80% trên Google Trends, cho thấy nhu cầu tự điều trị tại nhà rất cao nhưng thiếu hiệu quả.",
+   "format": "Danh sách",
+   "topic": "Nám, sạm",
+   "priority": 1,
+   "links": [],
+   "source": "Google Trends VN",
+   "fmtSug": [
+    {
+     "id": "danh-sach",
+     "pct": 100
+    }
+   ],
+   "group": "nam-sac-to",
+   "services": [
+    "laser",
+    "peel"
+   ],
+   "fmt": "danh-sach"
+  },
+  {
+   "idea": "Thâm đỏ hay sẹo rỗ? Cách nhận biết để trị đúng",
+   "why": "Video về chủ đề này đạt 51,903 view/ngày. Người xem thường nhầm lẫn giữa thâm đỏ sau mụn và sẹo rỗ, dẫn đến sai phương pháp điều trị.",
+   "format": "So sánh",
+   "topic": "Mụn, sẹo",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=-eUTcv2WxD8"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "so-sanh",
+     "pct": 100
+    }
+   ],
+   "group": "mun-seo",
+   "services": [
+    "laser"
+   ],
+   "fmt": "so-sanh"
+  },
+  {
+   "idea": "Botox là gì mà tìm kiếm tăng 59050%?",
+   "why": "Sự quan tâm đột biến về Botox trên Google Trends VN cho thấy người dùng đang tìm hiểu cơ bản nhưng dễ bị thông tin sai lệch dẫn dắt.",
+   "format": "Giải thích",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 0,
+   "links": [],
    "source": "Google Trends VN",
    "fmtSug": [
     {
@@ -26,91 +175,31 @@
    "fmt": "giai-thich"
   },
   {
-   "idea": "Tại sao bác sĩ không nặn sạch mủ trong một lần?",
-   "why": "Bình luận 'It would have been nice if you actually emptied more of them...' (2 likes) cho thấy hiểu lầm phổ biến về quy trình lấy nhân mụn an toàn.",
-   "format": "Giải thích",
-   "topic": "Mụn, sẹo",
-   "priority": 1,
-   "links": [
-    "https://www.youtube.com/watch?v=x-d3_Td8i4c"
-   ],
-   "source": "YouTube VN",
-   "fmtSug": [
-    {
-     "id": "giai-thich",
-     "pct": 100
-    }
-   ],
-   "group": "mun-seo",
-   "services": [
-    "peel"
-   ],
-   "fmt": "giai-thich"
-  },
-  {
-   "idea": "Rụng tóc sau sinh: Tại sao nội tiết tố là 'thủ phạm'?",
-   "why": "",
-   "format": "Giải thích",
-   "topic": "Rụng tóc",
-   "priority": 0,
-   "links": [
-    "https://www.youtube.com/watch?v=nkjIUOD_FrA"
-   ],
-   "source": "YouTube nước ngoài",
-   "fmtSug": [
-    {
-     "id": "giai-thich",
-     "pct": 100
-    }
-   ],
-   "group": "toc",
-   "services": [],
-   "fmt": "giai-thich"
-  },
-  {
-   "idea": "Lỗ chân lông to: Tại sao skincare mãi không thấy nhỏ đi?",
-   "why": "Bình luận 'Tôi dùng thử không hiểu sao không thấy lỗ chân lông nhỏ đi...' cho thấy sự thất vọng khi dùng mỹ phẩm sai cách để trị lỗ chân lông.",
-   "format": "Giải thích",
-   "topic": "Khác trong da liễu",
-   "priority": 1,
-   "links": [
-    "https://www.youtube.com/watch?v=pHfSC75VAHk"
-   ],
-   "source": "YouTube VN",
-   "fmtSug": [
-    {
-     "id": "giai-thich",
-     "pct": 100
-    }
-   ],
-   "group": "cham-da",
-   "services": [
-    "laser",
-    "peel"
-   ],
-   "fmt": "giai-thich"
-  },
-  {
-   "idea": "Tiêm Botox: Tại sao phải hỏi về 'đơn vị' thay vì 'cc'?",
-   "why": "Đây là kiến thức quan trọng để khách hàng tránh bị tiêm quá liều hoặc thiếu liều, giúp định vị bác sĩ chuyên môn cao thay vì chỉ chạy theo giá rẻ.",
-   "format": "Giải thích",
+   "idea": "Nâng cơ bằng máy hay phẫu thuật căng da: Chọn gì?",
+   "why": "Câu hỏi thật: \"거상할려면 실맆 울쎄라 등등 하지말라는 의사들 있는데...\" (5 lượt thích) cho thấy sự hoang mang giữa các phương pháp nâng cơ.",
+   "format": "So sánh",
    "topic": "Trẻ hóa, thủ thuật",
    "priority": 1,
    "links": [
-    "https://www.youtube.com/watch?v=6r3SSV3f8-A"
+    "https://www.youtube.com/watch?v=QgkkyT-4eN8"
    ],
    "source": "YouTube nước ngoài",
    "fmtSug": [
     {
+     "id": "so-sanh",
+     "pct": 60
+    },
+    {
      "id": "giai-thich",
-     "pct": 100
+     "pct": 40
     }
    ],
-   "group": "tiem",
+   "group": "nang-co",
    "services": [
-    "tiem"
+    "may",
+    "chi"
    ],
-   "fmt": "giai-thich"
+   "fmt": ""
   }
  ]
 }

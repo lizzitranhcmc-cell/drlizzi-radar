@@ -1,46 +1,46 @@
-# Ý tưởng radar ngày 2026-12-25
+# Ý tưởng radar ngày 2026-12-26
 
-## 1. Dùng Minoxidil 4 tháng vẫn rụng tóc: Có phải thuốc không hiệu quả?
-- **Ưu tiên:** Cao · **Chủ đề:** Rụng tóc · **Format:** Giải thích 100% · **Nhóm:** Tóc & da đầu · **Dịch vụ:** Tiêm
-- **Vì sao:** Nhiều người lo lắng khi thấy rụng tóc tăng lên sau khi dùng thuốc. Câu hỏi thật: "4 months ah use panre bro...but inum shedding aguthu bro" (10 lượt trả lời) cho thấy đây là nỗi lo lớn.
-- **Nguồn:** YouTube VN · [link 1](https://www.youtube.com/watch?v=Gz3Z82T7Zh4)
+## 1. Rụng tóc mãi không khỏi: Tại sao bạn cần bác sĩ thay vì tự chữa?
+- **Ưu tiên:** Cao · **Chủ đề:** Rụng tóc · **Format:** Giải thích 100% · **Nhóm:** Tóc & da đầu
+- **Vì sao:** Nhiều người xem mệt mỏi vì thử mọi cách mà tóc vẫn rụng. Trích câu hỏi tiêu biểu: "I'm tired of watching so many videos of how to cure balding. Someone please give me a solution" (16 lượt thích, 15 trả lời).
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=tIQjnwSxh8c)
 
-## 2. Tiêm Botox gọn hàm và nỗi lo chảy xệ: Sự thật là gì?
+## 2. Tiêm Botox gọn hàm: Có nguy hiểm như lời đồn?
 - **Ưu tiên:** Cao · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Giải thích 100% · **Nhóm:** Tiêm botox & filler · **Dịch vụ:** Tiêm
-- **Vì sao:** Người xem băn khoăn về tác dụng phụ khi tiêm Botox lâu dài.
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=QgkkyT-4eN8)
-
-## 3. Bóc trần clip 'Lược điện trị hói': Có thần thánh như lời đồn?
-- **Ưu tiên:** Cao · **Chủ đề:** Rụng tóc · **Format:** Bóc clip 100% · **Nhóm:** Tóc & da đầu
-- **Vì sao:** Clip này đang gây tranh cãi với 133,680 view/ngày. Bác sĩ cần lên tiếng về tính khoa học thay vì tin vào quảng cáo thổi phồng.
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=WRQYrg4zuJs)
-
-## 4. Làm máy nâng cơ bao lâu một lần là chuẩn?
-- **Ưu tiên:** Cao · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Giải thích 100% · **Nhóm:** Nâng cơ & lão hóa · **Dịch vụ:** Máy nâng cơ
-- **Vì sao:** Khách hàng rất bối rối về tần suất. Câu hỏi thật: "의원에서는 2달이나 3달 간격으로 하라는데 뭐가 맞나요?" (4 lượt trả lời) từ video 74,105 view.
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=QgkkyT-4eN8)
-
-## 5. Botox là gì mà tìm kiếm tăng 59050%?
-- **Ưu tiên:** Cao · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** Giải thích 100% · **Nhóm:** Tiêm botox & filler · **Dịch vụ:** Tiêm
-- **Vì sao:** Sự quan tâm đột biến về Botox trên Google Trends VN cho thấy người dùng đang tìm hiểu cơ bản nhưng dễ bị thông tin sai lệch dẫn dắt.
+- **Vì sao:** Từ khóa 'tiêm botox có nguy hiểm không' tăng vọt +33350% trên Google Trends VN, cho thấy nỗi lo lớn của khách hàng.
 - **Nguồn:** Google Trends VN
 
-## 6. Bóc trần kem '7 trong 1': Trị nám, mụn, sẹo cùng lúc?
-- **Ưu tiên:** Vừa · **Chủ đề:** Mụn, sẹo · **Format:** Bóc clip 100% · **Nhóm:** Mụn & sẹo · **Dịch vụ:** Peel
-- **Vì sao:** Sản phẩm đa năng thường là quảng cáo sai sự thật. Video gốc đạt 91,491 view/ngày. Cần cảnh báo người dùng về việc dùng sai cách.
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=wmiXa81xNhI)
+## 3. Bóc trần clip 'Hút mụn thần thánh': Có thực sự hiệu quả?
+- **Ưu tiên:** Cao · **Chủ đề:** Mụn, sẹo · **Format:** Bóc clip 100% · **Nhóm:** Mụn & sẹo
+- **Vì sao:** Video hút mụn đạt 105.055 view, gây tranh cãi lớn trong bình luận về việc liệu nó có hút được mụn thật hay không.
+- **Nguồn:** YouTube VN · [link 1](https://www.youtube.com/watch?v=PYdQ5G7jAww)
 
-## 7. Nám da: Tại sao dùng kem trị nám mãi không hết?
-- **Ưu tiên:** Vừa · **Chủ đề:** Nám, sạm · **Format:** Danh sách 100% · **Nhóm:** Nám & sắc tố · **Dịch vụ:** Laser, Peel
-- **Vì sao:** Từ khóa 'kem trị nám dongsung' tăng 80% trên Google Trends, cho thấy nhu cầu tự điều trị tại nhà rất cao nhưng thiếu hiệu quả.
-- **Nguồn:** Google Trends VN
+## 4. Uống kẽm trị rụng tóc: Uống bao nhiêu là đủ?
+- **Ưu tiên:** Vừa · **Chủ đề:** Rụng tóc · **Format:** Giải thích 100% · **Nhóm:** Tóc & da đầu
+- **Vì sao:** Người xem rất quan tâm đến bổ sung kẽm nhưng dùng sai cách.
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=az2T2fFrxwQ)
 
-## 8. Thâm đỏ hay sẹo rỗ? Cách nhận biết để trị đúng
-- **Ưu tiên:** Vừa · **Chủ đề:** Mụn, sẹo · **Format:** So sánh 100% · **Nhóm:** Mụn & sẹo · **Dịch vụ:** Laser
-- **Vì sao:** Video về chủ đề này đạt 51,903 view/ngày. Người xem thường nhầm lẫn giữa thâm đỏ sau mụn và sẹo rỗ, dẫn đến sai phương pháp điều trị.
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=-eUTcv2WxD8)
+## 5. Trị sẹo rỗ bằng Laser: Bao nhiêu buổi mới thấy hiệu quả?
+- **Ưu tiên:** Vừa · **Chủ đề:** Mụn, sẹo · **Format:** Giải thích 100% · **Nhóm:** Mụn & sẹo · **Dịch vụ:** Laser
+- **Vì sao:** Khách hàng bối rối về chi phí và số buổi điều trị. Trích câu hỏi: "Hello. Can you please tell me how much does it costs and how many sessions did you take?" (4 trả lời).
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=7udAT7XW3BM)
 
-## 9. Nâng cơ bằng máy hay phẫu thuật căng da: Chọn gì?
-- **Ưu tiên:** Vừa · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** So sánh 60% / Giải thích 40% · **Nhóm:** Nâng cơ & lão hóa · **Dịch vụ:** Máy nâng cơ, Căng chỉ
-- **Vì sao:** Câu hỏi thật: "거상할려면 실맆 울쎄라 등등 하지말라는 의사들 있는데..." (5 lượt thích) cho thấy sự hoang mang giữa các phương pháp nâng cơ.
-- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=QgkkyT-4eN8)
+## 6. Da bị rát khi bôi kem: Dấu hiệu hàng rào bảo vệ da đã hỏng?
+- **Ưu tiên:** Vừa · **Chủ đề:** Khác trong da liễu · **Format:** Giải thích 100% · **Nhóm:** Chăm da & khác
+- **Vì sao:** Nhiều người gặp tình trạng kích ứng khi dùng sản phẩm mới. Trích câu hỏi: "What is the signs of damaged skin barrier?" (4 lượt thích).
+- **Nguồn:** YouTube VN · [link 1](https://www.youtube.com/watch?v=zf4Vwu_VsIs)
+
+## 7. Minoxidil: Tại sao dùng 2 năm vẫn không thấy kết quả?
+- **Ưu tiên:** Vừa · **Chủ đề:** Rụng tóc · **Format:** So sánh 60% / Giải thích 40% · **Nhóm:** Tóc & da đầu
+- **Vì sao:** Video về kết quả Minoxidil đạt 72.546 view, nhưng người xem vẫn tranh cãi về tính hiệu quả thực tế.
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=-ZdYbJjVkD4)
+
+## 8. Massage mặt nâng cơ: Có thay thế được máy tại phòng khám?
+- **Ưu tiên:** Vừa · **Chủ đề:** Trẻ hóa, thủ thuật · **Format:** So sánh 70% / Giải thích 30% · **Nhóm:** Nâng cơ & lão hóa · **Dịch vụ:** Máy nâng cơ
+- **Vì sao:** Video về yoga nâng cơ đạt 53.898 view, cho thấy người xem đang tìm kiếm giải pháp trẻ hóa tại nhà.
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=7EyC1zb_pWw)
+
+## 9. Bôi Vaseline lên mặt: Da căng bóng hay bít tắc lỗ chân lông?
+- **Ưu tiên:** Vừa · **Chủ đề:** Khác trong da liễu · **Format:** Giải thích 100% · **Nhóm:** Chăm da & khác
+- **Vì sao:** Video về Vaseline đạt 66.007 view, người xem đang rất hoang mang về việc có nên dùng Vaseline cho da mặt hay không.
+- **Nguồn:** YouTube nước ngoài · [link 1](https://www.youtube.com/watch?v=6UhUi4zWVeE)

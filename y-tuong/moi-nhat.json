@@ -1,16 +1,98 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "status": "da-loc",
  "model": "gemini-3.1-flash-lite",
  "ideas": [
   {
-   "idea": "Dùng Minoxidil 4 tháng vẫn rụng tóc: Có phải thuốc không hiệu quả?",
-   "why": "Nhiều người lo lắng khi thấy rụng tóc tăng lên sau khi dùng thuốc. Câu hỏi thật: \"4 months ah use panre bro...but inum shedding aguthu bro\" (10 lượt trả lời) cho thấy đây là nỗi lo lớn.",
+   "idea": "Rụng tóc mãi không khỏi: Tại sao bạn cần bác sĩ thay vì tự chữa?",
+   "why": "Nhiều người xem mệt mỏi vì thử mọi cách mà tóc vẫn rụng. Trích câu hỏi tiêu biểu: \"I'm tired of watching so many videos of how to cure balding. Someone please give me a solution\" (16 lượt thích, 15 trả lời).",
    "format": "Giải thích",
    "topic": "Rụng tóc",
    "priority": 0,
    "links": [
-    "https://www.youtube.com/watch?v=Gz3Z82T7Zh4"
+    "https://www.youtube.com/watch?v=tIQjnwSxh8c"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "toc",
+   "services": [],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Uống kẽm trị rụng tóc: Uống bao nhiêu là đủ?",
+   "why": "Người xem rất quan tâm đến bổ sung kẽm nhưng dùng sai cách.",
+   "format": "Giải thích",
+   "topic": "Rụng tóc",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=az2T2fFrxwQ"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "toc",
+   "services": [],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Tiêm Botox gọn hàm: Có nguy hiểm như lời đồn?",
+   "why": "Từ khóa 'tiêm botox có nguy hiểm không' tăng vọt +33350% trên Google Trends VN, cho thấy nỗi lo lớn của khách hàng.",
+   "format": "Giải thích",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 0,
+   "links": [],
+   "source": "Google Trends VN",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "tiem",
+   "services": [
+    "tiem"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Trị sẹo rỗ bằng Laser: Bao nhiêu buổi mới thấy hiệu quả?",
+   "why": "Khách hàng bối rối về chi phí và số buổi điều trị. Trích câu hỏi: \"Hello. Can you please tell me how much does it costs and how many sessions did you take?\" (4 trả lời).",
+   "format": "Giải thích",
+   "topic": "Mụn, sẹo",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=7udAT7XW3BM"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "mun-seo",
+   "services": [
+    "laser"
+   ],
+   "fmt": "giai-thich"
+  },
+  {
+   "idea": "Da bị rát khi bôi kem: Dấu hiệu hàng rào bảo vệ da đã hỏng?",
+   "why": "Nhiều người gặp tình trạng kích ứng khi dùng sản phẩm mới. Trích câu hỏi: \"What is the signs of damaged skin barrier?\" (4 lượt thích).",
+   "format": "Giải thích",
+   "topic": "Khác trong da liễu",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=zf4Vwu_VsIs"
    ],
    "source": "YouTube VN",
    "fmtSug": [
@@ -19,169 +101,18 @@
      "pct": 100
     }
    ],
-   "group": "toc",
-   "services": [
-    "tiem"
-   ],
-   "fmt": "giai-thich"
-  },
-  {
-   "idea": "Tiêm Botox gọn hàm và nỗi lo chảy xệ: Sự thật là gì?",
-   "why": "Người xem băn khoăn về tác dụng phụ khi tiêm Botox lâu dài.",
-   "format": "Giải thích",
-   "topic": "Trẻ hóa, thủ thuật",
-   "priority": 0,
-   "links": [
-    "https://www.youtube.com/watch?v=QgkkyT-4eN8"
-   ],
-   "source": "YouTube nước ngoài",
-   "fmtSug": [
-    {
-     "id": "giai-thich",
-     "pct": 100
-    }
-   ],
-   "group": "tiem",
-   "services": [
-    "tiem"
-   ],
-   "fmt": "giai-thich"
-  },
-  {
-   "idea": "Bóc trần clip 'Lược điện trị hói': Có thần thánh như lời đồn?",
-   "why": "Clip này đang gây tranh cãi với 133,680 view/ngày. Bác sĩ cần lên tiếng về tính khoa học thay vì tin vào quảng cáo thổi phồng.",
-   "format": "Bóc clip",
-   "topic": "Rụng tóc",
-   "priority": 0,
-   "links": [
-    "https://www.youtube.com/watch?v=WRQYrg4zuJs"
-   ],
-   "source": "YouTube nước ngoài",
-   "fmtSug": [
-    {
-     "id": "boc-trend",
-     "pct": 100
-    }
-   ],
-   "group": "toc",
+   "group": "cham-da",
    "services": [],
-   "fmt": "boc-trend"
-  },
-  {
-   "idea": "Bóc trần kem '7 trong 1': Trị nám, mụn, sẹo cùng lúc?",
-   "why": "Sản phẩm đa năng thường là quảng cáo sai sự thật. Video gốc đạt 91,491 view/ngày. Cần cảnh báo người dùng về việc dùng sai cách.",
-   "format": "Bóc clip",
-   "topic": "Mụn, sẹo",
-   "priority": 1,
-   "links": [
-    "https://www.youtube.com/watch?v=wmiXa81xNhI"
-   ],
-   "source": "YouTube nước ngoài",
-   "fmtSug": [
-    {
-     "id": "boc-trend",
-     "pct": 100
-    }
-   ],
-   "group": "mun-seo",
-   "services": [
-    "peel"
-   ],
-   "fmt": "boc-trend"
-  },
-  {
-   "idea": "Làm máy nâng cơ bao lâu một lần là chuẩn?",
-   "why": "Khách hàng rất bối rối về tần suất. Câu hỏi thật: \"의원에서는 2달이나 3달 간격으로 하라는데 뭐가 맞나요?\" (4 lượt trả lời) từ video 74,105 view.",
-   "format": "Giải thích",
-   "topic": "Trẻ hóa, thủ thuật",
-   "priority": 0,
-   "links": [
-    "https://www.youtube.com/watch?v=QgkkyT-4eN8"
-   ],
-   "source": "YouTube nước ngoài",
-   "fmtSug": [
-    {
-     "id": "giai-thich",
-     "pct": 100
-    }
-   ],
-   "group": "nang-co",
-   "services": [
-    "may"
-   ],
    "fmt": "giai-thich"
   },
   {
-   "idea": "Nám da: Tại sao dùng kem trị nám mãi không hết?",
-   "why": "Từ khóa 'kem trị nám dongsung' tăng 80% trên Google Trends, cho thấy nhu cầu tự điều trị tại nhà rất cao nhưng thiếu hiệu quả.",
-   "format": "Danh sách",
-   "topic": "Nám, sạm",
-   "priority": 1,
-   "links": [],
-   "source": "Google Trends VN",
-   "fmtSug": [
-    {
-     "id": "danh-sach",
-     "pct": 100
-    }
-   ],
-   "group": "nam-sac-to",
-   "services": [
-    "laser",
-    "peel"
-   ],
-   "fmt": "danh-sach"
-  },
-  {
-   "idea": "Thâm đỏ hay sẹo rỗ? Cách nhận biết để trị đúng",
-   "why": "Video về chủ đề này đạt 51,903 view/ngày. Người xem thường nhầm lẫn giữa thâm đỏ sau mụn và sẹo rỗ, dẫn đến sai phương pháp điều trị.",
+   "idea": "Minoxidil: Tại sao dùng 2 năm vẫn không thấy kết quả?",
+   "why": "Video về kết quả Minoxidil đạt 72.546 view, nhưng người xem vẫn tranh cãi về tính hiệu quả thực tế.",
    "format": "So sánh",
-   "topic": "Mụn, sẹo",
+   "topic": "Rụng tóc",
    "priority": 1,
    "links": [
-    "https://www.youtube.com/watch?v=-eUTcv2WxD8"
-   ],
-   "source": "YouTube nước ngoài",
-   "fmtSug": [
-    {
-     "id": "so-sanh",
-     "pct": 100
-    }
-   ],
-   "group": "mun-seo",
-   "services": [
-    "laser"
-   ],
-   "fmt": "so-sanh"
-  },
-  {
-   "idea": "Botox là gì mà tìm kiếm tăng 59050%?",
-   "why": "Sự quan tâm đột biến về Botox trên Google Trends VN cho thấy người dùng đang tìm hiểu cơ bản nhưng dễ bị thông tin sai lệch dẫn dắt.",
-   "format": "Giải thích",
-   "topic": "Trẻ hóa, thủ thuật",
-   "priority": 0,
-   "links": [],
-   "source": "Google Trends VN",
-   "fmtSug": [
-    {
-     "id": "giai-thich",
-     "pct": 100
-    }
-   ],
-   "group": "tiem",
-   "services": [
-    "tiem"
-   ],
-   "fmt": "giai-thich"
-  },
-  {
-   "idea": "Nâng cơ bằng máy hay phẫu thuật căng da: Chọn gì?",
-   "why": "Câu hỏi thật: \"거상할려면 실맆 울쎄라 등등 하지말라는 의사들 있는데...\" (5 lượt thích) cho thấy sự hoang mang giữa các phương pháp nâng cơ.",
-   "format": "So sánh",
-   "topic": "Trẻ hóa, thủ thuật",
-   "priority": 1,
-   "links": [
-    "https://www.youtube.com/watch?v=QgkkyT-4eN8"
+    "https://www.youtube.com/watch?v=-ZdYbJjVkD4"
    ],
    "source": "YouTube nước ngoài",
    "fmtSug": [
@@ -194,12 +125,75 @@
      "pct": 40
     }
    ],
+   "group": "toc",
+   "services": [],
+   "fmt": ""
+  },
+  {
+   "idea": "Massage mặt nâng cơ: Có thay thế được máy tại phòng khám?",
+   "why": "Video về yoga nâng cơ đạt 53.898 view, cho thấy người xem đang tìm kiếm giải pháp trẻ hóa tại nhà.",
+   "format": "So sánh",
+   "topic": "Trẻ hóa, thủ thuật",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=7EyC1zb_pWw"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "so-sanh",
+     "pct": 70
+    },
+    {
+     "id": "giai-thich",
+     "pct": 30
+    }
+   ],
    "group": "nang-co",
    "services": [
-    "may",
-    "chi"
+    "may"
    ],
-   "fmt": ""
+   "fmt": "so-sanh"
+  },
+  {
+   "idea": "Bóc trần clip 'Hút mụn thần thánh': Có thực sự hiệu quả?",
+   "why": "Video hút mụn đạt 105.055 view, gây tranh cãi lớn trong bình luận về việc liệu nó có hút được mụn thật hay không.",
+   "format": "Bóc clip",
+   "topic": "Mụn, sẹo",
+   "priority": 0,
+   "links": [
+    "https://www.youtube.com/watch?v=PYdQ5G7jAww"
+   ],
+   "source": "YouTube VN",
+   "fmtSug": [
+    {
+     "id": "boc-trend",
+     "pct": 100
+    }
+   ],
+   "group": "mun-seo",
+   "services": [],
+   "fmt": "boc-trend"
+  },
+  {
+   "idea": "Bôi Vaseline lên mặt: Da căng bóng hay bít tắc lỗ chân lông?",
+   "why": "Video về Vaseline đạt 66.007 view, người xem đang rất hoang mang về việc có nên dùng Vaseline cho da mặt hay không.",
+   "format": "Giải thích",
+   "topic": "Khác trong da liễu",
+   "priority": 1,
+   "links": [
+    "https://www.youtube.com/watch?v=6UhUi4zWVeE"
+   ],
+   "source": "YouTube nước ngoài",
+   "fmtSug": [
+    {
+     "id": "giai-thich",
+     "pct": 100
+    }
+   ],
+   "group": "cham-da",
+   "services": [],
+   "fmt": "giai-thich"
   }
  ]
 }
